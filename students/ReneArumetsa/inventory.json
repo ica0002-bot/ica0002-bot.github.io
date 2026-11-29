@@ -1,9 +1,6 @@
 {
   "_meta": {
     "hostvars": {
-      "ReneArumetsa-1": {
-        "ansible_port": 30022
-      },
       "ReneArumetsa-2": {
         "ansible_port": 46222
       }
@@ -11,7 +8,6 @@
   },
   "all": {
     "hosts": [
-      "ReneArumetsa-1",
       "ReneArumetsa-2"
     ],
     "vars": {
@@ -22,34 +18,22 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "ReneArumetsa-1",
-      "ReneArumetsa-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "ReneArumetsa-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "ReneArumetsa-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "ReneArumetsa-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "ReneArumetsa-1"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "ReneArumetsa-1",
       "ReneArumetsa-2"
     ]
   }
