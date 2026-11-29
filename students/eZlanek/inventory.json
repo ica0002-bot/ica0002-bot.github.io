@@ -1,6 +1,9 @@
 {
   "_meta": {
     "hostvars": {
+      "eZlanek-1": {
+        "ansible_port": 15822
+      },
       "eZlanek-2": {
         "ansible_port": 8322
       }
@@ -8,6 +11,7 @@
   },
   "all": {
     "hosts": [
+      "eZlanek-1",
       "eZlanek-2"
     ],
     "vars": {
@@ -18,22 +22,34 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "eZlanek-1",
+      "eZlanek-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "eZlanek-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "eZlanek-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "eZlanek-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "eZlanek-1"
+    ]
   },
   "web_servers": {
     "hosts": [
+      "eZlanek-1",
       "eZlanek-2"
     ]
   }
