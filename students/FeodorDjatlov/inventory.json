@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "FeodorDjatlov-1": {
-        "ansible_port": 9422
+        "ansible_port": 27822
       },
       "FeodorDjatlov-2": {
-        "ansible_port": 6622
+        "ansible_port": 27122
       }
     }
   },

@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "MrMihasha-1": {
-        "ansible_port": 30622
+        "ansible_port": 21722
       },
       "MrMihasha-2": {
-        "ansible_port": 27822
+        "ansible_port": 2422
       }
     }
   },

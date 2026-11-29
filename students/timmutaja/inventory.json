@@ -2,17 +2,13 @@
   "_meta": {
     "hostvars": {
       "timmutaja-1": {
-        "ansible_port": 12922
-      },
-      "timmutaja-2": {
-        "ansible_port": 24022
+        "ansible_port": 27322
       }
     }
   },
   "all": {
     "hosts": [
-      "timmutaja-1",
-      "timmutaja-2"
+      "timmutaja-1"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,35 +18,23 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "timmutaja-1",
-      "timmutaja-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "timmutaja-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "timmutaja-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "timmutaja-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "timmutaja-1"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "timmutaja-1",
-      "timmutaja-2"
+      "timmutaja-1"
     ]
   }
 }
