@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "ErikSent-1": {
-        "ansible_port": 14322
+        "ansible_port": 37822
       },
       "ErikSent-2": {
-        "ansible_port": 11322
+        "ansible_port": 33822
       }
     }
   },

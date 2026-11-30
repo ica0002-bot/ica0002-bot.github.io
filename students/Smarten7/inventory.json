@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Smarten7-1": {
-        "ansible_port": 4222
+        "ansible_port": 51022
       },
       "Smarten7-2": {
-        "ansible_port": 10222
+        "ansible_port": 48522
       }
     }
   },

@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "0HaPa-1": {
-        "ansible_port": 45722
+        "ansible_port": 18322
       },
       "0HaPa-2": {
-        "ansible_port": 39922
+        "ansible_port": 18422
       }
     }
   },
