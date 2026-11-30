@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "toniskandmaa-1",
       "toniskandmaa-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "toniskandmaa-1",
+      "toniskandmaa-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "toniskandmaa-1",
       "toniskandmaa-2"

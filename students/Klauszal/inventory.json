@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "Klauszal-1",
       "Klauszal-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "Klauszal-1",
+      "Klauszal-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "Klauszal-1",
       "Klauszal-2"

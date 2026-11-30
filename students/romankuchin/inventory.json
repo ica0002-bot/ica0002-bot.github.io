@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "romankuchin-1",
       "romankuchin-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "romankuchin-1",
+      "romankuchin-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "romankuchin-1",
       "romankuchin-2"

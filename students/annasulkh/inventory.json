@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "annasulkh-1",
       "annasulkh-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "annasulkh-1",
+      "annasulkh-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "annasulkh-1",
       "annasulkh-2"

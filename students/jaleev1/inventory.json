@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "jaleev1-1",
       "jaleev1-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "jaleev1-1",
+      "jaleev1-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "jaleev1-1",
       "jaleev1-2"

@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "Tournicotte-1",
       "Tournicotte-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "Tournicotte-1",
+      "Tournicotte-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "Tournicotte-1",
       "Tournicotte-2"

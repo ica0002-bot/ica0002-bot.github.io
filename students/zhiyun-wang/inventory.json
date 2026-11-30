@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "zhiyun-wang-1",
       "zhiyun-wang-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "zhiyun-wang-1",
+      "zhiyun-wang-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "zhiyun-wang-1",
       "zhiyun-wang-2"

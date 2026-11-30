@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "ayazzeynalov-1",
       "ayazzeynalov-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "ayazzeynalov-1",
+      "ayazzeynalov-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "ayazzeynalov-1",
       "ayazzeynalov-2"

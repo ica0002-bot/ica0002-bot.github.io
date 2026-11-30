@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "xAlexa777-1",
       "xAlexa777-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "xAlexa777-1",
+      "xAlexa777-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "xAlexa777-1",
       "xAlexa777-2"

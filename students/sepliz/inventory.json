@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "sepliz-1",
       "sepliz-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "sepliz-1",
+      "sepliz-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "sepliz-1",
       "sepliz-2"

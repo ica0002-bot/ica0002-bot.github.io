@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "markusperemees-1",
       "markusperemees-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "markusperemees-1",
+      "markusperemees-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "markusperemees-1",
       "markusperemees-2"

@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "Magnar1-1",
       "Magnar1-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "Magnar1-1",
+      "Magnar1-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "Magnar1-1",
       "Magnar1-2"

@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "e-riri-1",
       "e-riri-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "e-riri-1",
+      "e-riri-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "e-riri-1",
       "e-riri-2"

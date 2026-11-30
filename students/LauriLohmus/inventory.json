@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "LauriLohmus-1",
       "LauriLohmus-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "LauriLohmus-1",
+      "LauriLohmus-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "LauriLohmus-1",
       "LauriLohmus-2"

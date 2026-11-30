@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "T-Dourgarian-1",
       "T-Dourgarian-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "T-Dourgarian-1",
+      "T-Dourgarian-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "T-Dourgarian-1",
       "T-Dourgarian-2"

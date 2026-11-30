@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "vuryy-1",
       "vuryy-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "vuryy-1",
+      "vuryy-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "vuryy-1",
       "vuryy-2"

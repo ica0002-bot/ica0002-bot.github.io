@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "arminschutz-1",
       "arminschutz-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "arminschutz-1",
+      "arminschutz-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "arminschutz-1",
       "arminschutz-2"

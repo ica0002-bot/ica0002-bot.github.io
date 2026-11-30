@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "mavelling-1",
       "mavelling-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "mavelling-1",
+      "mavelling-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "mavelling-1",
       "mavelling-2"

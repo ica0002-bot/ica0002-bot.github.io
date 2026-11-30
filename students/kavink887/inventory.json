@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "kavink887-1",
       "kavink887-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "kavink887-1",
+      "kavink887-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "kavink887-1",
       "kavink887-2"

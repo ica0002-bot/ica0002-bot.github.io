@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "SiimPass-1",
       "SiimPass-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "SiimPass-1",
+      "SiimPass-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "SiimPass-1",
       "SiimPass-2"

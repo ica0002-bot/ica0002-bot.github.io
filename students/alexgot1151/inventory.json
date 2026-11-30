@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "alexgot1151-1",
       "alexgot1151-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "alexgot1151-1",
+      "alexgot1151-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "alexgot1151-1",
       "alexgot1151-2"

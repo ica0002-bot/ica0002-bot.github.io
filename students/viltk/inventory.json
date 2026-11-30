@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "viltk-1",
       "viltk-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "viltk-1",
+      "viltk-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "viltk-1",
       "viltk-2"

@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "Alirza1-1",
       "Alirza1-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "Alirza1-1",
+      "Alirza1-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "Alirza1-1",
       "Alirza1-2"

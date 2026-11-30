@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "IljaB123-1",
       "IljaB123-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "IljaB123-1",
+      "IljaB123-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "IljaB123-1",
       "IljaB123-2"

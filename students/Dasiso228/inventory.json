@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "Dasiso228-1",
       "Dasiso228-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "Dasiso228-1",
+      "Dasiso228-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "Dasiso228-1",
       "Dasiso228-2"

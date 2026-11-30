@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "ripurg-1",
       "ripurg-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "ripurg-1",
+      "ripurg-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "ripurg-1",
       "ripurg-2"

@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "Tipkakao123-1",
       "Tipkakao123-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "Tipkakao123-1",
+      "Tipkakao123-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "Tipkakao123-1",
       "Tipkakao123-2"

@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "nikitaspringis21-1",
       "nikitaspringis21-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "nikitaspringis21-1",
+      "nikitaspringis21-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "nikitaspringis21-1",
       "nikitaspringis21-2"

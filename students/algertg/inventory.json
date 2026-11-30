@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "algertg-1",
       "algertg-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "algertg-1",
+      "algertg-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "algertg-1",
       "algertg-2"

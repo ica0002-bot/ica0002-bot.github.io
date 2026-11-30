@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "marparts-1",
       "marparts-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "marparts-1",
+      "marparts-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "marparts-1",
       "marparts-2"

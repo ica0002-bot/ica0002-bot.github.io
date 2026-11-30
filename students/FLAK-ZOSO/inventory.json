@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "FLAK-ZOSO-1",
       "FLAK-ZOSO-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "FLAK-ZOSO-1",
+      "FLAK-ZOSO-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "FLAK-ZOSO-1",
       "FLAK-ZOSO-2"

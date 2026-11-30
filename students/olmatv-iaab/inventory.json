@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "olmatv-iaab-1",
       "olmatv-iaab-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "olmatv-iaab-1",
+      "olmatv-iaab-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "olmatv-iaab-1",
       "olmatv-iaab-2"

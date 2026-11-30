@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "Siim21-1",
       "Siim21-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "Siim21-1",
+      "Siim21-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "Siim21-1",
       "Siim21-2"

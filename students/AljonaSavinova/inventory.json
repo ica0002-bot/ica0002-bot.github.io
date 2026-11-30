@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "AljonaSavinova-1",
       "AljonaSavinova-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "AljonaSavinova-1",
+      "AljonaSavinova-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "AljonaSavinova-1",
       "AljonaSavinova-2"

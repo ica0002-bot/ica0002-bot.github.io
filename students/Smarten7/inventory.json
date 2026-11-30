@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "Smarten7-1",
       "Smarten7-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "Smarten7-1",
+      "Smarten7-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "Smarten7-1",
       "Smarten7-2"

@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "TRG-Sten-1",
       "TRG-Sten-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "TRG-Sten-1",
+      "TRG-Sten-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "TRG-Sten-1",
       "TRG-Sten-2"

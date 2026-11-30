@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "pavel1b3r-1",
       "pavel1b3r-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "pavel1b3r-1",
+      "pavel1b3r-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "pavel1b3r-1",
       "pavel1b3r-2"

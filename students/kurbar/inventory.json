@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "kurbar-1",
       "kurbar-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "kurbar-1",
+      "kurbar-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "kurbar-1",
       "kurbar-2"

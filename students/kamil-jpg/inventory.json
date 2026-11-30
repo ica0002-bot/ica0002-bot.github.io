@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "kamil-jpg-1",
       "kamil-jpg-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "kamil-jpg-1",
+      "kamil-jpg-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "kamil-jpg-1",
       "kamil-jpg-2"

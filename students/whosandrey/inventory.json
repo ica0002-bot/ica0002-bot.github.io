@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "whosandrey-1",
       "whosandrey-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "whosandrey-1",
+      "whosandrey-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "whosandrey-1",
       "whosandrey-2"

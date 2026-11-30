@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "leotaltech-1",
       "leotaltech-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "leotaltech-1",
+      "leotaltech-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "leotaltech-1",
       "leotaltech-2"

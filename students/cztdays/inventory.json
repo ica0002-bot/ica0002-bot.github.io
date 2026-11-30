@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "cztdays-1",
       "cztdays-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "cztdays-1",
+      "cztdays-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "cztdays-1",
       "cztdays-2"

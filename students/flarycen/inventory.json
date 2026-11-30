@@ -29,7 +29,6 @@
   },
   "dns_servers": {
     "hosts": [
-      "flarycen-1",
       "flarycen-2"
     ]
   },
@@ -49,6 +48,12 @@
     ]
   },
   "web_servers": {
+    "hosts": [
+      "flarycen-1",
+      "flarycen-2"
+    ]
+  },
+  "lb_servers": {
     "hosts": [
       "flarycen-1",
       "flarycen-2"
