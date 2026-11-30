@@ -3,12 +3,16 @@
     "hostvars": {
       "BlueyG-lab-1": {
         "ansible_port": 15022
+      },
+      "BlueyG-lab-2": {
+        "ansible_port": 23722
       }
     }
   },
   "all": {
     "hosts": [
-      "BlueyG-lab-1"
+      "BlueyG-lab-1",
+      "BlueyG-lab-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,41 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "BlueyG-lab-1",
+      "BlueyG-lab-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "BlueyG-lab-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
-  },
-  "prometheus_servers": {
-    "hosts": []
-  },
-  "loki_servers": {
-    "hosts": []
-  },
-  "web_servers": {
     "hosts": [
       "BlueyG-lab-1"
     ]
   },
+  "prometheus_servers": {
+    "hosts": [
+      "BlueyG-lab-2"
+    ]
+  },
+  "loki_servers": {
+    "hosts": [
+      "BlueyG-lab-1"
+    ]
+  },
+  "web_servers": {
+    "hosts": [
+      "BlueyG-lab-1",
+      "BlueyG-lab-2"
+    ]
+  },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "BlueyG-lab-1",
+      "BlueyG-lab-2"
+    ]
   }
 }
