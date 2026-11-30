@@ -36,5 +36,8 @@
     "hosts": [
       "timo-kaarus-1"
     ]
+  },
+  "lb_servers": {
+    "hosts": []
   }
 }

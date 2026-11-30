@@ -1,9 +1,15 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "BlueyG-lab-1": {
+        "ansible_port": 15022
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "BlueyG-lab-1"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -27,6 +33,11 @@
     "hosts": []
   },
   "web_servers": {
+    "hosts": [
+      "BlueyG-lab-1"
+    ]
+  },
+  "lb_servers": {
     "hosts": []
   }
 }

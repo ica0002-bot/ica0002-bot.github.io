@@ -36,5 +36,8 @@
     "hosts": [
       "Dan1laV-1"
     ]
+  },
+  "lb_servers": {
+    "hosts": []
   }
 }
