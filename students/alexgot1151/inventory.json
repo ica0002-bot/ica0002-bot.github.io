@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "alexgot1151-1",
       "alexgot1151-2"
     ]
   },

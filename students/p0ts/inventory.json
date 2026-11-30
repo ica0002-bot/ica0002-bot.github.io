@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "p0ts-1",
       "p0ts-2"
     ]
   },

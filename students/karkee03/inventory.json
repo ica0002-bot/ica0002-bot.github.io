@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "karkee03-1",
       "karkee03-2"
     ]
   },

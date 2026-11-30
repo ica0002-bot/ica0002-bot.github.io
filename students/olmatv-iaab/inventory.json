@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "olmatv-iaab-1",
       "olmatv-iaab-2"
     ]
   },

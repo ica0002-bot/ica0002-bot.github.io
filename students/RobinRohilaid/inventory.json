@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "RobinRohilaid-1",
       "RobinRohilaid-2"
     ]
   },

@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "markusperemees-1",
       "markusperemees-2"
     ]
   },

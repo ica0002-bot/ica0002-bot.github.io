@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "Siim21-1",
       "Siim21-2"
     ]
   },

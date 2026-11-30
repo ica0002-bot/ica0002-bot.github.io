@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "JRoderickJ-1",
       "JRoderickJ-2"
     ]
   },

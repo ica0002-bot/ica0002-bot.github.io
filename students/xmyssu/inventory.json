@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "xmyssu-1",
       "xmyssu-2"
     ]
   },

@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "Erks1-1",
       "Erks1-2"
     ]
   },

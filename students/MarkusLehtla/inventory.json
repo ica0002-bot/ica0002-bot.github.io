@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "MarkusLehtla-1",
       "MarkusLehtla-2"
     ]
   },

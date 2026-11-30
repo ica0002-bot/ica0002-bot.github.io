@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "kurbar-1",
       "kurbar-2"
     ]
   },

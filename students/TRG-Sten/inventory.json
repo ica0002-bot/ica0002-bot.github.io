@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "TRG-Sten-1",
       "TRG-Sten-2"
     ]
   },

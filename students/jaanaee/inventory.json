@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "jaanaee-1",
       "jaanaee-2"
     ]
   },

@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "cztdays-1",
       "cztdays-2"
     ]
   },

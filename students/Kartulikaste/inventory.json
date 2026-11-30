@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "Kartulikaste-1",
       "Kartulikaste-2"
     ]
   },

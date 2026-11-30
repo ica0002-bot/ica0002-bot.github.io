@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "vash4aiii-1",
       "vash4aiii-2"
     ]
   },

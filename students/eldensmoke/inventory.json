@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "eldensmoke-1",
       "eldensmoke-2"
     ]
   },

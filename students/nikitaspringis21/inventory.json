@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "nikitaspringis21-1",
       "nikitaspringis21-2"
     ]
   },

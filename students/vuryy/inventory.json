@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "vuryy-1",
       "vuryy-2"
     ]
   },

@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "timmutaja-1",
       "timmutaja-2"
     ]
   },

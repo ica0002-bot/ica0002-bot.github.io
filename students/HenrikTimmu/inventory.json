@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "HenrikTimmu-1",
       "HenrikTimmu-2"
     ]
   },

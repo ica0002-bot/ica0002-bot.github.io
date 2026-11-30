@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "f0ntx-1",
       "f0ntx-2"
     ]
   },

@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "e-riri-1",
       "e-riri-2"
     ]
   },

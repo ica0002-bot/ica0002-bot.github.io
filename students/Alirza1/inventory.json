@@ -29,6 +29,7 @@
   },
   "dns_servers": {
     "hosts": [
+      "Alirza1-1",
       "Alirza1-2"
     ]
   },
