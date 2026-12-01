@@ -49,7 +49,7 @@
 <table>
 <tr><th>Service</th><th>pilleparits-1</th><th>pilleparits-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
 <tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
 <tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 <tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
@@ -57,12 +57,13 @@
 </table>
 <h2>Git repository checks</h2>
 <ul>
-<li><span class="ok">Ok</span>: GitHub repository is set up correctly.</li>
+<li><span class="fail">Problem</span>: GitHub repository is not ready: either it is named incorrectly, not private, or your public key is missing.</li>
 <li><span class="ok">Ok</span>: <code>ansible.cfg</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_restore.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>group_vars/all.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>infra.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>name.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
@@ -87,5 +88,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: 13.</p>
-<p>Last checked on Dec 01 at 15:42 UTC.</p>
+<p>Last checked on Dec 01 at 15:55 UTC.</p>
 </body></html>

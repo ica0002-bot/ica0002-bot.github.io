@@ -49,7 +49,7 @@
 <table>
 <tr><th>Service</th><th>SiimPass-1</th><th>SiimPass-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>192.168.42.16:53</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>192.168.42.16:53</td><td class="fail">1/2 up</td></tr>
 <tr><td>Web server</td><td><a href="http://193.40.157.25:1080">http://193.40.157.25:1080</a></td><td><a href="http://193.40.157.25:1680">http://193.40.157.25:1680</a></td><td class="ok">2/2 up</td></tr>
 <tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:1680/prometheus">http://193.40.157.25:1680/prometheus</a></td><td class="ok">1/1 up</td></tr>
 <tr><td>Grafana</td><td><a href="http://193.40.157.25:1080/grafana">http://193.40.157.25:1080/grafana</a></td><td>---</td><td class="ok">1/1 up</td></tr>
@@ -63,6 +63,7 @@
 <li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>group_vars/all.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>infra.yaml</code> found.</li>
+<li><span class="fail">Problem</span>: <code>name.txt</code> is missing; labs not completed: 14.</li>
 <li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
@@ -86,6 +87,6 @@
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: 7, 8.</p>
-<p>Last checked on Dec 01 at 15:43 UTC.</p>
+<p>Labs not accepted: 7, 8, 14.</p>
+<p>Last checked on Dec 01 at 15:56 UTC.</p>
 </body></html>
