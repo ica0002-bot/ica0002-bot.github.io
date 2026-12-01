@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "elerir-10-1",
       "elerir-10-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "elerir-10-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "elerir-10-1",
+      "elerir-10-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "elerir-10-1"
     ]
@@ -42,18 +54,7 @@
       "elerir-10-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "elerir-10-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "elerir-10-1",
-      "elerir-10-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "elerir-10-1",
       "elerir-10-2"

@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "SinivaalSulev-1",
       "SinivaalSulev-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "SinivaalSulev-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "SinivaalSulev-1",
+      "SinivaalSulev-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "SinivaalSulev-1"
     ]
@@ -42,18 +54,7 @@
       "SinivaalSulev-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "SinivaalSulev-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "SinivaalSulev-1",
-      "SinivaalSulev-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "SinivaalSulev-1",
       "SinivaalSulev-2"

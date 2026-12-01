@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "pilleparits-1",
       "pilleparits-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "pilleparits-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "pilleparits-1",
+      "pilleparits-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "pilleparits-1"
     ]
@@ -42,18 +54,7 @@
       "pilleparits-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "pilleparits-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "pilleparits-1",
-      "pilleparits-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "pilleparits-1",
       "pilleparits-2"

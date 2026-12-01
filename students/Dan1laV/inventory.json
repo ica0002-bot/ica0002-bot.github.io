@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "Dan1laV-1",
       "Dan1laV-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "Dan1laV-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "Dan1laV-1",
+      "Dan1laV-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "Dan1laV-1"
     ]
@@ -42,18 +54,7 @@
       "Dan1laV-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "Dan1laV-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "Dan1laV-1",
-      "Dan1laV-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "Dan1laV-1",
       "Dan1laV-2"

@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "Smarten7-1",
       "Smarten7-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "Smarten7-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "Smarten7-1",
+      "Smarten7-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "Smarten7-1"
     ]
@@ -42,18 +54,7 @@
       "Smarten7-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "Smarten7-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "Smarten7-1",
-      "Smarten7-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "Smarten7-1",
       "Smarten7-2"

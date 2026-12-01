@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "oskarm2026-1",
       "oskarm2026-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "oskarm2026-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "oskarm2026-1",
+      "oskarm2026-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "oskarm2026-1"
     ]
@@ -42,18 +54,7 @@
       "oskarm2026-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "oskarm2026-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "oskarm2026-1",
-      "oskarm2026-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "oskarm2026-1",
       "oskarm2026-2"

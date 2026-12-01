@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "Jekaterina20-1",
       "Jekaterina20-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "Jekaterina20-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "Jekaterina20-1",
+      "Jekaterina20-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "Jekaterina20-1"
     ]
@@ -42,18 +54,7 @@
       "Jekaterina20-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "Jekaterina20-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "Jekaterina20-1",
-      "Jekaterina20-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "Jekaterina20-1",
       "Jekaterina20-2"

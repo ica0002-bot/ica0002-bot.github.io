@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "ofstardustandthebeasts-1",
       "ofstardustandthebeasts-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "ofstardustandthebeasts-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "ofstardustandthebeasts-1",
+      "ofstardustandthebeasts-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "ofstardustandthebeasts-1"
     ]
@@ -42,18 +54,7 @@
       "ofstardustandthebeasts-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "ofstardustandthebeasts-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "ofstardustandthebeasts-1",
-      "ofstardustandthebeasts-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "ofstardustandthebeasts-1",
       "ofstardustandthebeasts-2"

@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "flarycen-1",
       "flarycen-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "flarycen-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "flarycen-1",
+      "flarycen-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "flarycen-1"
     ]
@@ -42,18 +54,7 @@
       "flarycen-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "flarycen-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "flarycen-1",
-      "flarycen-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "flarycen-1",
       "flarycen-2"

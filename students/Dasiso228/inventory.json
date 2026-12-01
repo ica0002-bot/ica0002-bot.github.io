@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "Dasiso228-1",
       "Dasiso228-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "Dasiso228-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "Dasiso228-1",
+      "Dasiso228-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "Dasiso228-1"
     ]
@@ -42,18 +54,7 @@
       "Dasiso228-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "Dasiso228-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "Dasiso228-1",
-      "Dasiso228-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "Dasiso228-1",
       "Dasiso228-2"

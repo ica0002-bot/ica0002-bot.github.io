@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "f0ntx-1",
       "f0ntx-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "f0ntx-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "f0ntx-1",
+      "f0ntx-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "f0ntx-1"
     ]
@@ -42,18 +54,7 @@
       "f0ntx-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "f0ntx-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "f0ntx-1",
-      "f0ntx-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "f0ntx-1",
       "f0ntx-2"

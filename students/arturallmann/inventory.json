@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "arturallmann-1",
       "arturallmann-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "arturallmann-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "arturallmann-1",
+      "arturallmann-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "arturallmann-1"
     ]
@@ -42,18 +54,7 @@
       "arturallmann-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "arturallmann-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "arturallmann-1",
-      "arturallmann-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "arturallmann-1",
       "arturallmann-2"

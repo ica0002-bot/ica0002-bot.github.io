@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "toniskandmaa-1",
       "toniskandmaa-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "toniskandmaa-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "toniskandmaa-1",
+      "toniskandmaa-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "toniskandmaa-1"
     ]
@@ -42,18 +54,7 @@
       "toniskandmaa-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "toniskandmaa-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "toniskandmaa-1",
-      "toniskandmaa-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "toniskandmaa-1",
       "toniskandmaa-2"

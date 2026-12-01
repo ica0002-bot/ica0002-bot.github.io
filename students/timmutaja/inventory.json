@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "timmutaja-1",
       "timmutaja-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "timmutaja-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "timmutaja-1",
+      "timmutaja-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "timmutaja-1"
     ]
@@ -42,18 +54,7 @@
       "timmutaja-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "timmutaja-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "timmutaja-1",
-      "timmutaja-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "timmutaja-1",
       "timmutaja-2"

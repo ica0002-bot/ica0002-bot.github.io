@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "chpart-1",
       "chpart-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "chpart-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "chpart-1",
+      "chpart-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "chpart-1"
     ]
@@ -42,18 +54,7 @@
       "chpart-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "chpart-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "chpart-1",
-      "chpart-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "chpart-1",
       "chpart-2"

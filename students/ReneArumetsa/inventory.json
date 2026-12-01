@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "ReneArumetsa-1",
       "ReneArumetsa-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "ReneArumetsa-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "ReneArumetsa-1",
+      "ReneArumetsa-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "ReneArumetsa-1"
     ]
@@ -42,18 +54,7 @@
       "ReneArumetsa-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "ReneArumetsa-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "ReneArumetsa-1",
-      "ReneArumetsa-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "ReneArumetsa-1",
       "ReneArumetsa-2"

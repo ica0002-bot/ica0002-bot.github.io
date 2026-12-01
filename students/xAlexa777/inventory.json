@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "xAlexa777-1",
       "xAlexa777-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "xAlexa777-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "xAlexa777-1",
+      "xAlexa777-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "xAlexa777-1"
     ]
@@ -42,18 +54,7 @@
       "xAlexa777-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "xAlexa777-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "xAlexa777-1",
-      "xAlexa777-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "xAlexa777-1",
       "xAlexa777-2"

@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "ErikSent-1",
       "ErikSent-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "ErikSent-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "ErikSent-1",
+      "ErikSent-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "ErikSent-1"
     ]
@@ -42,18 +54,7 @@
       "ErikSent-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "ErikSent-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "ErikSent-1",
-      "ErikSent-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "ErikSent-1",
       "ErikSent-2"

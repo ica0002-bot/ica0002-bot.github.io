@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "leotaltech-1",
       "leotaltech-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "leotaltech-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "leotaltech-1",
+      "leotaltech-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "leotaltech-1"
     ]
@@ -42,18 +54,7 @@
       "leotaltech-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "leotaltech-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "leotaltech-1",
-      "leotaltech-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "leotaltech-1",
       "leotaltech-2"

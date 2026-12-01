@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "pavel1b3r-1",
       "pavel1b3r-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "pavel1b3r-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "pavel1b3r-1",
+      "pavel1b3r-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "pavel1b3r-1"
     ]
@@ -42,18 +54,7 @@
       "pavel1b3r-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "pavel1b3r-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "pavel1b3r-1",
-      "pavel1b3r-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "pavel1b3r-1",
       "pavel1b3r-2"

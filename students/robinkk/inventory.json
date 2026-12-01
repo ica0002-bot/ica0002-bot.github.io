@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "robinkk-1",
       "robinkk-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "robinkk-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "robinkk-1",
+      "robinkk-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "robinkk-1"
     ]
@@ -42,18 +54,7 @@
       "robinkk-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "robinkk-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "robinkk-1",
-      "robinkk-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "robinkk-1",
       "robinkk-2"

@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "mt26pr-1",
       "mt26pr-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "mt26pr-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "mt26pr-1",
+      "mt26pr-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "mt26pr-1"
     ]
@@ -42,18 +54,7 @@
       "mt26pr-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "mt26pr-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "mt26pr-1",
-      "mt26pr-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "mt26pr-1",
       "mt26pr-2"

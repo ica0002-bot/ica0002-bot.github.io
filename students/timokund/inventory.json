@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "timokund-1",
       "timokund-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "timokund-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "timokund-1",
+      "timokund-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "timokund-1"
     ]
@@ -42,18 +54,7 @@
       "timokund-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "timokund-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "timokund-1",
-      "timokund-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "timokund-1",
       "timokund-2"

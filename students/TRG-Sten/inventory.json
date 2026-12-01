@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "TRG-Sten-1",
       "TRG-Sten-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "TRG-Sten-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "TRG-Sten-1",
+      "TRG-Sten-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "TRG-Sten-1"
     ]
@@ -42,18 +54,7 @@
       "TRG-Sten-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "TRG-Sten-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "TRG-Sten-1",
-      "TRG-Sten-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "TRG-Sten-1",
       "TRG-Sten-2"

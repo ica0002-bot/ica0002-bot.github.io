@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "LauriLohmus-1",
       "LauriLohmus-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "LauriLohmus-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "LauriLohmus-1",
+      "LauriLohmus-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "LauriLohmus-1"
     ]
@@ -42,18 +54,7 @@
       "LauriLohmus-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "LauriLohmus-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "LauriLohmus-1",
-      "LauriLohmus-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "LauriLohmus-1",
       "LauriLohmus-2"

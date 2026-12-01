@@ -26,18 +26,18 @@
   "grafana_servers": {
     "hosts": []
   },
-  "prometheus_servers": {
+  "lb_servers": {
     "hosts": []
   },
   "loki_servers": {
+    "hosts": []
+  },
+  "prometheus_servers": {
     "hosts": []
   },
   "web_servers": {
     "hosts": [
       "yulssss5676-1"
     ]
-  },
-  "lb_servers": {
-    "hosts": []
   }
 }

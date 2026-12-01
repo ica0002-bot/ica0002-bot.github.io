@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "elsprtna-1",
       "elsprtna-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "elsprtna-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "elsprtna-1",
+      "elsprtna-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "elsprtna-1"
     ]
@@ -42,18 +54,7 @@
       "elsprtna-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "elsprtna-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "elsprtna-1",
-      "elsprtna-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "elsprtna-1",
       "elsprtna-2"

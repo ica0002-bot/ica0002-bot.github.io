@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "us3rop-1",
       "us3rop-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "us3rop-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "us3rop-1"
     ]
@@ -42,18 +54,7 @@
       "us3rop-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "us3rop-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "us3rop-1",
-      "us3rop-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "us3rop-1",
       "us3rop-2"

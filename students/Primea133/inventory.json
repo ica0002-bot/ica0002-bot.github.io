@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "Primea133-1",
       "Primea133-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "Primea133-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "Primea133-1",
+      "Primea133-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "Primea133-1"
     ]
@@ -42,18 +54,7 @@
       "Primea133-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "Primea133-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "Primea133-1",
-      "Primea133-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "Primea133-1",
       "Primea133-2"

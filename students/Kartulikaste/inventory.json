@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "Kartulikaste-1",
       "Kartulikaste-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "Kartulikaste-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "Kartulikaste-1",
+      "Kartulikaste-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "Kartulikaste-1"
     ]
@@ -42,18 +54,7 @@
       "Kartulikaste-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "Kartulikaste-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "Kartulikaste-1",
-      "Kartulikaste-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "Kartulikaste-1",
       "Kartulikaste-2"

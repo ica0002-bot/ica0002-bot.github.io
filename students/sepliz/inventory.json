@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "sepliz-1",
       "sepliz-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "sepliz-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "sepliz-1",
+      "sepliz-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "sepliz-1"
     ]
@@ -42,18 +54,7 @@
       "sepliz-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "sepliz-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "sepliz-1",
-      "sepliz-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "sepliz-1",
       "sepliz-2"

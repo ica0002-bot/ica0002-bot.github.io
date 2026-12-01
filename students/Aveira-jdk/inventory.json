@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "Aveira-jdk-1",
       "Aveira-jdk-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "Aveira-jdk-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "Aveira-jdk-1",
+      "Aveira-jdk-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "Aveira-jdk-1"
     ]
@@ -42,18 +54,7 @@
       "Aveira-jdk-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "Aveira-jdk-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "Aveira-jdk-1",
-      "Aveira-jdk-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "Aveira-jdk-1",
       "Aveira-jdk-2"

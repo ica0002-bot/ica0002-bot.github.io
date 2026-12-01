@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "mavelling-1",
       "mavelling-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "mavelling-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "mavelling-1",
+      "mavelling-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "mavelling-1"
     ]
@@ -42,18 +54,7 @@
       "mavelling-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "mavelling-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "mavelling-1",
-      "mavelling-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "mavelling-1",
       "mavelling-2"

@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "ipoker27-1",
       "ipoker27-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "ipoker27-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "ipoker27-1",
+      "ipoker27-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "ipoker27-1"
     ]
@@ -42,18 +54,7 @@
       "ipoker27-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "ipoker27-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "ipoker27-1",
-      "ipoker27-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "ipoker27-1",
       "ipoker27-2"

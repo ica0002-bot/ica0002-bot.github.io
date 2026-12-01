@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "T-Dourgarian-1",
       "T-Dourgarian-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "T-Dourgarian-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "T-Dourgarian-1",
+      "T-Dourgarian-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "T-Dourgarian-1"
     ]
@@ -42,18 +54,7 @@
       "T-Dourgarian-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "T-Dourgarian-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "T-Dourgarian-1",
-      "T-Dourgarian-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "T-Dourgarian-1",
       "T-Dourgarian-2"

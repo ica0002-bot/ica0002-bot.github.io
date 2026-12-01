@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "Sven229-1",
       "Sven229-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "Sven229-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "Sven229-1",
+      "Sven229-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "Sven229-1"
     ]
@@ -42,18 +54,7 @@
       "Sven229-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "Sven229-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "Sven229-1",
-      "Sven229-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "Sven229-1",
       "Sven229-2"

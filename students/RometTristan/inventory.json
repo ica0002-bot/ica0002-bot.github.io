@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "RometTristan-1",
       "RometTristan-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "RometTristan-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "RometTristan-1",
+      "RometTristan-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "RometTristan-1"
     ]
@@ -42,18 +54,7 @@
       "RometTristan-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "RometTristan-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "RometTristan-1",
-      "RometTristan-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "RometTristan-1",
       "RometTristan-2"

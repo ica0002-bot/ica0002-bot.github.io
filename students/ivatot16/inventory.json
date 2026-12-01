@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "ivatot16-1",
       "ivatot16-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "ivatot16-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "ivatot16-1",
+      "ivatot16-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "ivatot16-1"
     ]
@@ -42,18 +54,7 @@
       "ivatot16-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "ivatot16-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "ivatot16-1",
-      "ivatot16-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "ivatot16-1",
       "ivatot16-2"

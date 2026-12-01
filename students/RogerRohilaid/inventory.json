@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "RogerRohilaid-1",
       "RogerRohilaid-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "RogerRohilaid-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "RogerRohilaid-1",
+      "RogerRohilaid-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "RogerRohilaid-1"
     ]
@@ -42,18 +54,7 @@
       "RogerRohilaid-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "RogerRohilaid-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "RogerRohilaid-1",
-      "RogerRohilaid-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "RogerRohilaid-1",
       "RogerRohilaid-2"

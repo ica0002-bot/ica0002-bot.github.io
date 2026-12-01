@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "bombastik01-1",
       "bombastik01-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "bombastik01-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "bombastik01-1",
+      "bombastik01-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "bombastik01-1"
     ]
@@ -42,18 +54,7 @@
       "bombastik01-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "bombastik01-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "bombastik01-1",
-      "bombastik01-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "bombastik01-1",
       "bombastik01-2"

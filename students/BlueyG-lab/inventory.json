@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "BlueyG-lab-1",
       "BlueyG-lab-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "BlueyG-lab-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "BlueyG-lab-1",
+      "BlueyG-lab-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "BlueyG-lab-1"
     ]
@@ -42,18 +54,7 @@
       "BlueyG-lab-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "BlueyG-lab-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "BlueyG-lab-1",
-      "BlueyG-lab-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "BlueyG-lab-1",
       "BlueyG-lab-2"

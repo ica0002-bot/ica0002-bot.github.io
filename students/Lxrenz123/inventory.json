@@ -29,10 +29,22 @@
   },
   "dns_servers": {
     "hosts": [
+      "Lxrenz123-1",
       "Lxrenz123-2"
     ]
   },
   "grafana_servers": {
+    "hosts": [
+      "Lxrenz123-1"
+    ]
+  },
+  "lb_servers": {
+    "hosts": [
+      "Lxrenz123-1",
+      "Lxrenz123-2"
+    ]
+  },
+  "loki_servers": {
     "hosts": [
       "Lxrenz123-1"
     ]
@@ -42,18 +54,7 @@
       "Lxrenz123-2"
     ]
   },
-  "loki_servers": {
-    "hosts": [
-      "Lxrenz123-1"
-    ]
-  },
   "web_servers": {
-    "hosts": [
-      "Lxrenz123-1",
-      "Lxrenz123-2"
-    ]
-  },
-  "lb_servers": {
     "hosts": [
       "Lxrenz123-1",
       "Lxrenz123-2"
