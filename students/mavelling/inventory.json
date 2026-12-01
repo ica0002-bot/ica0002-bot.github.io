@@ -6,17 +6,13 @@
       },
       "mavelling-2": {
         "ansible_port": 8122
-      },
-      "mavelling-3": {
-        "ansible_port": 7722
       }
     }
   },
   "all": {
     "hosts": [
       "mavelling-1",
-      "mavelling-2",
-      "mavelling-3"
+      "mavelling-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -26,24 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "mavelling-1",
+      "mavelling-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "mavelling-1",
+      "mavelling-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "mavelling-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "mavelling-1",
+      "mavelling-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "mavelling-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "mavelling-2"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "mavelling-1",
+      "mavelling-2"
+    ]
   }
 }

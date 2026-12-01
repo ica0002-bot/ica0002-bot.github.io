@@ -1,23 +1,9 @@
 {
   "_meta": {
-    "hostvars": {
-      "rasble-1": {
-        "ansible_port": 48022
-      },
-      "rasble-2": {
-        "ansible_port": 48922
-      },
-      "rasble-3": {
-        "ansible_port": 47122
-      }
-    }
+    "hostvars": {}
   },
   "all": {
-    "hosts": [
-      "rasble-1",
-      "rasble-2",
-      "rasble-3"
-    ],
+    "hosts": [],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,

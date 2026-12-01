@@ -2,21 +2,13 @@
   "_meta": {
     "hostvars": {
       "madpaj-1": {
-        "ansible_port": 222
-      },
-      "madpaj-2": {
-        "ansible_port": 19622
-      },
-      "madpaj-3": {
-        "ansible_port": 622
+        "ansible_port": 20022
       }
     }
   },
   "all": {
     "hosts": [
-      "madpaj-1",
-      "madpaj-2",
-      "madpaj-3"
+      "madpaj-1"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -44,6 +36,8 @@
     "hosts": []
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "madpaj-1"
+    ]
   }
 }

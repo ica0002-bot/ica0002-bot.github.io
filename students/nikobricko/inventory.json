@@ -5,7 +5,7 @@
         "ansible_port": 48122
       },
       "nikobricko-2": {
-        "ansible_port": 50822
+        "ansible_port": 36622
       }
     }
   },

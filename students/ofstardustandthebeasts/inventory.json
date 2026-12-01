@@ -6,17 +6,13 @@
       },
       "ofstardustandthebeasts-2": {
         "ansible_port": 1922
-      },
-      "ofstardustandthebeasts-3": {
-        "ansible_port": 4522
       }
     }
   },
   "all": {
     "hosts": [
       "ofstardustandthebeasts-1",
-      "ofstardustandthebeasts-2",
-      "ofstardustandthebeasts-3"
+      "ofstardustandthebeasts-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -26,24 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "ofstardustandthebeasts-1",
+      "ofstardustandthebeasts-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "ofstardustandthebeasts-1",
+      "ofstardustandthebeasts-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "ofstardustandthebeasts-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "ofstardustandthebeasts-1",
+      "ofstardustandthebeasts-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "ofstardustandthebeasts-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "ofstardustandthebeasts-2"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "ofstardustandthebeasts-1",
+      "ofstardustandthebeasts-2"
+    ]
   }
 }
