@@ -51,14 +51,14 @@
 
 <tr><td>DNS server</td><td>192.168.43.56:53</td><td>192.168.43.105:53</td><td class="ok">2/2 up</td></tr>
 <tr><td>PTR records</td><td>p0ts-1.umbrella.corp.</td><td>p0ts-2.umbrella.corp.</td><td class="ok">2/2 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:31280">http://193.40.157.25:31280</a></td><td>---</td><td class="fail">1/2 up</td></tr>
-<tr><td>Prometheus</td><td><a href="http://193.40.157.25:31280/prometheus">http://193.40.157.25:31280/prometheus</a> -- <span class="fail">HTTP 404</span></td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:31280">http://193.40.157.25:31280</a></td><td><a href="http://193.40.157.25:36180">http://193.40.157.25:36180</a></td><td class="ok">2/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:36180/prometheus">http://193.40.157.25:36180/prometheus</a></td><td class="ok">1/1 up</td></tr>
 <tr><td>Grafana</td><td><a href="http://193.40.157.25:31280/grafana">http://193.40.157.25:31280/grafana</a></td><td>---</td><td class="ok">1/1 up</td></tr>
 <tr><td>Web app HA </td><td><a href="http://193.40.157.25:31288">http://193.40.157.25:31288</a></td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
-<li><span class="ok">Ok</span>: GitHub repository is set up correctly.</li>
+<li><span class="fail">Problem</span>: GitHub repository is not ready: either it is named incorrectly, not private, or your public key is missing.</li>
 <li><span class="ok">Ok</span>: <code>ansible.cfg</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_restore.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
@@ -86,6 +86,6 @@
 <li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
-<p>All good so far.</p>
-<p>Last checked on Dec 01 at 22:32 UTC.</p>
+<p>A few problems found.</p>
+<p>Last checked on Dec 01 at 23:03 UTC.</p>
 </body></html>

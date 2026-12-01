@@ -1,6 +1,9 @@
 {
   "_meta": {
     "hostvars": {
+      "0HaPa-1": {
+        "ansible_port": 36022
+      },
       "0HaPa-2": {
         "ansible_port": 38022
       }
@@ -8,6 +11,7 @@
   },
   "all": {
     "hosts": [
+      "0HaPa-1",
       "0HaPa-2"
     ],
     "vars": {
@@ -18,25 +22,41 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "0HaPa-1",
+      "0HaPa-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "0HaPa-1",
+      "0HaPa-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "0HaPa-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "0HaPa-1",
+      "0HaPa-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "0HaPa-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "0HaPa-2"
+    ]
   },
   "web_servers": {
     "hosts": [
+      "0HaPa-1",
       "0HaPa-2"
     ]
   }
