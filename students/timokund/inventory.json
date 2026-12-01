@@ -8,7 +8,7 @@
         "ansible_port": 32722
       },
       "timokund-3": {
-        "ansible_port": 48322
+        "ansible_port": 27922
       }
     }
   },

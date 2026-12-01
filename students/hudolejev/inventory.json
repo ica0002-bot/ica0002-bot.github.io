@@ -1,23 +1,9 @@
 {
   "_meta": {
-    "hostvars": {
-      "hudolejev-1": {
-        "ansible_port": 47322
-      },
-      "hudolejev-2": {
-        "ansible_port": 47722
-      },
-      "hudolejev-3": {
-        "ansible_port": 37422
-      }
-    }
+    "hostvars": {}
   },
   "all": {
-    "hosts": [
-      "hudolejev-1",
-      "hudolejev-2",
-      "hudolejev-3"
-    ],
+    "hosts": [],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,

@@ -1,23 +1,9 @@
 {
   "_meta": {
-    "hostvars": {
-      "RobinRohilaid-1": {
-        "ansible_port": 31122
-      },
-      "RobinRohilaid-2": {
-        "ansible_port": 42022
-      },
-      "RobinRohilaid-3": {
-        "ansible_port": 44522
-      }
-    }
+    "hostvars": {}
   },
   "all": {
-    "hosts": [
-      "RobinRohilaid-1",
-      "RobinRohilaid-2",
-      "RobinRohilaid-3"
-    ],
+    "hosts": [],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,

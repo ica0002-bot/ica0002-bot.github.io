@@ -1,23 +1,9 @@
 {
   "_meta": {
-    "hostvars": {
-      "xmyssu-1": {
-        "ansible_port": 47422
-      },
-      "xmyssu-2": {
-        "ansible_port": 38222
-      },
-      "xmyssu-3": {
-        "ansible_port": 35722
-      }
-    }
+    "hostvars": {}
   },
   "all": {
-    "hosts": [
-      "xmyssu-1",
-      "xmyssu-2",
-      "xmyssu-3"
-    ],
+    "hosts": [],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,

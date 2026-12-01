@@ -5,7 +5,7 @@
         "ansible_port": 8222
       },
       "whosandrey-2": {
-        "ansible_port": 2522
+        "ansible_port": 19822
       },
       "whosandrey-3": {
         "ansible_port": 4222

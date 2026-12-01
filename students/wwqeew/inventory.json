@@ -8,7 +8,7 @@
         "ansible_port": 19022
       },
       "wwqeew-3": {
-        "ansible_port": 20022
+        "ansible_port": 16022
       }
     }
   },
@@ -16,7 +16,6 @@
     "hosts": [
       "wwqeew-1",
       "wwqeew-2",
-      "wwqeew-3",
       "wwqeew-3"
     ],
     "vars": {

@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "vuryy-1": {
+        "ansible_port": 47622
+      },
+      "vuryy-2": {
+        "ansible_port": 37622
+      },
+      "vuryy-3": {
+        "ansible_port": 37222
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "vuryy-1",
+      "vuryy-2",
+      "vuryy-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
