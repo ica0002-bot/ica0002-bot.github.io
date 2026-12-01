@@ -6,13 +6,17 @@
       },
       "dakaro123-2": {
         "ansible_port": 48422
+      },
+      "dakaro123-3": {
+        "ansible_port": 34722
       }
     }
   },
   "all": {
     "hosts": [
       "dakaro123-1",
-      "dakaro123-2"
+      "dakaro123-2",
+      "dakaro123-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +26,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "dakaro123-1",
-      "dakaro123-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "dakaro123-1",
-      "dakaro123-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "dakaro123-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "dakaro123-1",
-      "dakaro123-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "dakaro123-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "dakaro123-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "dakaro123-1",
-      "dakaro123-2"
-    ]
+    "hosts": []
   }
 }

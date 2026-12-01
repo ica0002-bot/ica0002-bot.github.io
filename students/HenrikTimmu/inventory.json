@@ -6,13 +6,17 @@
       },
       "HenrikTimmu-2": {
         "ansible_port": 28022
+      },
+      "HenrikTimmu-3": {
+        "ansible_port": 49522
       }
     }
   },
   "all": {
     "hosts": [
       "HenrikTimmu-1",
-      "HenrikTimmu-2"
+      "HenrikTimmu-2",
+      "HenrikTimmu-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +26,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "HenrikTimmu-1",
-      "HenrikTimmu-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "HenrikTimmu-1",
-      "HenrikTimmu-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "HenrikTimmu-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "HenrikTimmu-1",
-      "HenrikTimmu-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "HenrikTimmu-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "HenrikTimmu-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "HenrikTimmu-1",
-      "HenrikTimmu-2"
-    ]
+    "hosts": []
   }
 }

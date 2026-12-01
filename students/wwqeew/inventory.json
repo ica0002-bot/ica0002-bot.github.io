@@ -6,13 +6,18 @@
       },
       "wwqeew-2": {
         "ansible_port": 19022
+      },
+      "wwqeew-3": {
+        "ansible_port": 20022
       }
     }
   },
   "all": {
     "hosts": [
       "wwqeew-1",
-      "wwqeew-2"
+      "wwqeew-2",
+      "wwqeew-3",
+      "wwqeew-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +27,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "wwqeew-1",
-      "wwqeew-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "wwqeew-1",
-      "wwqeew-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "wwqeew-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "wwqeew-1",
-      "wwqeew-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "wwqeew-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "wwqeew-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "wwqeew-1",
-      "wwqeew-2"
-    ]
+    "hosts": []
   }
 }

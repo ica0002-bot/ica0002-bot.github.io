@@ -6,13 +6,17 @@
       },
       "flarycen-2": {
         "ansible_port": 38022
+      },
+      "flarycen-3": {
+        "ansible_port": 43222
       }
     }
   },
   "all": {
     "hosts": [
       "flarycen-1",
-      "flarycen-2"
+      "flarycen-2",
+      "flarycen-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +26,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "flarycen-1",
-      "flarycen-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "flarycen-1",
-      "flarycen-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "flarycen-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "flarycen-1",
-      "flarycen-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "flarycen-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "flarycen-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "flarycen-1",
-      "flarycen-2"
-    ]
+    "hosts": []
   }
 }

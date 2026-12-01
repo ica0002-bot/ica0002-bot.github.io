@@ -6,13 +6,17 @@
       },
       "ivatot16-2": {
         "ansible_port": 21822
+      },
+      "ivatot16-3": {
+        "ansible_port": 10022
       }
     }
   },
   "all": {
     "hosts": [
       "ivatot16-1",
-      "ivatot16-2"
+      "ivatot16-2",
+      "ivatot16-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +26,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "ivatot16-1",
-      "ivatot16-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "ivatot16-1",
-      "ivatot16-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "ivatot16-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "ivatot16-1",
-      "ivatot16-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "ivatot16-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "ivatot16-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "ivatot16-1",
-      "ivatot16-2"
-    ]
+    "hosts": []
   }
 }

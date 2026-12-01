@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "kamil-jpg-1": {
+        "ansible_port": 3122
+      },
+      "kamil-jpg-2": {
+        "ansible_port": 15622
+      },
+      "kamil-jpg-3": {
+        "ansible_port": 11922
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "kamil-jpg-1",
+      "kamil-jpg-2",
+      "kamil-jpg-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,

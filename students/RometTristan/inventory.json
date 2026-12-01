@@ -6,13 +6,17 @@
       },
       "RometTristan-2": {
         "ansible_port": 36322
+      },
+      "RometTristan-3": {
+        "ansible_port": 46722
       }
     }
   },
   "all": {
     "hosts": [
       "RometTristan-1",
-      "RometTristan-2"
+      "RometTristan-2",
+      "RometTristan-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +26,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "RometTristan-1",
-      "RometTristan-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "RometTristan-1",
-      "RometTristan-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "RometTristan-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "RometTristan-1",
-      "RometTristan-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "RometTristan-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "RometTristan-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "RometTristan-1",
-      "RometTristan-2"
-    ]
+    "hosts": []
   }
 }

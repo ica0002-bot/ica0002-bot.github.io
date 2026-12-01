@@ -6,13 +6,17 @@
       },
       "eZlanek-2": {
         "ansible_port": 25322
+      },
+      "eZlanek-3": {
+        "ansible_port": 3422
       }
     }
   },
   "all": {
     "hosts": [
       "eZlanek-1",
-      "eZlanek-2"
+      "eZlanek-2",
+      "eZlanek-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +26,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "eZlanek-1",
-      "eZlanek-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "eZlanek-1",
-      "eZlanek-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "eZlanek-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "eZlanek-1",
-      "eZlanek-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "eZlanek-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "eZlanek-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "eZlanek-1",
-      "eZlanek-2"
-    ]
+    "hosts": []
   }
 }

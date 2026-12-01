@@ -2,17 +2,21 @@
   "_meta": {
     "hostvars": {
       "MrMihasha-1": {
-        "ansible_port": 12122
+        "ansible_port": 5722
       },
       "MrMihasha-2": {
-        "ansible_port": 5622
+        "ansible_port": 18622
+      },
+      "MrMihasha-3": {
+        "ansible_port": 17122
       }
     }
   },
   "all": {
     "hosts": [
       "MrMihasha-1",
-      "MrMihasha-2"
+      "MrMihasha-2",
+      "MrMihasha-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +26,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "MrMihasha-1",
-      "MrMihasha-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "MrMihasha-1",
-      "MrMihasha-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "MrMihasha-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "MrMihasha-1",
-      "MrMihasha-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "MrMihasha-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "MrMihasha-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "MrMihasha-1",
-      "MrMihasha-2"
-    ]
+    "hosts": []
   }
 }

@@ -6,13 +6,17 @@
       },
       "f0ntx-2": {
         "ansible_port": 49222
+      },
+      "f0ntx-3": {
+        "ansible_port": 49022
       }
     }
   },
   "all": {
     "hosts": [
       "f0ntx-1",
-      "f0ntx-2"
+      "f0ntx-2",
+      "f0ntx-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +26,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "f0ntx-1",
-      "f0ntx-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "f0ntx-1",
-      "f0ntx-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "f0ntx-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "f0ntx-1",
-      "f0ntx-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "f0ntx-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "f0ntx-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "f0ntx-1",
-      "f0ntx-2"
-    ]
+    "hosts": []
   }
 }

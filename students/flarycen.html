@@ -18,7 +18,7 @@
 
 <tr><td>flarycen-2</td><td>192.168.43.124</td><td>ubuntu@193.40.157.25 port 38022</td><td><a href="http://193.40.157.25:38080">http://193.40.157.25:38080</a></td><td><a href="http://193.40.157.25:38088">http://193.40.157.25:38088</a></td></tr>
 
-<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-slave">lab 14 tasks</a> to get your third machine.</td></tr>
+<tr><td>flarycen-3</td><td>192.168.43.176</td><td>ubuntu@193.40.157.25 port 43222</td><td><a href="http://193.40.157.25:43280">http://193.40.157.25:43280</a></td><td><a href="http://193.40.157.25:43288">http://193.40.157.25:43288</a></td></tr>
 
 </table>
 
@@ -47,17 +47,17 @@
 <h2>Services</h2>
 <table>
 <table>
-<tr><th>Service</th><th>flarycen-1</th><th>flarycen-2</th><th>Status</th></tr>
+<tr><th>Service</th><th>flarycen-1</th><th>flarycen-2</th><th>flarycen-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
-<li><span class="ok">Ok</span>: GitHub repository is set up correctly.</li>
+<li><span class="fail">Problem</span>: GitHub repository is not ready: either it is named incorrectly, not private, or your public key is missing.</li>
 <li><span class="ok">Ok</span>: <code>ansible.cfg</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_restore.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
@@ -86,6 +86,6 @@
 <li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
-<p>All good so far.</p>
-<p>Last checked on Dec 01 at 16:01 UTC.</p>
+<p>A few problems found.</p>
+<p>Last checked on Dec 01 at 16:12 UTC.</p>
 </body></html>
