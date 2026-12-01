@@ -3,12 +3,16 @@
     "hostvars": {
       "Cantfindmysocks-1": {
         "ansible_port": 5422
+      },
+      "Cantfindmysocks-2": {
+        "ansible_port": 12822
       }
     }
   },
   "all": {
     "hosts": [
-      "Cantfindmysocks-1"
+      "Cantfindmysocks-1",
+      "Cantfindmysocks-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Cantfindmysocks-1",
+      "Cantfindmysocks-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Cantfindmysocks-1",
+      "Cantfindmysocks-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Cantfindmysocks-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Cantfindmysocks-1",
+      "Cantfindmysocks-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Cantfindmysocks-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Cantfindmysocks-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "Cantfindmysocks-1"
+      "Cantfindmysocks-1",
+      "Cantfindmysocks-2"
     ]
   }
 }
