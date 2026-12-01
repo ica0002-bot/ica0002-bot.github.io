@@ -6,17 +6,13 @@
       },
       "Alirza1-2": {
         "ansible_port": 12422
-      },
-      "Alirza1-3": {
-        "ansible_port": 14522
       }
     }
   },
   "all": {
     "hosts": [
       "Alirza1-1",
-      "Alirza1-2",
-      "Alirza1-3"
+      "Alirza1-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -26,24 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Alirza1-1",
+      "Alirza1-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Alirza1-1",
+      "Alirza1-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Alirza1-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Alirza1-1",
+      "Alirza1-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Alirza1-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Alirza1-2"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "Alirza1-1",
+      "Alirza1-2"
+    ]
   }
 }

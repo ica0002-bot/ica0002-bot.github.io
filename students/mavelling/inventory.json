@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "mavelling-1": {
+        "ansible_port": 10422
+      },
+      "mavelling-2": {
+        "ansible_port": 8122
+      },
+      "mavelling-3": {
+        "ansible_port": 7722
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "mavelling-1",
+      "mavelling-2",
+      "mavelling-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,

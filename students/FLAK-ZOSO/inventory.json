@@ -6,17 +6,13 @@
       },
       "FLAK-ZOSO-2": {
         "ansible_port": 39022
-      },
-      "FLAK-ZOSO-3": {
-        "ansible_port": 36222
       }
     }
   },
   "all": {
     "hosts": [
       "FLAK-ZOSO-1",
-      "FLAK-ZOSO-2",
-      "FLAK-ZOSO-3"
+      "FLAK-ZOSO-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -26,24 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "FLAK-ZOSO-1",
+      "FLAK-ZOSO-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "FLAK-ZOSO-1",
+      "FLAK-ZOSO-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "FLAK-ZOSO-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "FLAK-ZOSO-1",
+      "FLAK-ZOSO-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "FLAK-ZOSO-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "FLAK-ZOSO-2"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "FLAK-ZOSO-1",
+      "FLAK-ZOSO-2"
+    ]
   }
 }
