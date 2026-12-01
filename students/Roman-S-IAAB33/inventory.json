@@ -1,9 +1,19 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "Roman-S-IAAB33-1": {
+        "ansible_port": 29622
+      },
+      "Roman-S-IAAB33-2": {
+        "ansible_port": 31622
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "Roman-S-IAAB33-1",
+      "Roman-S-IAAB33-2"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Roman-S-IAAB33-1",
+      "Roman-S-IAAB33-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Roman-S-IAAB33-1",
+      "Roman-S-IAAB33-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Roman-S-IAAB33-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Roman-S-IAAB33-1",
+      "Roman-S-IAAB33-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Roman-S-IAAB33-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Roman-S-IAAB33-2"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "Roman-S-IAAB33-1",
+      "Roman-S-IAAB33-2"
+    ]
   }
 }
