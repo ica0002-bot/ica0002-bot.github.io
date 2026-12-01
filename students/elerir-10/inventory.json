@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "elerir-10-1": {
-        "ansible_port": 17722
+        "ansible_port": 9322
       },
       "elerir-10-2": {
-        "ansible_port": 10722
+        "ansible_port": 19422
       }
     }
   },
