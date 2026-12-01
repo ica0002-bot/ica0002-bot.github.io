@@ -6,17 +6,13 @@
       },
       "us3rop-2": {
         "ansible_port": 12622
-      },
-      "us3rop-3": {
-        "ansible_port": 22222
       }
     }
   },
   "all": {
     "hosts": [
       "us3rop-1",
-      "us3rop-2",
-      "us3rop-3"
+      "us3rop-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -26,24 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-2"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2"
+    ]
   }
 }
