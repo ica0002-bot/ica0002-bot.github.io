@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "algertg-1": {
-        "ansible_port": 33622
+        "ansible_port": 11122
       },
       "algertg-2": {
-        "ansible_port": 42722
+        "ansible_port": 4122
       }
     }
   },

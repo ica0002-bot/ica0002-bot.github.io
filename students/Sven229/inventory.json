@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Sven229-1": {
-        "ansible_port": 38222
+        "ansible_port": 6822
       },
       "Sven229-2": {
-        "ansible_port": 39022
+        "ansible_port": 24422
       }
     }
   },

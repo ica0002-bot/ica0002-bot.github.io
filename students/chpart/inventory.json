@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "chpart-1": {
-        "ansible_port": 33722
+        "ansible_port": 11822
       },
       "chpart-2": {
-        "ansible_port": 33222
+        "ansible_port": 19522
       }
     }
   },

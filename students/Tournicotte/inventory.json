@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Tournicotte-1": {
-        "ansible_port": 6422
+        "ansible_port": 31122
       },
       "Tournicotte-2": {
-        "ansible_port": 25122
+        "ansible_port": 41922
       }
     }
   },

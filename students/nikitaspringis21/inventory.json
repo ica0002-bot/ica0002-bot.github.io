@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "nikitaspringis21-1": {
-        "ansible_port": 22922
+        "ansible_port": 40822
       },
       "nikitaspringis21-2": {
-        "ansible_port": 7522
+        "ansible_port": 47522
       }
     }
   },

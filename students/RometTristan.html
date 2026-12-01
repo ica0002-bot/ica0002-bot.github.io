@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>RometTristan-1</td><td>192.168.42.79</td><td>ubuntu@193.40.157.25 port 7922</td><td><a href="http://193.40.157.25:7980">http://193.40.157.25:7980</a></td><td><a href="http://193.40.157.25:7988">http://193.40.157.25:7988</a></td></tr>
+<tr><td>RometTristan-1</td><td>192.168.43.232</td><td>ubuntu@193.40.157.25 port 48822</td><td><a href="http://193.40.157.25:48880">http://193.40.157.25:48880</a></td><td><a href="http://193.40.157.25:48888">http://193.40.157.25:48888</a></td></tr>
 
-<tr><td>RometTristan-2</td><td>192.168.42.249</td><td>ubuntu@193.40.157.25 port 24922</td><td><a href="http://193.40.157.25:24980">http://193.40.157.25:24980</a></td><td><a href="http://193.40.157.25:24988">http://193.40.157.25:24988</a></td></tr>
+<tr><td>RometTristan-2</td><td>192.168.43.149</td><td>ubuntu@193.40.157.25 port 40522</td><td><a href="http://193.40.157.25:40580">http://193.40.157.25:40580</a></td><td><a href="http://193.40.157.25:40588">http://193.40.157.25:40588</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-slave">lab 14 tasks</a> to get your third machine.</td></tr>
 
@@ -49,11 +49,11 @@
 <table>
 <tr><th>Service</th><th>RometTristan-1</th><th>RometTristan-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>192.168.42.249:53</td><td class="ok">1/1 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:7980">http://193.40.157.25:7980</a></td><td><a href="http://193.40.157.25:24980">http://193.40.157.25:24980</a></td><td class="ok">2/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:24980/prometheus">http://193.40.157.25:24980/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:7980/grafana">http://193.40.157.25:7980/grafana</a></td><td>---</td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:7988">http://193.40.157.25:7988</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -86,5 +86,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 01 at 01:00 UTC.</p>
+<p>Last checked on Dec 01 at 03:38 UTC.</p>
 </body></html>

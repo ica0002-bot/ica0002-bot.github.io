@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "MarkusLehtla-1": {
-        "ansible_port": 40922
+        "ansible_port": 16022
       },
       "MarkusLehtla-2": {
-        "ansible_port": 47822
+        "ansible_port": 12022
       }
     }
   },

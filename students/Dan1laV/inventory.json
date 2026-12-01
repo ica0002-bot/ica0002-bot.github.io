@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Dan1laV-1": {
-        "ansible_port": 10222
+        "ansible_port": 48722
       },
       "Dan1laV-2": {
-        "ansible_port": 12122
+        "ansible_port": 49022
       }
     }
   },

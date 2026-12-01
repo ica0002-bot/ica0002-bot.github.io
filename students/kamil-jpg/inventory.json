@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "kamil-jpg-1": {
-        "ansible_port": 45822
+        "ansible_port": 13022
       },
       "kamil-jpg-2": {
-        "ansible_port": 50022
+        "ansible_port": 4722
       }
     }
   },

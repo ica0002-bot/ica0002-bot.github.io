@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "T-Dourgarian-1": {
-        "ansible_port": 1422
+        "ansible_port": 49922
       },
       "T-Dourgarian-2": {
-        "ansible_port": 2622
+        "ansible_port": 36422
       }
     }
   },
