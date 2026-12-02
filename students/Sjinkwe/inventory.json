@@ -3,12 +3,16 @@
     "hostvars": {
       "Sjinkwe-1": {
         "ansible_port": 28122
+      },
+      "Sjinkwe-2": {
+        "ansible_port": 28322
       }
     }
   },
   "all": {
     "hosts": [
-      "Sjinkwe-1"
+      "Sjinkwe-1",
+      "Sjinkwe-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Sjinkwe-1",
+      "Sjinkwe-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Sjinkwe-1",
+      "Sjinkwe-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Sjinkwe-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Sjinkwe-1",
+      "Sjinkwe-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Sjinkwe-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Sjinkwe-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "Sjinkwe-1"
+      "Sjinkwe-1",
+      "Sjinkwe-2"
     ]
   }
 }

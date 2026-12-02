@@ -1,9 +1,19 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "zhiyun-wang-1": {
+        "ansible_port": 9022
+      },
+      "zhiyun-wang-2": {
+        "ansible_port": 20222
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "zhiyun-wang-1",
+      "zhiyun-wang-2"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "zhiyun-wang-1",
+      "zhiyun-wang-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "zhiyun-wang-1",
+      "zhiyun-wang-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "zhiyun-wang-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "zhiyun-wang-1",
+      "zhiyun-wang-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "zhiyun-wang-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "zhiyun-wang-2"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "zhiyun-wang-1",
+      "zhiyun-wang-2"
+    ]
   }
 }
