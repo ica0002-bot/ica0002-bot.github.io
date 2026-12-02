@@ -3,12 +3,16 @@
     "hostvars": {
       "jaleev1-1": {
         "ansible_port": 17922
+      },
+      "jaleev1-2": {
+        "ansible_port": 3522
       }
     }
   },
   "all": {
     "hosts": [
-      "jaleev1-1"
+      "jaleev1-1",
+      "jaleev1-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "jaleev1-1",
+      "jaleev1-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "jaleev1-1",
+      "jaleev1-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "jaleev1-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "jaleev1-1",
+      "jaleev1-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "jaleev1-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "jaleev1-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "jaleev1-1"
+      "jaleev1-1",
+      "jaleev1-2"
     ]
   }
 }
