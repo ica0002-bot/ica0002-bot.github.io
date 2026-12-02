@@ -1,9 +1,15 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "madpaj-1": {
+        "ansible_port": 46822
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "madpaj-1"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -30,6 +36,8 @@
     "hosts": []
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "madpaj-1"
+    ]
   }
 }
