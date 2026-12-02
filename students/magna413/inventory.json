@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "magna413-1": {
-        "ansible_port": 32222
+        "ansible_port": 40522
       },
       "magna413-2": {
-        "ansible_port": 42322
+        "ansible_port": 44522
       }
     }
   },
