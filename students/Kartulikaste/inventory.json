@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Kartulikaste-1": {
-        "ansible_port": 9322
+        "ansible_port": 30622
       },
       "Kartulikaste-2": {
-        "ansible_port": 1322
+        "ansible_port": 45522
       }
     }
   },

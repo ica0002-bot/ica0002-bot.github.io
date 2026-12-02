@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>ErikSent-1</td><td>192.168.42.207</td><td>ubuntu@193.40.157.25 port 20722</td><td><a href="http://193.40.157.25:20780">http://193.40.157.25:20780</a></td><td><a href="http://193.40.157.25:20788">http://193.40.157.25:20788</a></td></tr>
+<tr><td>ErikSent-1</td><td>192.168.43.156</td><td>ubuntu@193.40.157.25 port 41222</td><td><a href="http://193.40.157.25:41280">http://193.40.157.25:41280</a></td><td><a href="http://193.40.157.25:41288">http://193.40.157.25:41288</a></td></tr>
 
-<tr><td>ErikSent-2</td><td>192.168.42.246</td><td>ubuntu@193.40.157.25 port 24622</td><td><a href="http://193.40.157.25:24680">http://193.40.157.25:24680</a></td><td><a href="http://193.40.157.25:24688">http://193.40.157.25:24688</a></td></tr>
+<tr><td>ErikSent-2</td><td>192.168.43.111</td><td>ubuntu@193.40.157.25 port 36722</td><td><a href="http://193.40.157.25:36780">http://193.40.157.25:36780</a></td><td><a href="http://193.40.157.25:36788">http://193.40.157.25:36788</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-slave">lab 14 tasks</a> to get your third machine.</td></tr>
 
@@ -49,15 +49,15 @@
 <table>
 <tr><th>Service</th><th>ErikSent-1</th><th>ErikSent-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>192.168.42.246:53</td><td class="fail">1/2 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:20780">http://193.40.157.25:20780</a></td><td><a href="http://193.40.157.25:24680">http://193.40.157.25:24680</a></td><td class="ok">2/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:24680/prometheus">http://193.40.157.25:24680/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:20780/grafana">http://193.40.157.25:20780/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:24680/grafana">http://193.40.157.25:24680/grafana</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:20788">http://193.40.157.25:20788</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
-<li><span class="ok">Ok</span>: GitHub repository is set up correctly.</li>
+<li><span class="fail">Problem</span>: GitHub repository is not ready: either it is named incorrectly, not private, or your public key is missing.</li>
 <li><span class="ok">Ok</span>: <code>ansible.cfg</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_restore.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
@@ -85,6 +85,6 @@
 <li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
-<p>All good so far.</p>
-<p>Last checked on Dec 02 at 00:33 UTC.</p>
+<p>A few problems found.</p>
+<p>Last checked on Dec 02 at 03:35 UTC.</p>
 </body></html>

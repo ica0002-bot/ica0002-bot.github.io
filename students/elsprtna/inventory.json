@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "elsprtna-1": {
-        "ansible_port": 14322
+        "ansible_port": 36422
       },
       "elsprtna-2": {
-        "ansible_port": 20522
+        "ansible_port": 26722
       }
     }
   },

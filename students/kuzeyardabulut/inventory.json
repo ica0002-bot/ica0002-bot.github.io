@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "kuzeyardabulut-1": {
-        "ansible_port": 14722
+        "ansible_port": 30322
       },
       "kuzeyardabulut-2": {
-        "ansible_port": 15322
+        "ansible_port": 33622
       }
     }
   },

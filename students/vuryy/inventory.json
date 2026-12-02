@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "vuryy-1": {
-        "ansible_port": 38922
+        "ansible_port": 7822
       },
       "vuryy-2": {
-        "ansible_port": 41222
+        "ansible_port": 12922
       }
     }
   },

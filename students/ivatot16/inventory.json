@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "ivatot16-1": {
-        "ansible_port": 27922
+        "ansible_port": 36622
       },
       "ivatot16-2": {
-        "ansible_port": 43622
+        "ansible_port": 45922
       }
     }
   },
