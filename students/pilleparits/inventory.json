@@ -3,16 +3,12 @@
     "hostvars": {
       "pilleparits-1": {
         "ansible_port": 5922
-      },
-      "pilleparits-2": {
-        "ansible_port": 11822
       }
     }
   },
   "all": {
     "hosts": [
-      "pilleparits-1",
-      "pilleparits-2"
+      "pilleparits-1"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +18,26 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "pilleparits-1",
-      "pilleparits-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "pilleparits-1",
-      "pilleparits-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "pilleparits-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "pilleparits-1",
-      "pilleparits-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "pilleparits-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "pilleparits-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "pilleparits-1",
-      "pilleparits-2"
+      "pilleparits-1"
     ]
   }
 }
