@@ -1,9 +1,19 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "Klauszal-1": {
+        "ansible_port": 31622
+      },
+      "Klauszal-2": {
+        "ansible_port": 45722
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "Klauszal-1",
+      "Klauszal-2"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Klauszal-1",
+      "Klauszal-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Klauszal-1",
+      "Klauszal-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Klauszal-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Klauszal-1",
+      "Klauszal-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Klauszal-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Klauszal-2"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "Klauszal-1",
+      "Klauszal-2"
+    ]
   }
 }
