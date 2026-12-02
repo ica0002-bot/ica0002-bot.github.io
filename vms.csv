@@ -10,8 +10,6 @@
 192.168.43.133:Aveira-jdk-2
 192.168.42.13:BlueyG-lab-1
 192.168.42.125:BlueyG-lab-2
-192.168.42.90:BruhWherIsMyCode-1
-192.168.42.204:BruhWherIsMyCode-2
 192.168.43.100:Cantfindmysocks-1
 192.168.43.53:Cantfindmysocks-2
 192.168.42.226:Dan1laV-1
@@ -26,17 +24,14 @@
 192.168.42.36:FLAK-ZOSO-2
 192.168.42.205:FeodorDjatlov-1
 192.168.42.106:FeodorDjatlov-2
-192.168.42.78:HenrikTimmu-1
-192.168.42.233:HenrikTimmu-2
 192.168.42.115:Hervin-kood-2
+192.168.42.110:Hervin-kood-1
 192.168.42.235:JRoderickJ-1
 192.168.42.22:JRoderickJ-2
 192.168.42.35:Jekaterina20-1
 192.168.42.55:Jekaterina20-2
 192.168.43.150:Kartulikaste-1
 192.168.43.39:Kartulikaste-2
-192.168.43.60:Klauszal-1
-192.168.43.201:Klauszal-2
 192.168.42.217:LaavaVatsel-1
 192.168.42.164:LaavaVatsel-2
 192.168.42.177:LauriLohmus-1
@@ -58,6 +53,8 @@
 192.168.42.214:Primea133-2
 192.168.42.83:Ramlik-1
 192.168.42.72:Ramlik-2
+192.168.42.253:ReneArumetsa-1
+192.168.42.49:ReneArumetsa-2
 192.168.42.19:RobinRohilaid-1
 192.168.42.93:RobinRohilaid-2
 192.168.42.120:RogerRohilaid-1
@@ -119,6 +116,7 @@
 192.168.43.192:elerir-10-1
 192.168.43.45:elerir-10-2
 192.168.43.214:elsprtna-2
+192.168.43.219:elsprtna-1
 192.168.42.230:f0ntx-1
 192.168.42.146:f0ntx-2
 192.168.42.77:flarycen-1
@@ -126,8 +124,6 @@
 192.168.43.52:golobe-1
 192.168.42.175:h3llboychick-1
 192.168.42.212:h3llboychick-2
-192.168.42.254:hudolejev-1
-192.168.42.244:hudolejev-2
 192.168.43.135:ipoker27-1
 192.168.43.129:ipoker27-2
 192.168.43.73:iszimm-1
@@ -148,8 +144,6 @@
 192.168.43.196:kuzeyardabulut-2
 192.168.42.240:leotaltech-1
 192.168.42.68:leotaltech-2
-192.168.43.17:madpaj-1
-192.168.43.50:madpaj-2
 192.168.43.13:magna413-1
 192.168.43.7:magna413-2
 192.168.43.168:markusperemees-1
@@ -184,6 +178,8 @@
 192.168.42.30:rasble-2
 192.168.42.169:rasmud-1
 192.168.42.6:rasmud-2
+192.168.42.160:rezu-ee-1
+192.168.42.241:rezu-ee-2
 192.168.42.14:ripurg-1
 192.168.42.198:ripurg-2
 192.168.42.213:robinkk-1
@@ -193,7 +189,10 @@
 192.168.43.171:sinpix-2
 192.168.43.206:sinpix-1
 192.168.42.153:timmutaja-2
+192.168.42.246:timmutaja-1
 192.168.42.39:timo-kaarus-1
+192.168.42.28:timokund-1
+192.168.42.66:timokund-2
 192.168.42.155:toniskandmaa-1
 192.168.42.122:toniskandmaa-2
 192.168.43.82:us3rop-1
@@ -210,5 +209,6 @@
 192.168.42.245:xAlexa777-2
 192.168.42.63:xmyssu-1
 192.168.42.107:xmyssu-2
+192.168.43.131:yulssss5676-1
 192.168.42.252:zhiyun-wang-1
 192.168.42.127:zhiyun-wang-2

@@ -1,6 +1,9 @@
 {
   "_meta": {
     "hostvars": {
+      "elsprtna-1": {
+        "ansible_port": 47522
+      },
       "elsprtna-2": {
         "ansible_port": 47022
       }
@@ -8,6 +11,7 @@
   },
   "all": {
     "hosts": [
+      "elsprtna-1",
       "elsprtna-2"
     ],
     "vars": {
@@ -18,25 +22,41 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-1",
+      "elsprtna-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-1",
+      "elsprtna-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-1",
+      "elsprtna-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-2"
+    ]
   },
   "web_servers": {
     "hosts": [
+      "elsprtna-1",
       "elsprtna-2"
     ]
   }
