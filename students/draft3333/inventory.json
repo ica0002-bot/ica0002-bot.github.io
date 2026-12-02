@@ -1,9 +1,6 @@
 {
   "_meta": {
     "hostvars": {
-      "draft3333-1": {
-        "ansible_port": 14922
-      },
       "draft3333-2": {
         "ansible_port": 2422
       }
@@ -11,7 +8,6 @@
   },
   "all": {
     "hosts": [
-      "draft3333-1",
       "draft3333-2"
     ],
     "vars": {
@@ -22,41 +18,25 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "draft3333-1",
-      "draft3333-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "draft3333-1",
-      "draft3333-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "draft3333-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "draft3333-1",
-      "draft3333-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "draft3333-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "draft3333-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "draft3333-1",
       "draft3333-2"
     ]
   }
