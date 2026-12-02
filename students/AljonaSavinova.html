@@ -14,11 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>AljonaSavinova-1</td><td>192.168.42.168</td><td>ubuntu@193.40.157.25 port 16822</td><td><a href="http://193.40.157.25:16880">http://193.40.157.25:16880</a></td><td><a href="http://193.40.157.25:16888">http://193.40.157.25:16888</a></td></tr>
+<tr><td>AljonaSavinova-1</td><td>192.168.42.129</td><td>ubuntu@193.40.157.25 port 12922</td><td><a href="http://193.40.157.25:12980">http://193.40.157.25:12980</a></td><td><a href="http://193.40.157.25:12988">http://193.40.157.25:12988</a></td></tr>
 
-<tr><td>AljonaSavinova-2</td><td>192.168.42.129</td><td>ubuntu@193.40.157.25 port 12922</td><td><a href="http://193.40.157.25:12980">http://193.40.157.25:12980</a></td><td><a href="http://193.40.157.25:12988">http://193.40.157.25:12988</a></td></tr>
-
-<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-slave">lab 14 tasks</a> to get your third machine.</td></tr>
+<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/03-web-app">lab 3 tasks</a> to get your second machine.</td></tr>
 
 </table>
 
@@ -47,17 +45,17 @@
 <h2>Services</h2>
 <table>
 <table>
-<tr><th>Service</th><th>AljonaSavinova-1</th><th>AljonaSavinova-2</th><th>Status</th></tr>
+<tr><th>Service</th><th>AljonaSavinova-1</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Web server</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
-<li><span class="fail">Problem</span>: GitHub repository is not ready: either it is named incorrectly, not private, or your public key is missing.</li>
+<li><span class="ok">Ok</span>: GitHub repository is set up correctly.</li>
 <li><span class="ok">Ok</span>: <code>ansible.cfg</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_restore.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
@@ -85,6 +83,6 @@
 <li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
-<p>A few problems found.</p>
-<p>Last checked on Dec 02 at 00:03 UTC.</p>
+<p>All good so far.</p>
+<p>Last checked on Dec 02 at 00:32 UTC.</p>
 </body></html>
