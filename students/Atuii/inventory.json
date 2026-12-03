@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Atuii-1": {
-        "ansible_port": 30322
+        "ansible_port": 6922
       },
       "Atuii-2": {
-        "ansible_port": 31122
+        "ansible_port": 1222
       }
     }
   },

@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "AljonaSavinova-1": {
-        "ansible_port": 26822
+        "ansible_port": 12822
       },
       "AljonaSavinova-2": {
-        "ansible_port": 48622
+        "ansible_port": 14022
       }
     }
   },

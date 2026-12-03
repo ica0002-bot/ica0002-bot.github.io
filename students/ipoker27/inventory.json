@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "ipoker27-1": {
-        "ansible_port": 39122
+        "ansible_port": 21522
       },
       "ipoker27-2": {
-        "ansible_port": 38522
+        "ansible_port": 13222
       }
     }
   },

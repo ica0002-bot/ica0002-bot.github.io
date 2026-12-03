@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Erks1-1": {
-        "ansible_port": 31522
+        "ansible_port": 14422
       },
       "Erks1-2": {
-        "ansible_port": 44322
+        "ansible_port": 1922
       }
     }
   },
