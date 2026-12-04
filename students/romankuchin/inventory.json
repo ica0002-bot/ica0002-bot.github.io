@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "romankuchin-1": {
-        "ansible_port": 26322
+        "ansible_port": 11822
       },
       "romankuchin-2": {
-        "ansible_port": 50322
+        "ansible_port": 16322
       }
     }
   },

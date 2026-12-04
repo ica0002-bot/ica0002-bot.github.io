@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "SinivaalSulev-1": {
-        "ansible_port": 17422
+        "ansible_port": 44722
       },
       "SinivaalSulev-2": {
-        "ansible_port": 18922
+        "ansible_port": 31822
       }
     }
   },

@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "oskarm2026-1": {
-        "ansible_port": 23722
+        "ansible_port": 35722
       },
       "oskarm2026-2": {
-        "ansible_port": 23822
+        "ansible_port": 37122
       }
     }
   },

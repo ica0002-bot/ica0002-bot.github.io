@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "TRG-Sten-1": {
-        "ansible_port": 36922
+        "ansible_port": 19122
       },
       "TRG-Sten-2": {
-        "ansible_port": 30922
+        "ansible_port": 8822
       }
     }
   },
