@@ -49,11 +49,12 @@
 <table>
 <tr><th>Service</th><th>kuzeyardabulut-1</th><th>kuzeyardabulut-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>192.168.43.85:53</td><td class="fail">1/2 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:44580">http://193.40.157.25:44580</a> -- <span class="fail">HTTP 502</span></td><td><a href="http://193.40.157.25:34180">http://193.40.157.25:34180</a></td><td class="fail">1/2 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.189:53</td><td>192.168.43.85:53</td><td class="ok">2/2 up</td></tr>
+<tr><td>PTR records</td><td>kuzeyardabulut-1.kuzefy.io.</td><td>kuzeyardabulut-2.kuzefy.io.</td><td class="ok">2/2 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:44580">http://193.40.157.25:44580</a></td><td><a href="http://193.40.157.25:34180">http://193.40.157.25:34180</a></td><td class="ok">2/2 up</td></tr>
 <tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:34180/prometheus">http://193.40.157.25:34180/prometheus</a></td><td class="ok">1/1 up</td></tr>
 <tr><td>Grafana</td><td>---</td><td><a href="http://193.40.157.25:34180/grafana">http://193.40.157.25:34180/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:44588">http://193.40.157.25:44588</a></td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -66,10 +67,10 @@
 <li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
-<li><span class="fail">Problem</span>: <code>roles/docker/tasks/main.yaml</code> is missing; labs not completed: 12.</li>
+<li><span class="ok">Ok</span>: <code>roles/docker/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/grafana/files/backups.json</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/grafana/files/main.json</code> found.</li>
-<li><span class="fail">Problem</span>: <code>roles/grafana/files/mysql.json</code> is missing; labs not completed: 11.</li>
+<li><span class="ok">Ok</span>: <code>roles/grafana/files/mysql.json</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/grafana/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/haproxy/tasks/main.yaml</code> is missing; labs not completed: 13.</li>
 <li><span class="ok">Ok</span>: <code>roles/init/tasks/main.yaml</code> found.</li>
@@ -86,6 +87,6 @@
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: 11, 12, 13.</p>
-<p>Last checked on Dec 04 at 08:56 UTC.</p>
+<p>Labs not accepted: 13.</p>
+<p>Last checked on Dec 04 at 09:26 UTC.</p>
 </body></html>
