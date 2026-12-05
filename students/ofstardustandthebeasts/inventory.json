@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "ofstardustandthebeasts-1": {
-        "ansible_port": 38422
+        "ansible_port": 8622
       },
       "ofstardustandthebeasts-2": {
-        "ansible_port": 37522
+        "ansible_port": 19822
       }
     }
   },

@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "sepliz-1": {
-        "ansible_port": 45922
+        "ansible_port": 25422
       },
       "sepliz-2": {
-        "ansible_port": 45022
+        "ansible_port": 10622
       }
     }
   },

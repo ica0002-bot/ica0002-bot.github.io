@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "zhiyun-wang-1": {
-        "ansible_port": 10222
+        "ansible_port": 35222
       },
       "zhiyun-wang-2": {
-        "ansible_port": 7322
+        "ansible_port": 29122
       }
     }
   },

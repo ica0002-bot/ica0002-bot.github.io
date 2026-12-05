@@ -2,17 +2,13 @@
   "_meta": {
     "hostvars": {
       "algertg-1": {
-        "ansible_port": 47622
-      },
-      "algertg-2": {
-        "ansible_port": 33522
+        "ansible_port": 13522
       }
     }
   },
   "all": {
     "hosts": [
-      "algertg-1",
-      "algertg-2"
+      "algertg-1"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +18,26 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "algertg-1",
-      "algertg-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "algertg-1",
-      "algertg-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "algertg-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "algertg-1",
-      "algertg-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "algertg-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "algertg-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "algertg-1",
-      "algertg-2"
+      "algertg-1"
     ]
   }
 }

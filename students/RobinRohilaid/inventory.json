@@ -2,17 +2,13 @@
   "_meta": {
     "hostvars": {
       "RobinRohilaid-1": {
-        "ansible_port": 20822
-      },
-      "RobinRohilaid-2": {
-        "ansible_port": 18922
+        "ansible_port": 29022
       }
     }
   },
   "all": {
     "hosts": [
-      "RobinRohilaid-1",
-      "RobinRohilaid-2"
+      "RobinRohilaid-1"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +18,26 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "RobinRohilaid-1",
-      "RobinRohilaid-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "RobinRohilaid-1",
-      "RobinRohilaid-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "RobinRohilaid-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "RobinRohilaid-1",
-      "RobinRohilaid-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "RobinRohilaid-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "RobinRohilaid-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "RobinRohilaid-1",
-      "RobinRohilaid-2"
+      "RobinRohilaid-1"
     ]
   }
 }

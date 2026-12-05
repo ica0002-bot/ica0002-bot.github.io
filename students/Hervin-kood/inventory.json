@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Hervin-kood-1": {
-        "ansible_port": 3922
+        "ansible_port": 41122
       },
       "Hervin-kood-2": {
-        "ansible_port": 14022
+        "ansible_port": 37922
       }
     }
   },

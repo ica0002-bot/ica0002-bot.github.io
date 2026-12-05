@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "sinpix-1": {
-        "ansible_port": 36122
+        "ansible_port": 19322
       },
       "sinpix-2": {
-        "ansible_port": 48422
+        "ansible_port": 21622
       }
     }
   },

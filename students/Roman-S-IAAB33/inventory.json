@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Roman-S-IAAB33-1": {
-        "ansible_port": 11722
+        "ansible_port": 27722
       },
       "Roman-S-IAAB33-2": {
-        "ansible_port": 21522
+        "ansible_port": 38922
       }
     }
   },
