@@ -49,11 +49,12 @@
 <table>
 <tr><th>Service</th><th>iszimm-1</th><th>iszimm-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.233:53</td><td>192.168.42.115:53</td><td class="ok">2/2 up</td></tr>
+<tr><td>PTR records</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:23380">http://193.40.157.25:23380</a></td><td><a href="http://193.40.157.25:11580">http://193.40.157.25:11580</a></td><td class="ok">2/2 up</td></tr>
+<tr><td>Prometheus</td><td><a href="http://193.40.157.25:23380/prometheus">http://193.40.157.25:23380/prometheus</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:11580/prometheus">http://193.40.157.25:11580/prometheus</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td><a href="http://193.40.157.25:23380/grafana">http://193.40.157.25:23380/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:11580/grafana">http://193.40.157.25:11580/grafana</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:23388">http://193.40.157.25:23388</a></td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -86,5 +87,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 05 at 19:27 UTC.</p>
+<p>Last checked on Dec 05 at 19:57 UTC.</p>
 </body></html>
