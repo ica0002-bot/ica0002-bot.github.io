@@ -1,6 +1,9 @@
 {
   "_meta": {
     "hostvars": {
+      "seljanka-1": {
+        "ansible_port": 16622
+      },
       "seljanka-2": {
         "ansible_port": 5722
       }
@@ -8,6 +11,7 @@
   },
   "all": {
     "hosts": [
+      "seljanka-1",
       "seljanka-2"
     ],
     "vars": {
@@ -18,25 +22,41 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "seljanka-1",
+      "seljanka-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "seljanka-1",
+      "seljanka-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "seljanka-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "seljanka-1",
+      "seljanka-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "seljanka-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "seljanka-2"
+    ]
   },
   "web_servers": {
     "hosts": [
+      "seljanka-1",
       "seljanka-2"
     ]
   }
