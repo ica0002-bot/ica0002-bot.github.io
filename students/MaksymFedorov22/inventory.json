@@ -3,16 +3,12 @@
     "hostvars": {
       "MaksymFedorov22-1": {
         "ansible_port": 4522
-      },
-      "MaksymFedorov22-2": {
-        "ansible_port": 2422
       }
     }
   },
   "all": {
     "hosts": [
-      "MaksymFedorov22-1",
-      "MaksymFedorov22-2"
+      "MaksymFedorov22-1"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -22,42 +18,26 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "MaksymFedorov22-1",
-      "MaksymFedorov22-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "MaksymFedorov22-1",
-      "MaksymFedorov22-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "MaksymFedorov22-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "MaksymFedorov22-1",
-      "MaksymFedorov22-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "MaksymFedorov22-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "MaksymFedorov22-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "MaksymFedorov22-1",
-      "MaksymFedorov22-2"
+      "MaksymFedorov22-1"
     ]
   }
 }
