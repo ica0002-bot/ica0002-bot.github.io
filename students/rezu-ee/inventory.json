@@ -3,12 +3,16 @@
     "hostvars": {
       "rezu-ee-1": {
         "ansible_port": 10922
+      },
+      "rezu-ee-2": {
+        "ansible_port": 24722
       }
     }
   },
   "all": {
     "hosts": [
-      "rezu-ee-1"
+      "rezu-ee-1",
+      "rezu-ee-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "rezu-ee-1",
+      "rezu-ee-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "rezu-ee-1",
+      "rezu-ee-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "rezu-ee-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "rezu-ee-1",
+      "rezu-ee-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "rezu-ee-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "rezu-ee-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "rezu-ee-1"
+      "rezu-ee-1",
+      "rezu-ee-2"
     ]
   }
 }
