@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "IljaB123-1": {
-        "ansible_port": 4622
+        "ansible_port": 43122
       },
       "IljaB123-2": {
-        "ansible_port": 5222
+        "ansible_port": 32922
       }
     }
   },

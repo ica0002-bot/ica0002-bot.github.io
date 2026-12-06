@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "toniskandmaa-1": {
-        "ansible_port": 30722
+        "ansible_port": 13322
       },
       "toniskandmaa-2": {
-        "ansible_port": 47722
+        "ansible_port": 5822
       }
     }
   },

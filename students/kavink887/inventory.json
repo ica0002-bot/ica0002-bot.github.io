@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "kavink887-1": {
-        "ansible_port": 13722
+        "ansible_port": 27522
       },
       "kavink887-2": {
-        "ansible_port": 21922
+        "ansible_port": 31722
       }
     }
   },

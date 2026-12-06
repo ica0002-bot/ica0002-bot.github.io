@@ -1,17 +1,13 @@
 {
   "_meta": {
     "hostvars": {
-      "vuryy-1": {
-        "ansible_port": 40622
-      },
       "vuryy-2": {
-        "ansible_port": 37322
+        "ansible_port": 12122
       }
     }
   },
   "all": {
     "hosts": [
-      "vuryy-1",
       "vuryy-2"
     ],
     "vars": {
@@ -22,41 +18,25 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "vuryy-1",
-      "vuryy-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "vuryy-1",
-      "vuryy-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "vuryy-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "vuryy-1",
-      "vuryy-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "vuryy-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "vuryy-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "vuryy-1",
       "vuryy-2"
     ]
   }

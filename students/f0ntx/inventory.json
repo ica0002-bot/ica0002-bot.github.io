@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "f0ntx-1": {
-        "ansible_port": 36022
+        "ansible_port": 11322
       },
       "f0ntx-2": {
-        "ansible_port": 49322
+        "ansible_port": 15722
       }
     }
   },

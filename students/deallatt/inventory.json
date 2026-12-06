@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "deallatt-1": {
-        "ansible_port": 42122
+        "ansible_port": 2522
       },
       "deallatt-2": {
-        "ansible_port": 46522
+        "ansible_port": 6122
       }
     }
   },
