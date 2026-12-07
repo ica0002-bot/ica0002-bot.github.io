@@ -14,9 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>JRoderickJ-1</td><td>192.168.43.89</td><td>ubuntu@193.40.157.25 port 34522</td><td><a href="http://193.40.157.25:34580">http://193.40.157.25:34580</a></td><td><a href="http://193.40.157.25:34588">http://193.40.157.25:34588</a></td></tr>
+<tr><td>JRoderickJ-1</td><td>192.168.43.57</td><td>ubuntu@193.40.157.25 port 31322</td><td><a href="http://193.40.157.25:31380">http://193.40.157.25:31380</a></td><td><a href="http://193.40.157.25:31388">http://193.40.157.25:31388</a></td></tr>
 
-<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/03-web-app">lab 3 tasks</a> to get your second machine.</td></tr>
+<tr><td>JRoderickJ-2</td><td>192.168.43.89</td><td>ubuntu@193.40.157.25 port 34522</td><td><a href="http://193.40.157.25:34580">http://193.40.157.25:34580</a></td><td><a href="http://193.40.157.25:34588">http://193.40.157.25:34588</a></td></tr>
+
+<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
 
 </table>
 
@@ -45,13 +47,13 @@
 <h2>Services</h2>
 <table>
 <table>
-<tr><th>Service</th><th>JRoderickJ-1</th><th>Status</th></tr>
+<tr><th>Service</th><th>JRoderickJ-1</th><th>JRoderickJ-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Web server</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -85,5 +87,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14.</p>
-<p>Last checked on Dec 07 at 16:26 UTC.</p>
+<p>Last checked on Dec 07 at 16:32 UTC.</p>
 </body></html>

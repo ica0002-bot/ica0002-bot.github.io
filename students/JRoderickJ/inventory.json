@@ -1,6 +1,9 @@
 {
   "_meta": {
     "hostvars": {
+      "JRoderickJ-1": {
+        "ansible_port": 31322
+      },
       "JRoderickJ-2": {
         "ansible_port": 34522
       }
@@ -8,6 +11,7 @@
   },
   "all": {
     "hosts": [
+      "JRoderickJ-1",
       "JRoderickJ-2"
     ],
     "vars": {
@@ -18,25 +22,41 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "JRoderickJ-1",
+      "JRoderickJ-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "JRoderickJ-1",
+      "JRoderickJ-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "JRoderickJ-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "JRoderickJ-1",
+      "JRoderickJ-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "JRoderickJ-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "JRoderickJ-2"
+    ]
   },
   "web_servers": {
     "hosts": [
+      "JRoderickJ-1",
       "JRoderickJ-2"
     ]
   }
