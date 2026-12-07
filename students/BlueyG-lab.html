@@ -50,9 +50,9 @@
 <tr><th>Service</th><th>BlueyG-lab-1</th><th>BlueyG-lab-2</th><th>Status</th></tr>
 
 <tr><td>DNS server</td><td>---</td><td>192.168.43.194:53</td><td class="fail">1/2 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:28280">http://193.40.157.25:28280</a> -- <span class="fail">HTTP 500</span></td><td><a href="http://193.40.157.25:45080">http://193.40.157.25:45080</a> -- <span class="fail">HTTP 502</span></td><td class="fail">0/2 up</td></tr>
-<tr><td>Prometheus</td><td><a href="http://193.40.157.25:28280/prometheus">http://193.40.157.25:28280/prometheus</a> -- <span class="fail">HTTP 500</span></td><td><a href="http://193.40.157.25:45080/prometheus">http://193.40.157.25:45080/prometheus</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:28280/grafana">http://193.40.157.25:28280/grafana</a> -- <span class="fail">HTTP 500</span></td><td><a href="http://193.40.157.25:45080/grafana">http://193.40.157.25:45080/grafana</a> -- <span class="fail">HTTP 502</span></td><td class="fail">0/1 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:28280">http://193.40.157.25:28280</a></td><td><a href="http://193.40.157.25:45080">http://193.40.157.25:45080</a> -- <span class="fail">HTTP 502</span></td><td class="fail">1/2 up</td></tr>
+<tr><td>Prometheus</td><td><a href="http://193.40.157.25:28280/prometheus">http://193.40.157.25:28280/prometheus</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:45080/prometheus">http://193.40.157.25:45080/prometheus</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td><a href="http://193.40.157.25:28280/grafana">http://193.40.157.25:28280/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:45080/grafana">http://193.40.157.25:45080/grafana</a> -- <span class="fail">HTTP 502</span></td><td class="fail">0/1 up</td></tr>
 <tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
@@ -74,7 +74,7 @@
 <li><span class="fail">Problem</span>: <code>roles/haproxy/tasks/main.yaml</code> is missing; labs not completed: 13.</li>
 <li><span class="ok">Ok</span>: <code>roles/init/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/keepalived/tasks/main.yaml</code> is missing; labs not completed: 13.</li>
-<li><span class="fail">Problem</span>: <code>roles/loki/tasks/main.yaml</code> is missing; labs not completed: 8, 10.</li>
+<li><span class="ok">Ok</span>: <code>roles/loki/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/loki/templates/backup-cron.j2</code> is missing; labs not completed: 10.</li>
 <li><span class="ok">Ok</span>: <code>roles/mysql/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/mysql/templates/backup-cron.j2</code> is missing; labs not completed: 10.</li>
@@ -82,10 +82,10 @@
 <li><span class="ok">Ok</span>: <code>roles/prometheus/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/prometheus/templates/backup-cron.j2</code> is missing; labs not completed: 10.</li>
 <li><span class="ok">Ok</span>: <code>roles/uwsgi/tasks/main.yaml</code> found.</li>
-<li><span class="fail">Problem</span>: <code>docs/slo.md</code> is missing; labs not completed: 8.</li>
+<li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: 8, 9, 10, 11, 12, 13.</p>
-<p>Last checked on Dec 07 at 10:26 UTC.</p>
+<p>Labs not accepted: 9, 10, 11, 12, 13.</p>
+<p>Last checked on Dec 07 at 10:57 UTC.</p>
 </body></html>
