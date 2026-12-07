@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Kuldz-1": {
-        "ansible_port": 29222
+        "ansible_port": 15722
       },
       "Kuldz-2": {
-        "ansible_port": 39822
+        "ansible_port": 12022
       }
     }
   },

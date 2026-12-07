@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Jekaterina20-1": {
-        "ansible_port": 14522
+        "ansible_port": 36622
       },
       "Jekaterina20-2": {
-        "ansible_port": 11522
+        "ansible_port": 37122
       }
     }
   },

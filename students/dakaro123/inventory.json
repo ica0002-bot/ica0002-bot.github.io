@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "dakaro123-1": {
-        "ansible_port": 11022
+        "ansible_port": 35822
       },
       "dakaro123-2": {
-        "ansible_port": 21222
+        "ansible_port": 47322
       }
     }
   },
