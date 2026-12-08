@@ -6,13 +6,17 @@
       },
       "rasble-2": {
         "ansible_port": 16822
+      },
+      "rasble-3": {
+        "ansible_port": 23022
       }
     }
   },
   "all": {
     "hosts": [
       "rasble-1",
-      "rasble-2"
+      "rasble-2",
+      "rasble-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "rasble-1",
-      "rasble-2"
+      "rasble-2",
+      "rasble-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "rasble-1"
+      "rasble-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "rasble-1"
+      "rasble-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "rasble-2"
+      "rasble-3"
     ]
   },
   "web_servers": {
