@@ -6,17 +6,13 @@
       },
       "kavink887-2": {
         "ansible_port": 33922
-      },
-      "kavink887-3": {
-        "ansible_port": 45922
       }
     }
   },
   "all": {
     "hosts": [
       "kavink887-1",
-      "kavink887-2",
-      "kavink887-3"
+      "kavink887-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -34,13 +30,12 @@
   "dns_servers": {
     "hosts": [
       "kavink887-1",
-      "kavink887-2",
-      "kavink887-3"
+      "kavink887-2"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "kavink887-3"
+      "kavink887-1"
     ]
   },
   "lb_servers": {
@@ -51,12 +46,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "kavink887-3"
+      "kavink887-1"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "kavink887-3"
+      "kavink887-2"
     ]
   },
   "web_servers": {

@@ -6,13 +6,17 @@
       },
       "mt26pr-2": {
         "ansible_port": 35622
+      },
+      "mt26pr-3": {
+        "ansible_port": 26722
       }
     }
   },
   "all": {
     "hosts": [
       "mt26pr-1",
-      "mt26pr-2"
+      "mt26pr-2",
+      "mt26pr-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "mt26pr-1",
-      "mt26pr-2"
+      "mt26pr-2",
+      "mt26pr-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "mt26pr-1"
+      "mt26pr-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "mt26pr-1"
+      "mt26pr-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "mt26pr-2"
+      "mt26pr-3"
     ]
   },
   "web_servers": {
