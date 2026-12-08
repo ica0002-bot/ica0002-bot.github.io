@@ -6,13 +6,17 @@
       },
       "Matuffi-2": {
         "ansible_port": 31922
+      },
+      "Matuffi-3": {
+        "ansible_port": 45622
       }
     }
   },
   "all": {
     "hosts": [
       "Matuffi-1",
-      "Matuffi-2"
+      "Matuffi-2",
+      "Matuffi-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "Matuffi-1",
-      "Matuffi-2"
+      "Matuffi-2",
+      "Matuffi-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "Matuffi-1"
+      "Matuffi-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "Matuffi-1"
+      "Matuffi-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "Matuffi-2"
+      "Matuffi-3"
     ]
   },
   "web_servers": {

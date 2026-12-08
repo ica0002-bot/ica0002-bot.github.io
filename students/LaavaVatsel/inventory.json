@@ -6,13 +6,17 @@
       },
       "LaavaVatsel-2": {
         "ansible_port": 15222
+      },
+      "LaavaVatsel-3": {
+        "ansible_port": 3522
       }
     }
   },
   "all": {
     "hosts": [
       "LaavaVatsel-1",
-      "LaavaVatsel-2"
+      "LaavaVatsel-2",
+      "LaavaVatsel-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "LaavaVatsel-1",
-      "LaavaVatsel-2"
+      "LaavaVatsel-2",
+      "LaavaVatsel-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "LaavaVatsel-1"
+      "LaavaVatsel-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "LaavaVatsel-1"
+      "LaavaVatsel-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "LaavaVatsel-2"
+      "LaavaVatsel-3"
     ]
   },
   "web_servers": {

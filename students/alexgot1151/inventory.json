@@ -6,13 +6,17 @@
       },
       "alexgot1151-2": {
         "ansible_port": 42822
+      },
+      "alexgot1151-3": {
+        "ansible_port": 34522
       }
     }
   },
   "all": {
     "hosts": [
       "alexgot1151-1",
-      "alexgot1151-2"
+      "alexgot1151-2",
+      "alexgot1151-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "alexgot1151-1",
-      "alexgot1151-2"
+      "alexgot1151-2",
+      "alexgot1151-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "alexgot1151-1"
+      "alexgot1151-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "alexgot1151-1"
+      "alexgot1151-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "alexgot1151-2"
+      "alexgot1151-3"
     ]
   },
   "web_servers": {

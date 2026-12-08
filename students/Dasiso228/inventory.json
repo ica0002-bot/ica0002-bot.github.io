@@ -6,13 +6,17 @@
       },
       "Dasiso228-2": {
         "ansible_port": 2222
+      },
+      "Dasiso228-3": {
+        "ansible_port": 14422
       }
     }
   },
   "all": {
     "hosts": [
       "Dasiso228-1",
-      "Dasiso228-2"
+      "Dasiso228-2",
+      "Dasiso228-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "Dasiso228-1",
-      "Dasiso228-2"
+      "Dasiso228-2",
+      "Dasiso228-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "Dasiso228-1"
+      "Dasiso228-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "Dasiso228-1"
+      "Dasiso228-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "Dasiso228-2"
+      "Dasiso228-3"
     ]
   },
   "web_servers": {

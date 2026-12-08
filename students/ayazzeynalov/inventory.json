@@ -6,13 +6,17 @@
       },
       "ayazzeynalov-2": {
         "ansible_port": 29322
+      },
+      "ayazzeynalov-3": {
+        "ansible_port": 45822
       }
     }
   },
   "all": {
     "hosts": [
       "ayazzeynalov-1",
-      "ayazzeynalov-2"
+      "ayazzeynalov-2",
+      "ayazzeynalov-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "ayazzeynalov-1",
-      "ayazzeynalov-2"
+      "ayazzeynalov-2",
+      "ayazzeynalov-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "ayazzeynalov-1"
+      "ayazzeynalov-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "ayazzeynalov-1"
+      "ayazzeynalov-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "ayazzeynalov-2"
+      "ayazzeynalov-3"
     ]
   },
   "web_servers": {

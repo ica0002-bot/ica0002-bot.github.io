@@ -6,13 +6,17 @@
       },
       "Hervin-kood-2": {
         "ansible_port": 4922
+      },
+      "Hervin-kood-3": {
+        "ansible_port": 19222
       }
     }
   },
   "all": {
     "hosts": [
       "Hervin-kood-1",
-      "Hervin-kood-2"
+      "Hervin-kood-2",
+      "Hervin-kood-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "Hervin-kood-1",
-      "Hervin-kood-2"
+      "Hervin-kood-2",
+      "Hervin-kood-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "Hervin-kood-1"
+      "Hervin-kood-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "Hervin-kood-1"
+      "Hervin-kood-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "Hervin-kood-2"
+      "Hervin-kood-3"
     ]
   },
   "web_servers": {

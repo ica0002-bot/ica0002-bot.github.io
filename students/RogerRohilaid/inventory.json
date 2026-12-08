@@ -6,13 +6,17 @@
       },
       "RogerRohilaid-2": {
         "ansible_port": 7822
+      },
+      "RogerRohilaid-3": {
+        "ansible_port": 8922
       }
     }
   },
   "all": {
     "hosts": [
       "RogerRohilaid-1",
-      "RogerRohilaid-2"
+      "RogerRohilaid-2",
+      "RogerRohilaid-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "RogerRohilaid-1",
-      "RogerRohilaid-2"
+      "RogerRohilaid-2",
+      "RogerRohilaid-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "RogerRohilaid-1"
+      "RogerRohilaid-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "RogerRohilaid-1"
+      "RogerRohilaid-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "RogerRohilaid-2"
+      "RogerRohilaid-3"
     ]
   },
   "web_servers": {

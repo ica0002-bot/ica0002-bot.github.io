@@ -6,13 +6,17 @@
       },
       "Magnar1-2": {
         "ansible_port": 44222
+      },
+      "Magnar1-3": {
+        "ansible_port": 33822
       }
     }
   },
   "all": {
     "hosts": [
       "Magnar1-1",
-      "Magnar1-2"
+      "Magnar1-2",
+      "Magnar1-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "Magnar1-1",
-      "Magnar1-2"
+      "Magnar1-2",
+      "Magnar1-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "Magnar1-1"
+      "Magnar1-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "Magnar1-1"
+      "Magnar1-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "Magnar1-2"
+      "Magnar1-3"
     ]
   },
   "web_servers": {

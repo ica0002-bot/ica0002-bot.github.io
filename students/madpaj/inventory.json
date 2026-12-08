@@ -6,13 +6,17 @@
       },
       "madpaj-2": {
         "ansible_port": 27622
+      },
+      "madpaj-3": {
+        "ansible_port": 47522
       }
     }
   },
   "all": {
     "hosts": [
       "madpaj-1",
-      "madpaj-2"
+      "madpaj-2",
+      "madpaj-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "madpaj-1",
-      "madpaj-2"
+      "madpaj-2",
+      "madpaj-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "madpaj-1"
+      "madpaj-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "madpaj-1"
+      "madpaj-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "madpaj-2"
+      "madpaj-3"
     ]
   },
   "web_servers": {

@@ -6,13 +6,17 @@
       },
       "eldensmoke-2": {
         "ansible_port": 51022
+      },
+      "eldensmoke-3": {
+        "ansible_port": 39522
       }
     }
   },
   "all": {
     "hosts": [
       "eldensmoke-1",
-      "eldensmoke-2"
+      "eldensmoke-2",
+      "eldensmoke-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "eldensmoke-1",
-      "eldensmoke-2"
+      "eldensmoke-2",
+      "eldensmoke-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "eldensmoke-1"
+      "eldensmoke-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "eldensmoke-1"
+      "eldensmoke-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "eldensmoke-2"
+      "eldensmoke-3"
     ]
   },
   "web_servers": {

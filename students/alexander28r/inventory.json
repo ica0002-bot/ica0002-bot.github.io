@@ -6,13 +6,17 @@
       },
       "alexander28r-2": {
         "ansible_port": 43122
+      },
+      "alexander28r-3": {
+        "ansible_port": 46022
       }
     }
   },
   "all": {
     "hosts": [
       "alexander28r-1",
-      "alexander28r-2"
+      "alexander28r-2",
+      "alexander28r-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "alexander28r-1",
-      "alexander28r-2"
+      "alexander28r-2",
+      "alexander28r-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "alexander28r-1"
+      "alexander28r-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "alexander28r-1"
+      "alexander28r-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "alexander28r-2"
+      "alexander28r-3"
     ]
   },
   "web_servers": {

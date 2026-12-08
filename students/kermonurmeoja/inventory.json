@@ -6,13 +6,17 @@
       },
       "kermonurmeoja-2": {
         "ansible_port": 46722
+      },
+      "kermonurmeoja-3": {
+        "ansible_port": 45522
       }
     }
   },
   "all": {
     "hosts": [
       "kermonurmeoja-1",
-      "kermonurmeoja-2"
+      "kermonurmeoja-2",
+      "kermonurmeoja-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "kermonurmeoja-1",
-      "kermonurmeoja-2"
+      "kermonurmeoja-2",
+      "kermonurmeoja-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "kermonurmeoja-1"
+      "kermonurmeoja-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "kermonurmeoja-1"
+      "kermonurmeoja-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "kermonurmeoja-2"
+      "kermonurmeoja-3"
     ]
   },
   "web_servers": {

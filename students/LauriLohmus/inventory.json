@@ -6,13 +6,17 @@
       },
       "LauriLohmus-2": {
         "ansible_port": 16222
+      },
+      "LauriLohmus-3": {
+        "ansible_port": 222
       }
     }
   },
   "all": {
     "hosts": [
       "LauriLohmus-1",
-      "LauriLohmus-2"
+      "LauriLohmus-2",
+      "LauriLohmus-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "LauriLohmus-1",
-      "LauriLohmus-2"
+      "LauriLohmus-2",
+      "LauriLohmus-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "LauriLohmus-1"
+      "LauriLohmus-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "LauriLohmus-1"
+      "LauriLohmus-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "LauriLohmus-2"
+      "LauriLohmus-3"
     ]
   },
   "web_servers": {

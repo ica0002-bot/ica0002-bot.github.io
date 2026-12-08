@@ -18,7 +18,7 @@
 
 <tr><td>magna413-2</td><td>192.168.43.125</td><td>ubuntu@193.40.157.25 port 38122</td><td><a href="http://193.40.157.25:38180">http://193.40.157.25:38180</a></td><td><a href="http://193.40.157.25:38188">http://193.40.157.25:38188</a></td></tr>
 
-<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
+<tr><td>magna413-3</td><td>192.168.43.32</td><td>ubuntu@193.40.157.25 port 28822</td><td><a href="http://193.40.157.25:28880">http://193.40.157.25:28880</a></td><td><a href="http://193.40.157.25:28888">http://193.40.157.25:28888</a></td></tr>
 
 </table>
 
@@ -47,14 +47,14 @@
 <h2>Services</h2>
 <table>
 <table>
-<tr><th>Service</th><th>magna413-1</th><th>magna413-2</th><th>Status</th></tr>
+<tr><th>Service</th><th>magna413-1</th><th>magna413-2</th><th>magna413-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.250:53</td><td>192.168.43.125:53</td><td class="ok">2/2 up</td></tr>
-<tr><td>PTR records</td><td>magna413-1.stefeli.io.</td><td>magna413-2.stefeli.io.</td><td class="ok">2/2 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:50680">http://193.40.157.25:50680</a></td><td><a href="http://193.40.157.25:38180">http://193.40.157.25:38180</a></td><td class="ok">2/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:38180/prometheus">http://193.40.157.25:38180/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:50680/grafana">http://193.40.157.25:50680/grafana</a></td><td>---</td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:50688">http://193.40.157.25:50688</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.250:53</td><td>192.168.43.125:53</td><td>---</td><td class="ok">2/2 up</td></tr>
+<tr><td>PTR records</td><td>magna413-1.stefeli.io.</td><td>magna413-2.stefeli.io.</td><td>---</td><td class="ok">2/2 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:50680">http://193.40.157.25:50680</a></td><td><a href="http://193.40.157.25:38180">http://193.40.157.25:38180</a></td><td>---</td><td class="ok">2/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:38180/prometheus">http://193.40.157.25:38180/prometheus</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td><a href="http://193.40.157.25:50680/grafana">http://193.40.157.25:50680/grafana</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:50688">http://193.40.157.25:50688</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -89,5 +89,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 08 at 14:09 UTC.</p>
+<p>Last checked on Dec 08 at 14:18 UTC.</p>
 </body></html>

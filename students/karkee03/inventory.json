@@ -6,13 +6,17 @@
       },
       "karkee03-2": {
         "ansible_port": 36422
+      },
+      "karkee03-3": {
+        "ansible_port": 50822
       }
     }
   },
   "all": {
     "hosts": [
       "karkee03-1",
-      "karkee03-2"
+      "karkee03-2",
+      "karkee03-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "karkee03-1",
-      "karkee03-2"
+      "karkee03-2",
+      "karkee03-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "karkee03-1"
+      "karkee03-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "karkee03-1"
+      "karkee03-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "karkee03-2"
+      "karkee03-3"
     ]
   },
   "web_servers": {

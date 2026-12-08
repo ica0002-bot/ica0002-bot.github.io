@@ -6,13 +6,17 @@
       },
       "IljaB123-2": {
         "ansible_port": 26022
+      },
+      "IljaB123-3": {
+        "ansible_port": 42522
       }
     }
   },
   "all": {
     "hosts": [
       "IljaB123-1",
-      "IljaB123-2"
+      "IljaB123-2",
+      "IljaB123-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "IljaB123-1",
-      "IljaB123-2"
+      "IljaB123-2",
+      "IljaB123-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "IljaB123-1"
+      "IljaB123-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "IljaB123-1"
+      "IljaB123-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "IljaB123-2"
+      "IljaB123-3"
     ]
   },
   "web_servers": {

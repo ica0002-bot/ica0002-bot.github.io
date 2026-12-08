@@ -6,13 +6,17 @@
       },
       "nikobricko-2": {
         "ansible_port": 10522
+      },
+      "nikobricko-3": {
+        "ansible_port": 3722
       }
     }
   },
   "all": {
     "hosts": [
       "nikobricko-1",
-      "nikobricko-2"
+      "nikobricko-2",
+      "nikobricko-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "nikobricko-1",
-      "nikobricko-2"
+      "nikobricko-2",
+      "nikobricko-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "nikobricko-1"
+      "nikobricko-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "nikobricko-1"
+      "nikobricko-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "nikobricko-2"
+      "nikobricko-3"
     ]
   },
   "web_servers": {
