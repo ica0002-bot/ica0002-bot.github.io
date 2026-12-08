@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "marparts-1": {
-        "ansible_port": 22622
+        "ansible_port": 35922
       },
       "marparts-2": {
-        "ansible_port": 10322
+        "ansible_port": 35022
       }
     }
   },

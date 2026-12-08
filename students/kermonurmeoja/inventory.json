@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "kermonurmeoja-1": {
-        "ansible_port": 19822
+        "ansible_port": 41622
       },
       "kermonurmeoja-2": {
-        "ansible_port": 17022
+        "ansible_port": 46722
       }
     }
   },

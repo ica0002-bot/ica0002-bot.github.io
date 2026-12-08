@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "arturallmann-1": {
-        "ansible_port": 22522
+        "ansible_port": 47122
       },
       "arturallmann-2": {
-        "ansible_port": 2622
+        "ansible_port": 32622
       }
     }
   },

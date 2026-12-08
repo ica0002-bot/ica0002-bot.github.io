@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "LauriLohmus-1": {
-        "ansible_port": 37422
+        "ansible_port": 14222
       },
       "LauriLohmus-2": {
-        "ansible_port": 40722
+        "ansible_port": 16222
       }
     }
   },
