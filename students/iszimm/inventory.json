@@ -2,21 +2,13 @@
   "_meta": {
     "hostvars": {
       "iszimm-1": {
-        "ansible_port": 26122
-      },
-      "iszimm-2": {
-        "ansible_port": 35122
-      },
-      "iszimm-3": {
-        "ansible_port": 44122
+        "ansible_port": 47922
       }
     }
   },
   "all": {
     "hosts": [
-      "iszimm-1",
-      "iszimm-2",
-      "iszimm-3"
+      "iszimm-1"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -26,43 +18,26 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "iszimm-1",
-      "iszimm-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "iszimm-1",
-      "iszimm-2",
-      "iszimm-3"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "iszimm-3"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "iszimm-1",
-      "iszimm-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "iszimm-3"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "iszimm-3"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "iszimm-1",
-      "iszimm-2"
+      "iszimm-1"
     ]
   }
 }

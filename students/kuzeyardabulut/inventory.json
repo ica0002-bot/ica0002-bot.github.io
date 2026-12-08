@@ -1,6 +1,9 @@
 {
   "_meta": {
     "hostvars": {
+      "kuzeyardabulut-1": {
+        "ansible_port": 31022
+      },
       "kuzeyardabulut-2": {
         "ansible_port": 47322
       },
@@ -11,6 +14,7 @@
   },
   "all": {
     "hosts": [
+      "kuzeyardabulut-1",
       "kuzeyardabulut-2",
       "kuzeyardabulut-3"
     ],
@@ -23,30 +27,31 @@
   },
   "db_servers": {
     "hosts": [
-      "kuzeyardabulut-2",
-      "kuzeyardabulut-3"
+      "kuzeyardabulut-1",
+      "kuzeyardabulut-2"
     ]
   },
   "dns_servers": {
     "hosts": [
+      "kuzeyardabulut-1",
       "kuzeyardabulut-2",
       "kuzeyardabulut-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "kuzeyardabulut-2"
+      "kuzeyardabulut-3"
     ]
   },
   "lb_servers": {
     "hosts": [
-      "kuzeyardabulut-2",
-      "kuzeyardabulut-3"
+      "kuzeyardabulut-1",
+      "kuzeyardabulut-2"
     ]
   },
   "loki_servers": {
     "hosts": [
-      "kuzeyardabulut-2"
+      "kuzeyardabulut-3"
     ]
   },
   "prometheus_servers": {
@@ -56,8 +61,8 @@
   },
   "web_servers": {
     "hosts": [
-      "kuzeyardabulut-2",
-      "kuzeyardabulut-3"
+      "kuzeyardabulut-1",
+      "kuzeyardabulut-2"
     ]
   }
 }

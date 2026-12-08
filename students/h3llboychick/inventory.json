@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "h3llboychick-1": {
-        "ansible_port": 18622
+        "ansible_port": 12422
       },
       "h3llboychick-2": {
-        "ansible_port": 23422
+        "ansible_port": 4122
       },
       "h3llboychick-3": {
-        "ansible_port": 7322
+        "ansible_port": 15722
       }
     }
   },
