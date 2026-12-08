@@ -49,11 +49,12 @@
 <table>
 <tr><th>Service</th><th>algertg-1</th><th>algertg-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.184:53</td><td>192.168.43.129:53</td><td class="ok">2/2 up</td></tr>
+<tr><td>PTR records</td><td>algertg-1.youtrick.am.</td><td>algertg-2.youtrick.am.</td><td class="ok">2/2 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:44080">http://193.40.157.25:44080</a></td><td><a href="http://193.40.157.25:38580">http://193.40.157.25:38580</a></td><td class="ok">2/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:38580/prometheus">http://193.40.157.25:38580/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td><a href="http://193.40.157.25:44080/grafana">http://193.40.157.25:44080/grafana</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:44088">http://193.40.157.25:44088</a></td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -86,5 +87,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 08 at 10:56 UTC.</p>
+<p>Last checked on Dec 08 at 11:26 UTC.</p>
 </body></html>
