@@ -8,7 +8,7 @@
         "ansible_port": 7722
       },
       "RometTristan-3": {
-        "ansible_port": 1522
+        "ansible_port": 1922
       }
     }
   },

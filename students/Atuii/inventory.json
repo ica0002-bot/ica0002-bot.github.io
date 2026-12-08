@@ -8,7 +8,7 @@
         "ansible_port": 36522
       },
       "Atuii-3": {
-        "ansible_port": 42622
+        "ansible_port": 37722
       }
     }
   },
