@@ -6,13 +6,17 @@
       },
       "T-Dourgarian-2": {
         "ansible_port": 46122
+      },
+      "T-Dourgarian-3": {
+        "ansible_port": 34422
       }
     }
   },
   "all": {
     "hosts": [
       "T-Dourgarian-1",
-      "T-Dourgarian-2"
+      "T-Dourgarian-2",
+      "T-Dourgarian-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "T-Dourgarian-1",
-      "T-Dourgarian-2"
+      "T-Dourgarian-2",
+      "T-Dourgarian-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "T-Dourgarian-1"
+      "T-Dourgarian-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "T-Dourgarian-1"
+      "T-Dourgarian-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "T-Dourgarian-2"
+      "T-Dourgarian-3"
     ]
   },
   "web_servers": {
