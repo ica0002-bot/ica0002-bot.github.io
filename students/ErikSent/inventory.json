@@ -4,9 +4,6 @@
       "ErikSent-1": {
         "ansible_port": 10922
       },
-      "ErikSent-2": {
-        "ansible_port": 18222
-      },
       "ErikSent-3": {
         "ansible_port": 13222
       }
@@ -15,7 +12,6 @@
   "all": {
     "hosts": [
       "ErikSent-1",
-      "ErikSent-2",
       "ErikSent-3"
     ],
     "vars": {
@@ -28,30 +24,29 @@
   "db_servers": {
     "hosts": [
       "ErikSent-1",
-      "ErikSent-2"
+      "ErikSent-3"
     ]
   },
   "dns_servers": {
     "hosts": [
       "ErikSent-1",
-      "ErikSent-2",
       "ErikSent-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "ErikSent-3"
+      "ErikSent-1"
     ]
   },
   "lb_servers": {
     "hosts": [
       "ErikSent-1",
-      "ErikSent-2"
+      "ErikSent-3"
     ]
   },
   "loki_servers": {
     "hosts": [
-      "ErikSent-3"
+      "ErikSent-1"
     ]
   },
   "prometheus_servers": {
@@ -62,7 +57,7 @@
   "web_servers": {
     "hosts": [
       "ErikSent-1",
-      "ErikSent-2"
+      "ErikSent-3"
     ]
   }
 }
