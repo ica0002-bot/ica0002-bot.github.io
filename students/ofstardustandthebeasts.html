@@ -49,11 +49,12 @@
 <table>
 <tr><th>Service</th><th>ofstardustandthebeasts-1</th><th>ofstardustandthebeasts-2</th><th>ofstardustandthebeasts-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>192.168.42.99:53</td><td>---</td><td class="fail">1/2 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.113:53</td><td>192.168.42.99:53</td><td>192.168.42.187:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>ofstardustandthebeasts-1.worksonmyvm.io.</td><td>ofstardustandthebeasts-2.worksonmyvm.io.</td><td>ofstardustandthebeasts-3.worksonmyvm.io.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:18780">http://193.40.157.25:18780</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:18780/prometheus">http://193.40.157.25:18780/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:18780/grafana">http://193.40.157.25:18780/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:11388">http://193.40.157.25:11388</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -63,7 +64,7 @@
 <li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>group_vars/all.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>infra.yaml</code> found.</li>
-<li><span class="fail">Problem</span>: <code>pre_exam.txt</code> is missing; labs not completed: exam.</li>
+<li><span class="fail">Problem</span>: <code>pre_exam.txt</code> is missing; labs not completed: final-lab.</li>
 <li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
@@ -88,5 +89,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 09 at 13:01 UTC.</p>
+<p>Last checked on Dec 09 at 13:34 UTC.</p>
 </body></html>
