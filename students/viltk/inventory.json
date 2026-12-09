@@ -2,17 +2,21 @@
   "_meta": {
     "hostvars": {
       "viltk-1": {
-        "ansible_port": 23322
+        "ansible_port": 43422
       },
       "viltk-2": {
-        "ansible_port": 16522
+        "ansible_port": 28722
+      },
+      "viltk-3": {
+        "ansible_port": 38022
       }
     }
   },
   "all": {
     "hosts": [
       "viltk-1",
-      "viltk-2"
+      "viltk-2",
+      "viltk-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "viltk-1",
-      "viltk-2"
+      "viltk-2",
+      "viltk-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "viltk-1"
+      "viltk-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "viltk-1"
+      "viltk-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "viltk-2"
+      "viltk-3"
     ]
   },
   "web_servers": {

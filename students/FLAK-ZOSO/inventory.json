@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "FLAK-ZOSO-1": {
-        "ansible_port": 23122
+        "ansible_port": 50422
       },
       "FLAK-ZOSO-2": {
-        "ansible_port": 4822
+        "ansible_port": 42822
       },
       "FLAK-ZOSO-3": {
-        "ansible_port": 18922
+        "ansible_port": 43722
       }
     }
   },

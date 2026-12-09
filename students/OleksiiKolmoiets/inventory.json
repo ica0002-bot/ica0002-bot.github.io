@@ -2,17 +2,21 @@
   "_meta": {
     "hostvars": {
       "OleksiiKolmoiets-1": {
-        "ansible_port": 33022
+        "ansible_port": 23622
       },
       "OleksiiKolmoiets-2": {
-        "ansible_port": 36722
+        "ansible_port": 22122
+      },
+      "OleksiiKolmoiets-3": {
+        "ansible_port": 14522
       }
     }
   },
   "all": {
     "hosts": [
       "OleksiiKolmoiets-1",
-      "OleksiiKolmoiets-2"
+      "OleksiiKolmoiets-2",
+      "OleksiiKolmoiets-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "OleksiiKolmoiets-1",
-      "OleksiiKolmoiets-2"
+      "OleksiiKolmoiets-2",
+      "OleksiiKolmoiets-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "OleksiiKolmoiets-1"
+      "OleksiiKolmoiets-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "OleksiiKolmoiets-1"
+      "OleksiiKolmoiets-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "OleksiiKolmoiets-2"
+      "OleksiiKolmoiets-3"
     ]
   },
   "web_servers": {

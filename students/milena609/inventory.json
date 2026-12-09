@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "milena609-1": {
-        "ansible_port": 41422
+        "ansible_port": 4722
       },
       "milena609-2": {
-        "ansible_port": 32922
+        "ansible_port": 8122
       },
       "milena609-3": {
-        "ansible_port": 37122
+        "ansible_port": 5122
       }
     }
   },

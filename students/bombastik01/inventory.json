@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "bombastik01-1": {
-        "ansible_port": 11922
+        "ansible_port": 43322
       },
       "bombastik01-2": {
-        "ansible_port": 20822
+        "ansible_port": 49522
       },
       "bombastik01-3": {
-        "ansible_port": 17022
+        "ansible_port": 45722
       }
     }
   },

@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>Alirza1-1</td><td>192.168.43.51</td><td>ubuntu@193.40.157.25 port 30722</td><td><a href="http://193.40.157.25:30780">http://193.40.157.25:30780</a></td><td><a href="http://193.40.157.25:30788">http://193.40.157.25:30788</a></td></tr>
+<tr><td>Alirza1-1</td><td>192.168.42.163</td><td>ubuntu@193.40.157.25 port 16322</td><td><a href="http://193.40.157.25:16380">http://193.40.157.25:16380</a></td><td><a href="http://193.40.157.25:16388">http://193.40.157.25:16388</a></td></tr>
 
-<tr><td>Alirza1-2</td><td>192.168.43.137</td><td>ubuntu@193.40.157.25 port 39322</td><td><a href="http://193.40.157.25:39380">http://193.40.157.25:39380</a></td><td><a href="http://193.40.157.25:39388">http://193.40.157.25:39388</a></td></tr>
+<tr><td>Alirza1-2</td><td>192.168.42.79</td><td>ubuntu@193.40.157.25 port 7922</td><td><a href="http://193.40.157.25:7980">http://193.40.157.25:7980</a></td><td><a href="http://193.40.157.25:7988">http://193.40.157.25:7988</a></td></tr>
 
-<tr><td>Alirza1-3</td><td>192.168.43.39</td><td>ubuntu@193.40.157.25 port 29522</td><td><a href="http://193.40.157.25:29580">http://193.40.157.25:29580</a></td><td><a href="http://193.40.157.25:29588">http://193.40.157.25:29588</a></td></tr>
+<tr><td>Alirza1-3</td><td>192.168.42.253</td><td>ubuntu@193.40.157.25 port 25322</td><td><a href="http://193.40.157.25:25380">http://193.40.157.25:25380</a></td><td><a href="http://193.40.157.25:25388">http://193.40.157.25:25388</a></td></tr>
 
 </table>
 
@@ -49,12 +49,11 @@
 <table>
 <tr><th>Service</th><th>Alirza1-1</th><th>Alirza1-2</th><th>Alirza1-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.51:53</td><td>192.168.43.137:53</td><td>192.168.43.39:53</td><td class="ok">3/2 up</td></tr>
-<tr><td>PTR records</td><td>Alirza1-1.nexora.io.</td><td>Alirza1-2.nexora.io.</td><td>Alirza1-3.nexora.io.</td><td class="ok">3/2 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:30780">http://193.40.157.25:30780</a></td><td><a href="http://193.40.157.25:39380">http://193.40.157.25:39380</a></td><td><a href="http://193.40.157.25:29580">http://193.40.157.25:29580</a></td><td class="ok">3/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:29580/prometheus">http://193.40.157.25:29580/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:29580/grafana">http://193.40.157.25:29580/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:30788">http://193.40.157.25:30788</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -89,5 +88,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 09 at 05:09 UTC.</p>
+<p>Last checked on Dec 09 at 07:35 UTC.</p>
 </body></html>

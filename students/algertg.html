@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>algertg-1</td><td>192.168.43.184</td><td>ubuntu@193.40.157.25 port 44022</td><td><a href="http://193.40.157.25:44080">http://193.40.157.25:44080</a></td><td><a href="http://193.40.157.25:44088">http://193.40.157.25:44088</a></td></tr>
+<tr><td>algertg-1</td><td>192.168.42.57</td><td>ubuntu@193.40.157.25 port 5722</td><td><a href="http://193.40.157.25:5780">http://193.40.157.25:5780</a></td><td><a href="http://193.40.157.25:5788">http://193.40.157.25:5788</a></td></tr>
 
-<tr><td>algertg-2</td><td>192.168.43.129</td><td>ubuntu@193.40.157.25 port 38522</td><td><a href="http://193.40.157.25:38580">http://193.40.157.25:38580</a></td><td><a href="http://193.40.157.25:38588">http://193.40.157.25:38588</a></td></tr>
+<tr><td>algertg-2</td><td>192.168.42.229</td><td>ubuntu@193.40.157.25 port 22922</td><td><a href="http://193.40.157.25:22980">http://193.40.157.25:22980</a></td><td><a href="http://193.40.157.25:22988">http://193.40.157.25:22988</a></td></tr>
 
-<tr><td>algertg-3</td><td>192.168.43.48</td><td>ubuntu@193.40.157.25 port 30422</td><td><a href="http://193.40.157.25:30480">http://193.40.157.25:30480</a></td><td><a href="http://193.40.157.25:30488">http://193.40.157.25:30488</a></td></tr>
+<tr><td>algertg-3</td><td>192.168.42.85</td><td>ubuntu@193.40.157.25 port 8522</td><td><a href="http://193.40.157.25:8580">http://193.40.157.25:8580</a></td><td><a href="http://193.40.157.25:8588">http://193.40.157.25:8588</a></td></tr>
 
 </table>
 
@@ -49,12 +49,11 @@
 <table>
 <tr><th>Service</th><th>algertg-1</th><th>algertg-2</th><th>algertg-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.184:53</td><td>192.168.43.129:53</td><td>---</td><td class="ok">2/2 up</td></tr>
-<tr><td>PTR records</td><td>algertg-1.youtrick.am.</td><td>algertg-2.youtrick.am.</td><td>---</td><td class="ok">2/2 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:44080">http://193.40.157.25:44080</a></td><td><a href="http://193.40.157.25:38580">http://193.40.157.25:38580</a></td><td>---</td><td class="ok">2/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:38580/prometheus">http://193.40.157.25:38580/prometheus</a></td><td>---</td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:44080/grafana">http://193.40.157.25:44080/grafana</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:44088">http://193.40.157.25:44088</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -89,5 +88,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 09 at 05:09 UTC.</p>
+<p>Last checked on Dec 09 at 07:35 UTC.</p>
 </body></html>

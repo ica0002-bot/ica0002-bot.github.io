@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "maxkorch-27-1": {
-        "ansible_port": 47422
+        "ansible_port": 16622
       },
       "maxkorch-27-2": {
-        "ansible_port": 32322
+        "ansible_port": 8322
       },
       "maxkorch-27-3": {
-        "ansible_port": 35522
+        "ansible_port": 24322
       }
     }
   },

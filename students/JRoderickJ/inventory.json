@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "JRoderickJ-1": {
-        "ansible_port": 6022
+        "ansible_port": 45122
       },
       "JRoderickJ-2": {
-        "ansible_port": 21822
+        "ansible_port": 26522
       }
     }
   },

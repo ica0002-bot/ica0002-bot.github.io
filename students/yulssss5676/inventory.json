@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "yulssss5676-1": {
-        "ansible_port": 39622
+        "ansible_port": 24922
       },
       "yulssss5676-2": {
-        "ansible_port": 42022
+        "ansible_port": 14422
       }
     }
   },

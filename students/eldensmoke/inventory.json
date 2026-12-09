@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "eldensmoke-1": {
-        "ansible_port": 40822
+        "ansible_port": 14622
       },
       "eldensmoke-2": {
-        "ansible_port": 51022
+        "ansible_port": 11622
       },
       "eldensmoke-3": {
-        "ansible_port": 39522
+        "ansible_port": 2822
       }
     }
   },

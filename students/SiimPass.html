@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>SiimPass-1</td><td>192.168.43.81</td><td>ubuntu@193.40.157.25 port 33722</td><td><a href="http://193.40.157.25:33780">http://193.40.157.25:33780</a></td><td><a href="http://193.40.157.25:33788">http://193.40.157.25:33788</a></td></tr>
+<tr><td>SiimPass-1</td><td>192.168.42.78</td><td>ubuntu@193.40.157.25 port 7822</td><td><a href="http://193.40.157.25:7880">http://193.40.157.25:7880</a></td><td><a href="http://193.40.157.25:7888">http://193.40.157.25:7888</a></td></tr>
 
-<tr><td>SiimPass-2</td><td>192.168.43.68</td><td>ubuntu@193.40.157.25 port 32422</td><td><a href="http://193.40.157.25:32480">http://193.40.157.25:32480</a></td><td><a href="http://193.40.157.25:32488">http://193.40.157.25:32488</a></td></tr>
+<tr><td>SiimPass-2</td><td>192.168.42.9</td><td>ubuntu@193.40.157.25 port 922</td><td><a href="http://193.40.157.25:980">http://193.40.157.25:980</a></td><td><a href="http://193.40.157.25:988">http://193.40.157.25:988</a></td></tr>
 
-<tr><td>SiimPass-3</td><td>192.168.43.238</td><td>ubuntu@193.40.157.25 port 49422</td><td><a href="http://193.40.157.25:49480">http://193.40.157.25:49480</a></td><td><a href="http://193.40.157.25:49488">http://193.40.157.25:49488</a></td></tr>
+<tr><td>SiimPass-3</td><td>192.168.42.139</td><td>ubuntu@193.40.157.25 port 13922</td><td><a href="http://193.40.157.25:13980">http://193.40.157.25:13980</a></td><td><a href="http://193.40.157.25:13988">http://193.40.157.25:13988</a></td></tr>
 
 </table>
 
@@ -49,12 +49,11 @@
 <table>
 <tr><th>Service</th><th>SiimPass-1</th><th>SiimPass-2</th><th>SiimPass-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.81:53</td><td>192.168.43.68:53</td><td>---</td><td class="ok">2/2 up</td></tr>
-<tr><td>PTR records</td><td>SiimPass-1.siimly.est.</td><td>SiimPass-2.siimly.est.</td><td>---</td><td class="ok">2/2 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:33780">http://193.40.157.25:33780</a></td><td><a href="http://193.40.157.25:32480">http://193.40.157.25:32480</a></td><td>---</td><td class="ok">2/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:32480/prometheus">http://193.40.157.25:32480/prometheus</a></td><td>---</td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:33780/grafana">http://193.40.157.25:33780/grafana</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:33788">http://193.40.157.25:33788</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -89,5 +88,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 09 at 05:14 UTC.</p>
+<p>Last checked on Dec 09 at 07:35 UTC.</p>
 </body></html>

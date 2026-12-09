@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>karkee03-1</td><td>192.168.43.47</td><td>ubuntu@193.40.157.25 port 30322</td><td><a href="http://193.40.157.25:30380">http://193.40.157.25:30380</a></td><td><a href="http://193.40.157.25:30388">http://193.40.157.25:30388</a></td></tr>
+<tr><td>karkee03-1</td><td>192.168.42.161</td><td>ubuntu@193.40.157.25 port 16122</td><td><a href="http://193.40.157.25:16180">http://193.40.157.25:16180</a></td><td><a href="http://193.40.157.25:16188">http://193.40.157.25:16188</a></td></tr>
 
-<tr><td>karkee03-2</td><td>192.168.43.108</td><td>ubuntu@193.40.157.25 port 36422</td><td><a href="http://193.40.157.25:36480">http://193.40.157.25:36480</a></td><td><a href="http://193.40.157.25:36488">http://193.40.157.25:36488</a></td></tr>
+<tr><td>karkee03-2</td><td>192.168.42.90</td><td>ubuntu@193.40.157.25 port 9022</td><td><a href="http://193.40.157.25:9080">http://193.40.157.25:9080</a></td><td><a href="http://193.40.157.25:9088">http://193.40.157.25:9088</a></td></tr>
 
-<tr><td>karkee03-3</td><td>192.168.43.252</td><td>ubuntu@193.40.157.25 port 50822</td><td><a href="http://193.40.157.25:50880">http://193.40.157.25:50880</a></td><td><a href="http://193.40.157.25:50888">http://193.40.157.25:50888</a></td></tr>
+<tr><td>karkee03-3</td><td>192.168.42.110</td><td>ubuntu@193.40.157.25 port 11022</td><td><a href="http://193.40.157.25:11080">http://193.40.157.25:11080</a></td><td><a href="http://193.40.157.25:11088">http://193.40.157.25:11088</a></td></tr>
 
 </table>
 
@@ -49,12 +49,11 @@
 <table>
 <tr><th>Service</th><th>karkee03-1</th><th>karkee03-2</th><th>karkee03-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.47:53</td><td>192.168.43.108:53</td><td>---</td><td class="ok">2/2 up</td></tr>
-<tr><td>PTR records</td><td>karkee03-1.karkeecloud.io.</td><td>karkee03-2.karkeecloud.io.</td><td>---</td><td class="ok">2/2 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:30380">http://193.40.157.25:30380</a></td><td><a href="http://193.40.157.25:36480">http://193.40.157.25:36480</a></td><td>---</td><td class="ok">2/2 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:36480/prometheus">http://193.40.157.25:36480/prometheus</a></td><td>---</td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:30380/grafana">http://193.40.157.25:30380/grafana</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:30388">http://193.40.157.25:30388</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/2 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -89,5 +88,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 09 at 05:11 UTC.</p>
+<p>Last checked on Dec 09 at 07:32 UTC.</p>
 </body></html>

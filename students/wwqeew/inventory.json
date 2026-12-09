@@ -2,17 +2,21 @@
   "_meta": {
     "hostvars": {
       "wwqeew-1": {
-        "ansible_port": 26322
+        "ansible_port": 13822
       },
       "wwqeew-2": {
-        "ansible_port": 30922
+        "ansible_port": 21422
+      },
+      "wwqeew-3": {
+        "ansible_port": 20022
       }
     }
   },
   "all": {
     "hosts": [
       "wwqeew-1",
-      "wwqeew-2"
+      "wwqeew-2",
+      "wwqeew-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "wwqeew-1",
-      "wwqeew-2"
+      "wwqeew-2",
+      "wwqeew-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "wwqeew-1"
+      "wwqeew-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "wwqeew-1"
+      "wwqeew-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "wwqeew-2"
+      "wwqeew-3"
     ]
   },
   "web_servers": {

@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "MaksymFedorov22-1": {
-        "ansible_port": 50022
+        "ansible_port": 23222
       },
       "MaksymFedorov22-2": {
-        "ansible_port": 49522
+        "ansible_port": 8622
       }
     }
   },

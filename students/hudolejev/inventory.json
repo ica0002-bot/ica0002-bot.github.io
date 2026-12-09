@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "hudolejev-1": {
-        "ansible_port": 12722
+        "ansible_port": 35122
       },
       "hudolejev-2": {
-        "ansible_port": 12322
+        "ansible_port": 50722
       },
       "hudolejev-3": {
-        "ansible_port": 18322
+        "ansible_port": 41522
       }
     }
   },
