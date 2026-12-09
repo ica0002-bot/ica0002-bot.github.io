@@ -3,12 +3,20 @@
     "hostvars": {
       "elsprtna-1": {
         "ansible_port": 3822
+      },
+      "elsprtna-2": {
+        "ansible_port": 8422
+      },
+      "elsprtna-3": {
+        "ansible_port": 6622
       }
     }
   },
   "all": {
     "hosts": [
-      "elsprtna-1"
+      "elsprtna-1",
+      "elsprtna-2",
+      "elsprtna-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-1",
+      "elsprtna-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-1",
+      "elsprtna-2",
+      "elsprtna-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-1",
+      "elsprtna-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "elsprtna-3"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "elsprtna-1"
+      "elsprtna-1",
+      "elsprtna-2"
     ]
   }
 }

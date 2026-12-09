@@ -1,6 +1,9 @@
 {
   "_meta": {
     "hostvars": {
+      "whosandrey-1": {
+        "ansible_port": 17622
+      },
       "whosandrey-2": {
         "ansible_port": 19922
       },
@@ -11,6 +14,7 @@
   },
   "all": {
     "hosts": [
+      "whosandrey-1",
       "whosandrey-2",
       "whosandrey-3"
     ],
@@ -23,30 +27,31 @@
   },
   "db_servers": {
     "hosts": [
-      "whosandrey-2",
-      "whosandrey-3"
+      "whosandrey-1",
+      "whosandrey-2"
     ]
   },
   "dns_servers": {
     "hosts": [
+      "whosandrey-1",
       "whosandrey-2",
       "whosandrey-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "whosandrey-2"
+      "whosandrey-3"
     ]
   },
   "lb_servers": {
     "hosts": [
-      "whosandrey-2",
-      "whosandrey-3"
+      "whosandrey-1",
+      "whosandrey-2"
     ]
   },
   "loki_servers": {
     "hosts": [
-      "whosandrey-2"
+      "whosandrey-3"
     ]
   },
   "prometheus_servers": {
@@ -56,8 +61,8 @@
   },
   "web_servers": {
     "hosts": [
-      "whosandrey-2",
-      "whosandrey-3"
+      "whosandrey-1",
+      "whosandrey-2"
     ]
   }
 }

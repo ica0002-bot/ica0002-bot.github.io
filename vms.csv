@@ -54,6 +54,8 @@
 192.168.42.254:Magnar1-3
 192.168.42.232:MaksymFedorov22-1
 192.168.42.86:MaksymFedorov22-2
+192.168.42.241:MarkusLehtla-1
+192.168.42.215:MarkusLehtla-2
 192.168.42.123:MrMihasha-1
 192.168.42.140:MrMihasha-2
 192.168.42.198:MrMihasha-3
@@ -72,6 +74,9 @@
 192.168.43.39:RobinRohilaid-1
 192.168.43.234:RobinRohilaid-2
 192.168.43.208:RobinRohilaid-3
+192.168.43.197:RogerRohilaid-1
+192.168.43.236:RogerRohilaid-2
+192.168.43.50:RogerRohilaid-3
 192.168.43.212:Roman-S-IAAB33-2
 192.168.43.76:Roman-S-IAAB33-3
 192.168.43.78:Roman-S-IAAB33-1
@@ -132,9 +137,14 @@
 192.168.42.24:elerir-10-1
 192.168.42.69:elerir-10-2
 192.168.42.38:elsprtna-1
+192.168.42.84:elsprtna-2
+192.168.42.66:elsprtna-3
 192.168.43.27:flarycen-3
+192.168.43.254:flarycen-1
+192.168.43.17:flarycen-2
 192.168.43.25:h3llboychick-2
 192.168.43.82:h3llboychick-3
+192.168.43.145:h3llboychick-1
 192.168.43.95:hudolejev-1
 192.168.43.251:hudolejev-2
 192.168.43.159:hudolejev-3
@@ -209,6 +219,7 @@
 192.168.43.156:p0ts-3
 192.168.43.43:pilleparits-1
 192.168.43.133:pilleparits-3
+192.168.43.117:pilleparits-2
 192.168.42.104:quikwert-1
 192.168.43.113:rasble-1
 192.168.43.206:rasble-2
@@ -231,6 +242,7 @@
 192.168.43.107:timo-kaarus-1
 192.168.43.22:timokund-2
 192.168.43.216:timokund-3
+192.168.43.179:timokund-1
 192.168.42.165:ultimate-evamarie-1
 192.168.42.201:ultimate-evamarie-2
 192.168.42.225:us3rop-1
@@ -242,6 +254,7 @@
 192.168.42.202:wanamies-1
 192.168.42.199:whosandrey-2
 192.168.42.205:whosandrey-3
+192.168.42.176:whosandrey-1
 192.168.42.138:wwqeew-1
 192.168.42.214:wwqeew-2
 192.168.42.200:wwqeew-3
