@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "h3llboychick-1": {
+        "ansible_port": 21122
+      },
+      "h3llboychick-2": {
+        "ansible_port": 2822
+      },
+      "h3llboychick-3": {
+        "ansible_port": 2222
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "h3llboychick-1",
+      "h3llboychick-2",
+      "h3llboychick-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "h3llboychick-1",
+      "h3llboychick-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "h3llboychick-1",
+      "h3llboychick-2",
+      "h3llboychick-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "h3llboychick-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "h3llboychick-1",
+      "h3llboychick-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "h3llboychick-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "h3llboychick-3"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "h3llboychick-1",
+      "h3llboychick-2"
+    ]
   }
 }

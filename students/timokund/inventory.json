@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "timokund-1": {
+        "ansible_port": 3322
+      },
+      "timokund-2": {
+        "ansible_port": 11122
+      },
+      "timokund-3": {
+        "ansible_port": 9722
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "timokund-1",
+      "timokund-2",
+      "timokund-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "timokund-1",
+      "timokund-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "timokund-1",
+      "timokund-2",
+      "timokund-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "timokund-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "timokund-1",
+      "timokund-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "timokund-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "timokund-3"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "timokund-1",
+      "timokund-2"
+    ]
   }
 }

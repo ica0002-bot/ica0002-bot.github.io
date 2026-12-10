@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "Dan1laV-1": {
+        "ansible_port": 3722
+      },
+      "Dan1laV-2": {
+        "ansible_port": 6822
+      },
+      "Dan1laV-3": {
+        "ansible_port": 21922
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "Dan1laV-1",
+      "Dan1laV-2",
+      "Dan1laV-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Dan1laV-1",
+      "Dan1laV-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Dan1laV-1",
+      "Dan1laV-2",
+      "Dan1laV-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Dan1laV-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Dan1laV-1",
+      "Dan1laV-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Dan1laV-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Dan1laV-3"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "Dan1laV-1",
+      "Dan1laV-2"
+    ]
   }
 }

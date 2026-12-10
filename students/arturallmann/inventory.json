@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "arturallmann-1": {
+        "ansible_port": 27722
+      },
+      "arturallmann-2": {
+        "ansible_port": 45422
+      },
+      "arturallmann-3": {
+        "ansible_port": 38022
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "arturallmann-1",
+      "arturallmann-2",
+      "arturallmann-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "arturallmann-1",
+      "arturallmann-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "arturallmann-1",
+      "arturallmann-2",
+      "arturallmann-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "arturallmann-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "arturallmann-1",
+      "arturallmann-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "arturallmann-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "arturallmann-3"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "arturallmann-1",
+      "arturallmann-2"
+    ]
   }
 }

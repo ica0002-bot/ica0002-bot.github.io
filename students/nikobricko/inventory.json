@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "nikobricko-1": {
+        "ansible_port": 11622
+      },
+      "nikobricko-2": {
+        "ansible_port": 1322
+      },
+      "nikobricko-3": {
+        "ansible_port": 13022
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "nikobricko-1",
+      "nikobricko-2",
+      "nikobricko-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "nikobricko-1",
+      "nikobricko-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "nikobricko-1",
+      "nikobricko-2",
+      "nikobricko-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "nikobricko-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "nikobricko-1",
+      "nikobricko-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "nikobricko-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "nikobricko-3"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "nikobricko-1",
+      "nikobricko-2"
+    ]
   }
 }

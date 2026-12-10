@@ -1,9 +1,19 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "RemuSalminen-1": {
+        "ansible_port": 18422
+      },
+      "RemuSalminen-2": {
+        "ansible_port": 2622
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "RemuSalminen-1",
+      "RemuSalminen-2"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "RemuSalminen-1",
+      "RemuSalminen-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "RemuSalminen-1",
+      "RemuSalminen-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "RemuSalminen-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "RemuSalminen-1",
+      "RemuSalminen-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "RemuSalminen-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "RemuSalminen-2"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "RemuSalminen-1",
+      "RemuSalminen-2"
+    ]
   }
 }

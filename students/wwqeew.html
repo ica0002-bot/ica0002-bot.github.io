@@ -11,7 +11,16 @@
 <p>Public key: <a href="https://github.com/wwqeew.keys">https://github.com/wwqeew.keys</a></p>
 <h2>Virtual machines</h2>
 
-<p>Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/01-intro">GitHub repository setup</a> to get your first machine.</p>
+<table>
+<tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
+
+<tr><td>wwqeew-1</td><td>192.168.43.232</td><td>ubuntu@193.40.157.25 port 48822</td><td><a href="http://193.40.157.25:48880">http://193.40.157.25:48880</a></td><td><a href="http://193.40.157.25:48888">http://193.40.157.25:48888</a></td></tr>
+
+<tr><td>wwqeew-2</td><td>192.168.43.46</td><td>ubuntu@193.40.157.25 port 30222</td><td><a href="http://193.40.157.25:30280">http://193.40.157.25:30280</a></td><td><a href="http://193.40.157.25:30288">http://193.40.157.25:30288</a></td></tr>
+
+<tr><td>wwqeew-3</td><td>192.168.43.119</td><td>ubuntu@193.40.157.25 port 37522</td><td><a href="http://193.40.157.25:37580">http://193.40.157.25:37580</a></td><td><a href="http://193.40.157.25:37588">http://193.40.157.25:37588</a></td></tr>
+
+</table>
 
 
 <br>
@@ -37,8 +46,14 @@
 </details>
 <h2>Services</h2>
 <table>
-<p>Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/01-intro">GitHub repository setup</a> to get your first machine.</p>
+<table>
+<tr><th>Service</th><th>wwqeew-1</th><th>wwqeew-2</th><th>wwqeew-3</th><th>Status</th></tr>
 
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -73,5 +88,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 10 at 01:24 UTC.</p>
+<p>Last checked on Dec 10 at 03:51 UTC.</p>
 </body></html>

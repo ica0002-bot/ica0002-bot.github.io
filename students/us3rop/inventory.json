@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "us3rop-1": {
+        "ansible_port": 33822
+      },
+      "us3rop-2": {
+        "ansible_port": 27822
+      },
+      "us3rop-3": {
+        "ansible_port": 33622
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2",
+      "us3rop-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2",
+      "us3rop-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-3"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "us3rop-1",
+      "us3rop-2"
+    ]
   }
 }
