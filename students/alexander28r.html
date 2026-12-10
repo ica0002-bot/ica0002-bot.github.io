@@ -49,11 +49,12 @@
 <table>
 <tr><th>Service</th><th>alexander28r-1</th><th>alexander28r-2</th><th>alexander28r-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.234:53</td><td>192.168.43.194:53</td><td>192.168.43.119:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>alexander28r-1.alextech.io.</td><td>alexander28r-2.alextech.io.</td><td>alexander28r-3.alextech.io.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:49080">http://193.40.157.25:49080</a></td><td><a href="http://193.40.157.25:45080">http://193.40.157.25:45080</a></td><td><a href="http://193.40.157.25:37580">http://193.40.157.25:37580</a></td><td class="ok">3/1 up</td></tr>
+<tr><td>Prometheus</td><td><a href="http://193.40.157.25:49080/prometheus">http://193.40.157.25:49080/prometheus</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:45080/prometheus">http://193.40.157.25:45080/prometheus</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:37580/prometheus">http://193.40.157.25:37580/prometheus</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td><a href="http://193.40.157.25:49080/grafana">http://193.40.157.25:49080/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:45080/grafana">http://193.40.157.25:45080/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:37580/grafana">http://193.40.157.25:37580/grafana</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:49088">http://193.40.157.25:49088</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -88,5 +89,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 10 at 21:31 UTC.</p>
+<p>Last checked on Dec 10 at 22:00 UTC.</p>
 </body></html>
