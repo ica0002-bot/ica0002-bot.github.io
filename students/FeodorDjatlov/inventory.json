@@ -6,13 +6,17 @@
       },
       "FeodorDjatlov-2": {
         "ansible_port": 6922
+      },
+      "FeodorDjatlov-3": {
+        "ansible_port": 17822
       }
     }
   },
   "all": {
     "hosts": [
       "FeodorDjatlov-1",
-      "FeodorDjatlov-2"
+      "FeodorDjatlov-2",
+      "FeodorDjatlov-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "FeodorDjatlov-1",
-      "FeodorDjatlov-2"
+      "FeodorDjatlov-2",
+      "FeodorDjatlov-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "FeodorDjatlov-1"
+      "FeodorDjatlov-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "FeodorDjatlov-1"
+      "FeodorDjatlov-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "FeodorDjatlov-2"
+      "FeodorDjatlov-3"
     ]
   },
   "web_servers": {
