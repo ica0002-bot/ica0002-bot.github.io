@@ -1,23 +1,9 @@
 {
   "_meta": {
-    "hostvars": {
-      "SiimPass-1": {
-        "ansible_port": 7822
-      },
-      "SiimPass-2": {
-        "ansible_port": 922
-      },
-      "SiimPass-3": {
-        "ansible_port": 13922
-      }
-    }
+    "hostvars": {}
   },
   "all": {
-    "hosts": [
-      "SiimPass-1",
-      "SiimPass-2",
-      "SiimPass-3"
-    ],
+    "hosts": [],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -26,43 +12,24 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "SiimPass-1",
-      "SiimPass-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "SiimPass-1",
-      "SiimPass-2",
-      "SiimPass-3"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "SiimPass-3"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "SiimPass-1",
-      "SiimPass-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "SiimPass-3"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "SiimPass-3"
-    ]
+    "hosts": []
   },
   "web_servers": {
-    "hosts": [
-      "SiimPass-1",
-      "SiimPass-2"
-    ]
+    "hosts": []
   }
 }
