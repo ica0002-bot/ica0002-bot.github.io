@@ -49,11 +49,12 @@
 <table>
 <tr><th>Service</th><th>T-Dourgarian-1</th><th>T-Dourgarian-2</th><th>T-Dourgarian-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.14:53</td><td>192.168.42.57:53</td><td>192.168.42.198:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>T-Dourgarian-1.3xAmericano.io.</td><td>T-Dourgarian-2.3xAmericano.io.</td><td>T-Dourgarian-3.3xAmericano.io.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:1480">http://193.40.157.25:1480</a></td><td><a href="http://193.40.157.25:5780">http://193.40.157.25:5780</a></td><td><a href="http://193.40.157.25:19880">http://193.40.157.25:19880</a></td><td class="ok">3/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:19880/prometheus">http://193.40.157.25:19880/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:19880/grafana">http://193.40.157.25:19880/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:1488">http://193.40.157.25:1488</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -88,5 +89,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 10 at 06:33 UTC.</p>
+<p>Last checked on Dec 10 at 07:04 UTC.</p>
 </body></html>
