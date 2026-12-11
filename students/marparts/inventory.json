@@ -6,13 +6,17 @@
       },
       "marparts-2": {
         "ansible_port": 15522
+      },
+      "marparts-3": {
+        "ansible_port": 8422
       }
     }
   },
   "all": {
     "hosts": [
       "marparts-1",
-      "marparts-2"
+      "marparts-2",
+      "marparts-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "marparts-1",
-      "marparts-2"
+      "marparts-2",
+      "marparts-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "marparts-1"
+      "marparts-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "marparts-1"
+      "marparts-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "marparts-2"
+      "marparts-3"
     ]
   },
   "web_servers": {
