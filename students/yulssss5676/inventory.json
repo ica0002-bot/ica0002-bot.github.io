@@ -1,6 +1,9 @@
 {
   "_meta": {
     "hostvars": {
+      "yulssss5676-1": {
+        "ansible_port": 16722
+      },
       "yulssss5676-2": {
         "ansible_port": 5222
       }
@@ -8,6 +11,7 @@
   },
   "all": {
     "hosts": [
+      "yulssss5676-1",
       "yulssss5676-2"
     ],
     "vars": {
@@ -18,25 +22,41 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "yulssss5676-1",
+      "yulssss5676-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "yulssss5676-1",
+      "yulssss5676-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "yulssss5676-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "yulssss5676-1",
+      "yulssss5676-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "yulssss5676-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "yulssss5676-2"
+    ]
   },
   "web_servers": {
     "hosts": [
+      "yulssss5676-1",
       "yulssss5676-2"
     ]
   }

@@ -4,6 +4,9 @@
       "h3llboychick-1": {
         "ansible_port": 43722
       },
+      "h3llboychick-2": {
+        "ansible_port": 26322
+      },
       "h3llboychick-3": {
         "ansible_port": 50122
       }
@@ -12,6 +15,7 @@
   "all": {
     "hosts": [
       "h3llboychick-1",
+      "h3llboychick-2",
       "h3llboychick-3"
     ],
     "vars": {
@@ -24,29 +28,30 @@
   "db_servers": {
     "hosts": [
       "h3llboychick-1",
-      "h3llboychick-3"
+      "h3llboychick-2"
     ]
   },
   "dns_servers": {
     "hosts": [
       "h3llboychick-1",
+      "h3llboychick-2",
       "h3llboychick-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "h3llboychick-1"
+      "h3llboychick-3"
     ]
   },
   "lb_servers": {
     "hosts": [
       "h3llboychick-1",
-      "h3llboychick-3"
+      "h3llboychick-2"
     ]
   },
   "loki_servers": {
     "hosts": [
-      "h3llboychick-1"
+      "h3llboychick-3"
     ]
   },
   "prometheus_servers": {
@@ -57,7 +62,7 @@
   "web_servers": {
     "hosts": [
       "h3llboychick-1",
-      "h3llboychick-3"
+      "h3llboychick-2"
     ]
   }
 }
