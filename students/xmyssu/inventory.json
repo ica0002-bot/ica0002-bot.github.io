@@ -3,12 +3,20 @@
     "hostvars": {
       "xmyssu-1": {
         "ansible_port": 29522
+      },
+      "xmyssu-2": {
+        "ansible_port": 44422
+      },
+      "xmyssu-3": {
+        "ansible_port": 44822
       }
     }
   },
   "all": {
     "hosts": [
-      "xmyssu-1"
+      "xmyssu-1",
+      "xmyssu-2",
+      "xmyssu-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "xmyssu-1",
+      "xmyssu-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "xmyssu-1",
+      "xmyssu-2",
+      "xmyssu-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "xmyssu-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "xmyssu-1",
+      "xmyssu-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "xmyssu-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "xmyssu-3"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "xmyssu-1"
+      "xmyssu-1",
+      "xmyssu-2"
     ]
   }
 }
