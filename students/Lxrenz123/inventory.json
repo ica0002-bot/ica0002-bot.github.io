@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Lxrenz123-1": {
-        "ansible_port": 36122
+        "ansible_port": 39022
       },
       "Lxrenz123-2": {
-        "ansible_port": 33422
+        "ansible_port": 28322
       },
       "Lxrenz123-3": {
-        "ansible_port": 35922
+        "ansible_port": 38522
       }
     }
   },
