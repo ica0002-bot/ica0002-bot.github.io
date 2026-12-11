@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "seljanka-1": {
-        "ansible_port": 32222
+        "ansible_port": 622
       },
       "seljanka-2": {
-        "ansible_port": 35522
+        "ansible_port": 23622
       }
     }
   },

@@ -2,21 +2,17 @@
   "_meta": {
     "hostvars": {
       "milena609-1": {
-        "ansible_port": 30622
+        "ansible_port": 24822
       },
       "milena609-2": {
-        "ansible_port": 48222
-      },
-      "milena609-3": {
-        "ansible_port": 47922
+        "ansible_port": 14622
       }
     }
   },
   "all": {
     "hosts": [
       "milena609-1",
-      "milena609-2",
-      "milena609-3"
+      "milena609-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -34,13 +30,12 @@
   "dns_servers": {
     "hosts": [
       "milena609-1",
-      "milena609-2",
-      "milena609-3"
+      "milena609-2"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "milena609-3"
+      "milena609-1"
     ]
   },
   "lb_servers": {
@@ -51,12 +46,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "milena609-3"
+      "milena609-1"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "milena609-3"
+      "milena609-2"
     ]
   },
   "web_servers": {

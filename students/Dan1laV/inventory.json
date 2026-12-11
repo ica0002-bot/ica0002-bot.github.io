@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Dan1laV-1": {
-        "ansible_port": 4922
+        "ansible_port": 30822
       },
       "Dan1laV-2": {
-        "ansible_port": 8922
+        "ansible_port": 32622
       },
       "Dan1laV-3": {
-        "ansible_port": 18822
+        "ansible_port": 47422
       }
     }
   },

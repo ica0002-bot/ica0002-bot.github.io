@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Aveira-jdk-1": {
-        "ansible_port": 49422
+        "ansible_port": 6422
       },
       "Aveira-jdk-2": {
-        "ansible_port": 44522
+        "ansible_port": 9422
       },
       "Aveira-jdk-3": {
-        "ansible_port": 46022
+        "ansible_port": 2522
       }
     }
   },

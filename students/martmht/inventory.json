@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "martmht-1": {
-        "ansible_port": 42222
+        "ansible_port": 23522
       },
       "martmht-2": {
-        "ansible_port": 38822
+        "ansible_port": 16522
       }
     }
   },

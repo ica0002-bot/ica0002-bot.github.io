@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "rasble-1": {
-        "ansible_port": 7022
+        "ansible_port": 36022
       },
       "rasble-2": {
-        "ansible_port": 7722
+        "ansible_port": 27422
       },
       "rasble-3": {
-        "ansible_port": 22022
+        "ansible_port": 35022
       }
     }
   },
