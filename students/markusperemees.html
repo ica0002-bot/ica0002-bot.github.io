@@ -51,10 +51,10 @@
 
 <tr><td>DNS server</td><td>192.168.43.12:53</td><td>192.168.43.127:53</td><td>192.168.43.46:53</td><td class="ok">3/3 up</td></tr>
 <tr><td>PTR records</td><td>markusperemees-1.mperem.io.</td><td>markusperemees-2.mperem.io.</td><td>markusperemees-3.mperem.io.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:26880">http://193.40.157.25:26880</a></td><td><a href="http://193.40.157.25:38380">http://193.40.157.25:38380</a></td><td><a href="http://193.40.157.25:30280">http://193.40.157.25:30280</a></td><td class="ok">3/1 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:30280">http://193.40.157.25:30280</a></td><td class="ok">1/1 up</td></tr>
 <tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:30280/prometheus">http://193.40.157.25:30280/prometheus</a></td><td class="ok">1/1 up</td></tr>
 <tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:30280/grafana">http://193.40.157.25:30280/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:26888">http://193.40.157.25:26888</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:26888">http://193.40.157.25:26888</a> -- <span class="fail">HTTP 500</span></td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -64,7 +64,7 @@
 <li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>group_vars/all.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>infra.yaml</code> found.</li>
-<li><span class="fail">Problem</span>: <code>pre_exam.txt</code> is missing; labs not completed: final-lab.</li>
+<li><span class="ok">Ok</span>: <code>pre_exam.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
@@ -87,7 +87,6 @@
 <li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
-<p>A few problems found.</p>
-<p>Labs not accepted: .</p>
-<p>Last checked on Dec 12 at 11:31 UTC.</p>
+<p>All good so far.</p>
+<p>Last checked on Dec 12 at 12:02 UTC.</p>
 </body></html>
