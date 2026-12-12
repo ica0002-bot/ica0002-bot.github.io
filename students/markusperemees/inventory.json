@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "markusperemees-1": {
-        "ansible_port": 3622
+        "ansible_port": 26822
       },
       "markusperemees-2": {
-        "ansible_port": 1022
+        "ansible_port": 38322
       },
       "markusperemees-3": {
-        "ansible_port": 19622
+        "ansible_port": 30222
       }
     }
   },

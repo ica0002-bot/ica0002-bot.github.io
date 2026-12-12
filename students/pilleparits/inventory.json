@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "pilleparits-1": {
-        "ansible_port": 46422
+        "ansible_port": 8322
       },
       "pilleparits-2": {
-        "ansible_port": 37222
+        "ansible_port": 18822
       },
       "pilleparits-3": {
-        "ansible_port": 38722
+        "ansible_port": 21922
       }
     }
   },

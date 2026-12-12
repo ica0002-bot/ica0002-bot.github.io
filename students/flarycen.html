@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>flarycen-1</td><td>192.168.43.172</td><td>ubuntu@193.40.157.25 port 42822</td><td><a href="http://193.40.157.25:42880">http://193.40.157.25:42880</a></td><td><a href="http://193.40.157.25:42888">http://193.40.157.25:42888</a></td></tr>
+<tr><td>flarycen-1</td><td>192.168.42.225</td><td>ubuntu@193.40.157.25 port 22522</td><td><a href="http://193.40.157.25:22580">http://193.40.157.25:22580</a></td><td><a href="http://193.40.157.25:22588">http://193.40.157.25:22588</a></td></tr>
 
-<tr><td>flarycen-2</td><td>192.168.43.69</td><td>ubuntu@193.40.157.25 port 32522</td><td><a href="http://193.40.157.25:32580">http://193.40.157.25:32580</a></td><td><a href="http://193.40.157.25:32588">http://193.40.157.25:32588</a></td></tr>
+<tr><td>flarycen-2</td><td>192.168.42.252</td><td>ubuntu@193.40.157.25 port 25222</td><td><a href="http://193.40.157.25:25280">http://193.40.157.25:25280</a></td><td><a href="http://193.40.157.25:25288">http://193.40.157.25:25288</a></td></tr>
 
-<tr><td>flarycen-3</td><td>192.168.43.72</td><td>ubuntu@193.40.157.25 port 32822</td><td><a href="http://193.40.157.25:32880">http://193.40.157.25:32880</a></td><td><a href="http://193.40.157.25:32888">http://193.40.157.25:32888</a></td></tr>
+<tr><td>flarycen-3</td><td>192.168.42.151</td><td>ubuntu@193.40.157.25 port 15122</td><td><a href="http://193.40.157.25:15180">http://193.40.157.25:15180</a></td><td><a href="http://193.40.157.25:15188">http://193.40.157.25:15188</a></td></tr>
 
 </table>
 
@@ -49,12 +49,11 @@
 <table>
 <tr><th>Service</th><th>flarycen-1</th><th>flarycen-2</th><th>flarycen-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.172:53</td><td>192.168.43.69:53</td><td>192.168.43.72:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>flarycen-1.infraly.io.</td><td>flarycen-2.infraly.io.</td><td>flarycen-3.infraly.io.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:42880">http://193.40.157.25:42880</a></td><td><a href="http://193.40.157.25:32580">http://193.40.157.25:32580</a></td><td><a href="http://193.40.157.25:32880">http://193.40.157.25:32880</a></td><td class="ok">3/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:32880/prometheus">http://193.40.157.25:32880/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:32880/grafana">http://193.40.157.25:32880/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:42888">http://193.40.157.25:42888</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -89,5 +88,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 12 at 01:04 UTC.</p>
+<p>Last checked on Dec 12 at 03:48 UTC.</p>
 </body></html>

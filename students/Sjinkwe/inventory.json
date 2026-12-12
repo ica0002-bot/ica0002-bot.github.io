@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Sjinkwe-1": {
-        "ansible_port": 12422
+        "ansible_port": 39222
       },
       "Sjinkwe-2": {
-        "ansible_port": 20722
+        "ansible_port": 28322
       },
       "Sjinkwe-3": {
-        "ansible_port": 8822
+        "ansible_port": 47922
       }
     }
   },

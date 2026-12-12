@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>ultimate-evamarie-1</td><td>192.168.42.178</td><td>ubuntu@193.40.157.25 port 17822</td><td><a href="http://193.40.157.25:17880">http://193.40.157.25:17880</a></td><td><a href="http://193.40.157.25:17888">http://193.40.157.25:17888</a></td></tr>
+<tr><td>ultimate-evamarie-1</td><td>192.168.43.98</td><td>ubuntu@193.40.157.25 port 35422</td><td><a href="http://193.40.157.25:35480">http://193.40.157.25:35480</a></td><td><a href="http://193.40.157.25:35488">http://193.40.157.25:35488</a></td></tr>
 
-<tr><td>ultimate-evamarie-2</td><td>192.168.42.21</td><td>ubuntu@193.40.157.25 port 2122</td><td><a href="http://193.40.157.25:2180">http://193.40.157.25:2180</a></td><td><a href="http://193.40.157.25:2188">http://193.40.157.25:2188</a></td></tr>
+<tr><td>ultimate-evamarie-2</td><td>192.168.43.86</td><td>ubuntu@193.40.157.25 port 34222</td><td><a href="http://193.40.157.25:34280">http://193.40.157.25:34280</a></td><td><a href="http://193.40.157.25:34288">http://193.40.157.25:34288</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
 
@@ -49,11 +49,10 @@
 <table>
 <tr><th>Service</th><th>ultimate-evamarie-1</th><th>ultimate-evamarie-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.42.178:53</td><td>192.168.42.21:53</td><td class="fail">2/3 up</td></tr>
-<tr><td>PTR records</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:17880">http://193.40.157.25:17880</a></td><td><a href="http://193.40.157.25:2180">http://193.40.157.25:2180</a></td><td class="ok">2/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:2180/prometheus">http://193.40.157.25:2180/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:17880/grafana">http://193.40.157.25:17880/grafana</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 <tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
@@ -89,5 +88,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: 11, 12, 13.</p>
-<p>Last checked on Dec 12 at 01:14 UTC.</p>
+<p>Last checked on Dec 12 at 03:52 UTC.</p>
 </body></html>

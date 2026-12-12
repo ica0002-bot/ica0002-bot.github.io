@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "flarycen-1": {
-        "ansible_port": 42822
+        "ansible_port": 22522
       },
       "flarycen-2": {
-        "ansible_port": 32522
+        "ansible_port": 25222
       },
       "flarycen-3": {
-        "ansible_port": 32822
+        "ansible_port": 15122
       }
     }
   },

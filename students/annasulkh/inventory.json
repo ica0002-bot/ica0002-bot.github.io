@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "annasulkh-1": {
-        "ansible_port": 1522
+        "ansible_port": 40822
       },
       "annasulkh-2": {
-        "ansible_port": 11622
+        "ansible_port": 48722
       },
       "annasulkh-3": {
-        "ansible_port": 1922
+        "ansible_port": 41422
       }
     }
   },
