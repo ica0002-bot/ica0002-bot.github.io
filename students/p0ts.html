@@ -49,11 +49,12 @@
 <table>
 <tr><th>Service</th><th>p0ts-1</th><th>p0ts-2</th><th>p0ts-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.172:53</td><td>192.168.42.207:53</td><td>192.168.42.167:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>p0ts-1.umbrella.corp.</td><td>p0ts-2.umbrella.corp.</td><td>p0ts-3.umbrella.corp.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:16780">http://193.40.157.25:16780</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:16780/prometheus">http://193.40.157.25:16780/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:16780/grafana">http://193.40.157.25:16780/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:17288">http://193.40.157.25:17288</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -87,5 +88,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 12 at 10:32 UTC.</p>
+<p>Last checked on Dec 12 at 11:02 UTC.</p>
 </body></html>
