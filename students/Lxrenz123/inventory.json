@@ -1,9 +1,6 @@
 {
   "_meta": {
     "hostvars": {
-      "Lxrenz123-1": {
-        "ansible_port": 2422
-      },
       "Lxrenz123-2": {
         "ansible_port": 23922
       },
@@ -14,7 +11,6 @@
   },
   "all": {
     "hosts": [
-      "Lxrenz123-1",
       "Lxrenz123-2",
       "Lxrenz123-3"
     ],
@@ -27,31 +23,30 @@
   },
   "db_servers": {
     "hosts": [
-      "Lxrenz123-1",
-      "Lxrenz123-2"
+      "Lxrenz123-2",
+      "Lxrenz123-3"
     ]
   },
   "dns_servers": {
     "hosts": [
-      "Lxrenz123-1",
       "Lxrenz123-2",
       "Lxrenz123-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "Lxrenz123-3"
+      "Lxrenz123-2"
     ]
   },
   "lb_servers": {
     "hosts": [
-      "Lxrenz123-1",
-      "Lxrenz123-2"
+      "Lxrenz123-2",
+      "Lxrenz123-3"
     ]
   },
   "loki_servers": {
     "hosts": [
-      "Lxrenz123-3"
+      "Lxrenz123-2"
     ]
   },
   "prometheus_servers": {
@@ -61,8 +56,8 @@
   },
   "web_servers": {
     "hosts": [
-      "Lxrenz123-1",
-      "Lxrenz123-2"
+      "Lxrenz123-2",
+      "Lxrenz123-3"
     ]
   }
 }

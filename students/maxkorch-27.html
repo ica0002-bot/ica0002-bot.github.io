@@ -16,9 +16,7 @@
 
 <tr><td>maxkorch-27-1</td><td>192.168.43.225</td><td>ubuntu@193.40.157.25 port 48122</td><td><a href="http://193.40.157.25:48180">http://193.40.157.25:48180</a></td><td><a href="http://193.40.157.25:48188">http://193.40.157.25:48188</a></td></tr>
 
-<tr><td>maxkorch-27-2</td><td>192.168.43.7</td><td>ubuntu@193.40.157.25 port 26322</td><td><a href="http://193.40.157.25:26380">http://193.40.157.25:26380</a></td><td><a href="http://193.40.157.25:26388">http://193.40.157.25:26388</a></td></tr>
-
-<tr><td>maxkorch-27-3</td><td>192.168.43.168</td><td>ubuntu@193.40.157.25 port 42422</td><td><a href="http://193.40.157.25:42480">http://193.40.157.25:42480</a></td><td><a href="http://193.40.157.25:42488">http://193.40.157.25:42488</a></td></tr>
+<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/03-web-app">lab 3 tasks</a> to get your second machine.</td></tr>
 
 </table>
 
@@ -47,14 +45,13 @@
 <h2>Services</h2>
 <table>
 <table>
-<tr><th>Service</th><th>maxkorch-27-1</th><th>maxkorch-27-2</th><th>maxkorch-27-3</th><th>Status</th></tr>
+<tr><th>Service</th><th>maxkorch-27-1</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.225:53</td><td>192.168.43.7:53</td><td>192.168.43.168:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>maxkorch-27-1.skywatch.mk.</td><td>maxkorch-27-2.skywatch.mk.</td><td>maxkorch-27-3.skywatch.mk.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:42480">http://193.40.157.25:42480</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:42480/prometheus">http://193.40.157.25:42480/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:42480/grafana">http://193.40.157.25:42480/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:48188">http://193.40.157.25:48188</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.225:53</td><td class="fail">1/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:48188">http://193.40.157.25:48188</a></td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -89,5 +86,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: 3, 4.</p>
-<p>Last checked on Dec 13 at 00:36 UTC.</p>
+<p>Last checked on Dec 13 at 01:08 UTC.</p>
 </body></html>
