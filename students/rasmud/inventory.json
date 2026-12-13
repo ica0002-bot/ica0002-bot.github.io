@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "rasmud-1": {
-        "ansible_port": 6822
+        "ansible_port": 26322
       },
       "rasmud-2": {
-        "ansible_port": 4222
+        "ansible_port": 31322
       },
       "rasmud-3": {
-        "ansible_port": 9222
+        "ansible_port": 26022
       }
     }
   },

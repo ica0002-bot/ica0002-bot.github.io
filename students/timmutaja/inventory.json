@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "timmutaja-1": {
-        "ansible_port": 15822
+        "ansible_port": 39822
       },
       "timmutaja-2": {
-        "ansible_port": 15322
+        "ansible_port": 50322
       }
     }
   },
