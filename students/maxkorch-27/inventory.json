@@ -3,12 +3,20 @@
     "hostvars": {
       "maxkorch-27-1": {
         "ansible_port": 21322
+      },
+      "maxkorch-27-2": {
+        "ansible_port": 19422
+      },
+      "maxkorch-27-3": {
+        "ansible_port": 24722
       }
     }
   },
   "all": {
     "hosts": [
-      "maxkorch-27-1"
+      "maxkorch-27-1",
+      "maxkorch-27-2",
+      "maxkorch-27-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "maxkorch-27-1",
+      "maxkorch-27-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "maxkorch-27-1",
+      "maxkorch-27-2",
+      "maxkorch-27-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "maxkorch-27-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "maxkorch-27-1",
+      "maxkorch-27-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "maxkorch-27-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "maxkorch-27-3"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "maxkorch-27-1"
+      "maxkorch-27-1",
+      "maxkorch-27-2"
     ]
   }
 }
