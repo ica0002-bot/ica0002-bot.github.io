@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "BlueyG-lab-1": {
-        "ansible_port": 26422
+        "ansible_port": 21122
       },
       "BlueyG-lab-2": {
-        "ansible_port": 36922
+        "ansible_port": 8722
       }
     }
   },

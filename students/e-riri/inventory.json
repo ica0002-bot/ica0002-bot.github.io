@@ -2,17 +2,21 @@
   "_meta": {
     "hostvars": {
       "e-riri-1": {
-        "ansible_port": 2522
+        "ansible_port": 37522
       },
       "e-riri-2": {
-        "ansible_port": 17522
+        "ansible_port": 43622
+      },
+      "e-riri-3": {
+        "ansible_port": 30922
       }
     }
   },
   "all": {
     "hosts": [
       "e-riri-1",
-      "e-riri-2"
+      "e-riri-2",
+      "e-riri-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "e-riri-1",
-      "e-riri-2"
+      "e-riri-2",
+      "e-riri-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "e-riri-1"
+      "e-riri-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "e-riri-1"
+      "e-riri-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "e-riri-2"
+      "e-riri-3"
     ]
   },
   "web_servers": {

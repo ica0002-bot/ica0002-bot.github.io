@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "rezu-ee-1": {
-        "ansible_port": 38222
+        "ansible_port": 11722
       },
       "rezu-ee-2": {
-        "ansible_port": 31422
+        "ansible_port": 23522
       }
     }
   },

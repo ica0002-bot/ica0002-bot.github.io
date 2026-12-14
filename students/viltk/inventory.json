@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "viltk-1": {
-        "ansible_port": 34822
+        "ansible_port": 2722
       },
       "viltk-2": {
-        "ansible_port": 33922
+        "ansible_port": 22722
       },
       "viltk-3": {
-        "ansible_port": 47022
+        "ansible_port": 12622
       }
     }
   },

@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>Tipkakao123-1</td><td>192.168.43.184</td><td>ubuntu@193.40.157.25 port 44022</td><td><a href="http://193.40.157.25:44080">http://193.40.157.25:44080</a></td><td><a href="http://193.40.157.25:44088">http://193.40.157.25:44088</a></td></tr>
+<tr><td>Tipkakao123-1</td><td>192.168.42.237</td><td>ubuntu@193.40.157.25 port 23722</td><td><a href="http://193.40.157.25:23780">http://193.40.157.25:23780</a></td><td><a href="http://193.40.157.25:23788">http://193.40.157.25:23788</a></td></tr>
 
-<tr><td>Tipkakao123-2</td><td>192.168.43.123</td><td>ubuntu@193.40.157.25 port 37922</td><td><a href="http://193.40.157.25:37980">http://193.40.157.25:37980</a></td><td><a href="http://193.40.157.25:37988">http://193.40.157.25:37988</a></td></tr>
+<tr><td>Tipkakao123-2</td><td>192.168.42.148</td><td>ubuntu@193.40.157.25 port 14822</td><td><a href="http://193.40.157.25:14880">http://193.40.157.25:14880</a></td><td><a href="http://193.40.157.25:14888">http://193.40.157.25:14888</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
 
@@ -44,16 +44,32 @@
     <h3>Something is still wrong with my machines...</h3>
     <p>Please <a href="https://github.com/romankuchin/ica0002-2026#teacher-contacts">contact us</a>.</p>
 </details>
+<h2>Backup server</h2>
+<table>
+    <tr><th>Internal SSH</th><th>Account</th></tr>
+    <tr><td>Tipkakao123@192.168.42.5 port 22</td><td class="fail">Account is missing</td></tr>
+</table>
+<br>
+<details>
+    <summary>Problems? <u>Click here</u> for common issues and solutions...</summary>
+
+    <h3>Backup server account is missing. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/09-backups">lab 9 tasks</a> first.</p>
+    <p>Backup server account will be added soon after your virtual machine is set up correctly.</p>
+
+    <h3>Backups are missing on the backup server. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/10-backups">lab 10 tasks</a> first.</p>
+    <p>Re-check your Cron job schedule, and ensure that they actually worked.</p>
+</details>
 <h2>Services</h2>
 <table>
 <table>
 <tr><th>Service</th><th>Tipkakao123-1</th><th>Tipkakao123-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.184:53</td><td>192.168.43.123:53</td><td class="fail">2/3 up</td></tr>
-<tr><td>PTR records</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:44080">http://193.40.157.25:44080</a></td><td><a href="http://193.40.157.25:37980">http://193.40.157.25:37980</a></td><td class="ok">2/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:37980/prometheus">http://193.40.157.25:37980/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:44080/grafana">http://193.40.157.25:44080/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:37980/grafana">http://193.40.157.25:37980/grafana</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 <tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
@@ -89,5 +105,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: 7, 8, 9, 10, 11, 12, 13.</p>
-<p>Last checked on Dec 13 at 12:03 UTC.</p>
+<p>Last checked on Dec 14 at 09:06 UTC.</p>
 </body></html>

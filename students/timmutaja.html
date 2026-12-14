@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>timmutaja-1</td><td>192.168.43.142</td><td>ubuntu@193.40.157.25 port 39822</td><td><a href="http://193.40.157.25:39880">http://193.40.157.25:39880</a></td><td><a href="http://193.40.157.25:39888">http://193.40.157.25:39888</a></td></tr>
+<tr><td>timmutaja-1</td><td>192.168.42.91</td><td>ubuntu@193.40.157.25 port 9122</td><td><a href="http://193.40.157.25:9180">http://193.40.157.25:9180</a></td><td><a href="http://193.40.157.25:9188">http://193.40.157.25:9188</a></td></tr>
 
-<tr><td>timmutaja-2</td><td>192.168.43.247</td><td>ubuntu@193.40.157.25 port 50322</td><td><a href="http://193.40.157.25:50380">http://193.40.157.25:50380</a></td><td><a href="http://193.40.157.25:50388">http://193.40.157.25:50388</a></td></tr>
+<tr><td>timmutaja-2</td><td>192.168.42.134</td><td>ubuntu@193.40.157.25 port 13422</td><td><a href="http://193.40.157.25:13480">http://193.40.157.25:13480</a></td><td><a href="http://193.40.157.25:13488">http://193.40.157.25:13488</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
 
@@ -43,6 +43,23 @@
 
     <h3>Something is still wrong with my machines...</h3>
     <p>Please <a href="https://github.com/romankuchin/ica0002-2026#teacher-contacts">contact us</a>.</p>
+</details>
+<h2>Backup server</h2>
+<table>
+    <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
+    <tr><td>timmutaja@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="fail">Backups are missing</td></tr>
+</table>
+<br>
+<details>
+    <summary>Problems? <u>Click here</u> for common issues and solutions...</summary>
+
+    <h3>Backup server account is missing. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/09-backups">lab 9 tasks</a> first.</p>
+    <p>Backup server account will be added soon after your virtual machine is set up correctly.</p>
+
+    <h3>Backups are missing on the backup server. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/10-backups">lab 10 tasks</a> first.</p>
+    <p>Re-check your Cron job schedule, and ensure that they actually worked.</p>
 </details>
 <h2>Services</h2>
 <table>
@@ -88,5 +105,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: 6, 8, 9, 10.</p>
-<p>Last checked on Dec 13 at 12:03 UTC.</p>
+<p>Last checked on Dec 14 at 09:06 UTC.</p>
 </body></html>

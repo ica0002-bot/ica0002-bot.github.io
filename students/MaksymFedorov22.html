@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>MaksymFedorov22-1</td><td>192.168.42.156</td><td>ubuntu@193.40.157.25 port 15622</td><td><a href="http://193.40.157.25:15680">http://193.40.157.25:15680</a></td><td><a href="http://193.40.157.25:15688">http://193.40.157.25:15688</a></td></tr>
+<tr><td>MaksymFedorov22-1</td><td>192.168.43.117</td><td>ubuntu@193.40.157.25 port 37322</td><td><a href="http://193.40.157.25:37380">http://193.40.157.25:37380</a></td><td><a href="http://193.40.157.25:37388">http://193.40.157.25:37388</a></td></tr>
 
-<tr><td>MaksymFedorov22-2</td><td>192.168.42.30</td><td>ubuntu@193.40.157.25 port 3022</td><td><a href="http://193.40.157.25:3080">http://193.40.157.25:3080</a></td><td><a href="http://193.40.157.25:3088">http://193.40.157.25:3088</a></td></tr>
+<tr><td>MaksymFedorov22-2</td><td>192.168.43.216</td><td>ubuntu@193.40.157.25 port 47222</td><td><a href="http://193.40.157.25:47280">http://193.40.157.25:47280</a></td><td><a href="http://193.40.157.25:47288">http://193.40.157.25:47288</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
 
@@ -44,6 +44,23 @@
     <h3>Something is still wrong with my machines...</h3>
     <p>Please <a href="https://github.com/romankuchin/ica0002-2026#teacher-contacts">contact us</a>.</p>
 </details>
+<h2>Backup server</h2>
+<table>
+    <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
+    <tr><td>MaksymFedorov22@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">1 full + 1 incremental</td></tr>
+</table>
+<br>
+<details>
+    <summary>Problems? <u>Click here</u> for common issues and solutions...</summary>
+
+    <h3>Backup server account is missing. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/09-backups">lab 9 tasks</a> first.</p>
+    <p>Backup server account will be added soon after your virtual machine is set up correctly.</p>
+
+    <h3>Backups are missing on the backup server. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/10-backups">lab 10 tasks</a> first.</p>
+    <p>Re-check your Cron job schedule, and ensure that they actually worked.</p>
+</details>
 <h2>Services</h2>
 <table>
 <table>
@@ -60,7 +77,7 @@
 <li><span class="ok">Ok</span>: GitHub repository is set up correctly.</li>
 <li><span class="ok">Ok</span>: <code>ansible.cfg</code> found.</li>
 <li><span class="fail">Problem</span>: <code>docs/backup_restore.md</code> is missing; labs not completed: 10.</li>
-<li><span class="fail">Problem</span>: <code>docs/backup_sla.md</code> is missing; labs not completed: 9, 10.</li>
+<li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>group_vars/all.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>infra.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>pre_exam.txt</code> is missing; labs not completed: final-lab.</li>
@@ -69,13 +86,13 @@
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/docker/tasks/main.yaml</code> is missing; labs not completed: 12.</li>
 <li><span class="fail">Problem</span>: <code>roles/grafana/files/backups.json</code> is missing; labs not completed: 10.</li>
-<li><span class="fail">Problem</span>: <code>roles/grafana/files/main.json</code> is missing; labs not completed: 7, 8.</li>
+<li><span class="ok">Ok</span>: <code>roles/grafana/files/main.json</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/grafana/files/mysql.json</code> is missing; labs not completed: 11.</li>
-<li><span class="fail">Problem</span>: <code>roles/grafana/tasks/main.yaml</code> is missing; labs not completed: 7, 8, 12.</li>
+<li><span class="ok">Ok</span>: <code>roles/grafana/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/haproxy/tasks/main.yaml</code> is missing; labs not completed: 13.</li>
 <li><span class="ok">Ok</span>: <code>roles/init/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/keepalived/tasks/main.yaml</code> is missing; labs not completed: 13.</li>
-<li><span class="fail">Problem</span>: <code>roles/loki/tasks/main.yaml</code> is missing; labs not completed: 8, 10.</li>
+<li><span class="ok">Ok</span>: <code>roles/loki/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/loki/templates/backup-cron.j2</code> is missing; labs not completed: 10.</li>
 <li><span class="ok">Ok</span>: <code>roles/mysql/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/mysql/templates/backup-cron.j2</code> is missing; labs not completed: 10.</li>
@@ -83,10 +100,10 @@
 <li><span class="ok">Ok</span>: <code>roles/prometheus/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/prometheus/templates/backup-cron.j2</code> is missing; labs not completed: 10.</li>
 <li><span class="ok">Ok</span>: <code>roles/uwsgi/tasks/main.yaml</code> found.</li>
-<li><span class="fail">Problem</span>: <code>docs/slo.md</code> is missing; labs not completed: 8.</li>
+<li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: 7, 8, 9, 10, 11, 12, 13.</p>
-<p>Last checked on Dec 13 at 12:01 UTC.</p>
+<p>Labs not accepted: 10, 11, 12, 13.</p>
+<p>Last checked on Dec 14 at 09:03 UTC.</p>
 </body></html>

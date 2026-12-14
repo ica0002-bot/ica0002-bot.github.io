@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Magnar1-1": {
-        "ansible_port": 10522
+        "ansible_port": 46822
       },
       "Magnar1-2": {
-        "ansible_port": 15822
+        "ansible_port": 48922
       },
       "Magnar1-3": {
-        "ansible_port": 22222
+        "ansible_port": 37922
       }
     }
   },

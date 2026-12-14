@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>FLAK-ZOSO-1</td><td>192.168.43.33</td><td>ubuntu@193.40.157.25 port 28922</td><td><a href="http://193.40.157.25:28980">http://193.40.157.25:28980</a></td><td><a href="http://193.40.157.25:28988">http://193.40.157.25:28988</a></td></tr>
+<tr><td>FLAK-ZOSO-1</td><td>192.168.42.228</td><td>ubuntu@193.40.157.25 port 22822</td><td><a href="http://193.40.157.25:22880">http://193.40.157.25:22880</a></td><td><a href="http://193.40.157.25:22888">http://193.40.157.25:22888</a></td></tr>
 
-<tr><td>FLAK-ZOSO-2</td><td>192.168.43.32</td><td>ubuntu@193.40.157.25 port 28822</td><td><a href="http://193.40.157.25:28880">http://193.40.157.25:28880</a></td><td><a href="http://193.40.157.25:28888">http://193.40.157.25:28888</a></td></tr>
+<tr><td>FLAK-ZOSO-2</td><td>192.168.42.135</td><td>ubuntu@193.40.157.25 port 13522</td><td><a href="http://193.40.157.25:13580">http://193.40.157.25:13580</a></td><td><a href="http://193.40.157.25:13588">http://193.40.157.25:13588</a></td></tr>
 
-<tr><td>FLAK-ZOSO-3</td><td>192.168.43.120</td><td>ubuntu@193.40.157.25 port 37622</td><td><a href="http://193.40.157.25:37680">http://193.40.157.25:37680</a></td><td><a href="http://193.40.157.25:37688">http://193.40.157.25:37688</a></td></tr>
+<tr><td>FLAK-ZOSO-3</td><td>192.168.42.33</td><td>ubuntu@193.40.157.25 port 3322</td><td><a href="http://193.40.157.25:3380">http://193.40.157.25:3380</a></td><td><a href="http://193.40.157.25:3388">http://193.40.157.25:3388</a></td></tr>
 
 </table>
 
@@ -43,6 +43,23 @@
 
     <h3>Something is still wrong with my machines...</h3>
     <p>Please <a href="https://github.com/romankuchin/ica0002-2026#teacher-contacts">contact us</a>.</p>
+</details>
+<h2>Backup server</h2>
+<table>
+    <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
+    <tr><td>FLAK-ZOSO@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">2 full + 6 incremental</td></tr>
+</table>
+<br>
+<details>
+    <summary>Problems? <u>Click here</u> for common issues and solutions...</summary>
+
+    <h3>Backup server account is missing. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/09-backups">lab 9 tasks</a> first.</p>
+    <p>Backup server account will be added soon after your virtual machine is set up correctly.</p>
+
+    <h3>Backups are missing on the backup server. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/10-backups">lab 10 tasks</a> first.</p>
+    <p>Re-check your Cron job schedule, and ensure that they actually worked.</p>
 </details>
 <h2>Services</h2>
 <table>
@@ -87,5 +104,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 13 at 11:59 UTC.</p>
+<p>Last checked on Dec 14 at 09:00 UTC.</p>
 </body></html>

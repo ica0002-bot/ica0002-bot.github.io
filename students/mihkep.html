@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>mihkep-1</td><td>192.168.42.34</td><td>ubuntu@193.40.157.25 port 3422</td><td><a href="http://193.40.157.25:3480">http://193.40.157.25:3480</a></td><td><a href="http://193.40.157.25:3488">http://193.40.157.25:3488</a></td></tr>
+<tr><td>mihkep-1</td><td>192.168.43.194</td><td>ubuntu@193.40.157.25 port 45022</td><td><a href="http://193.40.157.25:45080">http://193.40.157.25:45080</a></td><td><a href="http://193.40.157.25:45088">http://193.40.157.25:45088</a></td></tr>
 
-<tr><td>mihkep-2</td><td>192.168.42.179</td><td>ubuntu@193.40.157.25 port 17922</td><td><a href="http://193.40.157.25:17980">http://193.40.157.25:17980</a></td><td><a href="http://193.40.157.25:17988">http://193.40.157.25:17988</a></td></tr>
+<tr><td>mihkep-2</td><td>192.168.43.214</td><td>ubuntu@193.40.157.25 port 47022</td><td><a href="http://193.40.157.25:47080">http://193.40.157.25:47080</a></td><td><a href="http://193.40.157.25:47088">http://193.40.157.25:47088</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
 
@@ -44,6 +44,23 @@
     <h3>Something is still wrong with my machines...</h3>
     <p>Please <a href="https://github.com/romankuchin/ica0002-2026#teacher-contacts">contact us</a>.</p>
 </details>
+<h2>Backup server</h2>
+<table>
+    <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
+    <tr><td>mihkep@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">2 full + 0 incremental</td></tr>
+</table>
+<br>
+<details>
+    <summary>Problems? <u>Click here</u> for common issues and solutions...</summary>
+
+    <h3>Backup server account is missing. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/09-backups">lab 9 tasks</a> first.</p>
+    <p>Backup server account will be added soon after your virtual machine is set up correctly.</p>
+
+    <h3>Backups are missing on the backup server. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/10-backups">lab 10 tasks</a> first.</p>
+    <p>Re-check your Cron job schedule, and ensure that they actually worked.</p>
+</details>
 <h2>Services</h2>
 <table>
 <table>
@@ -67,10 +84,10 @@
 <li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
-<li><span class="fail">Problem</span>: <code>roles/docker/tasks/main.yaml</code> is missing; labs not completed: 12.</li>
+<li><span class="ok">Ok</span>: <code>roles/docker/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/grafana/files/backups.json</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/grafana/files/main.json</code> found.</li>
-<li><span class="fail">Problem</span>: <code>roles/grafana/files/mysql.json</code> is missing; labs not completed: 11.</li>
+<li><span class="ok">Ok</span>: <code>roles/grafana/files/mysql.json</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/grafana/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/haproxy/tasks/main.yaml</code> is missing; labs not completed: 13.</li>
 <li><span class="ok">Ok</span>: <code>roles/init/tasks/main.yaml</code> found.</li>
@@ -87,6 +104,6 @@
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: 8, 11, 12, 13.</p>
-<p>Last checked on Dec 13 at 12:01 UTC.</p>
+<p>Labs not accepted: 8, 13.</p>
+<p>Last checked on Dec 14 at 09:03 UTC.</p>
 </body></html>

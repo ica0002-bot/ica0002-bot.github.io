@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>ofstardustandthebeasts-1</td><td>192.168.42.15</td><td>ubuntu@193.40.157.25 port 1522</td><td><a href="http://193.40.157.25:1580">http://193.40.157.25:1580</a></td><td><a href="http://193.40.157.25:1588">http://193.40.157.25:1588</a></td></tr>
+<tr><td>ofstardustandthebeasts-1</td><td>192.168.43.20</td><td>ubuntu@193.40.157.25 port 27622</td><td><a href="http://193.40.157.25:27680">http://193.40.157.25:27680</a></td><td><a href="http://193.40.157.25:27688">http://193.40.157.25:27688</a></td></tr>
 
-<tr><td>ofstardustandthebeasts-2</td><td>192.168.42.163</td><td>ubuntu@193.40.157.25 port 16322</td><td><a href="http://193.40.157.25:16380">http://193.40.157.25:16380</a></td><td><a href="http://193.40.157.25:16388">http://193.40.157.25:16388</a></td></tr>
+<tr><td>ofstardustandthebeasts-2</td><td>192.168.43.254</td><td>ubuntu@193.40.157.25 port 51022</td><td><a href="http://193.40.157.25:51080">http://193.40.157.25:51080</a></td><td><a href="http://193.40.157.25:51088">http://193.40.157.25:51088</a></td></tr>
 
-<tr><td>ofstardustandthebeasts-3</td><td>192.168.42.192</td><td>ubuntu@193.40.157.25 port 19222</td><td><a href="http://193.40.157.25:19280">http://193.40.157.25:19280</a></td><td><a href="http://193.40.157.25:19288">http://193.40.157.25:19288</a></td></tr>
+<tr><td>ofstardustandthebeasts-3</td><td>192.168.43.173</td><td>ubuntu@193.40.157.25 port 42922</td><td><a href="http://193.40.157.25:42980">http://193.40.157.25:42980</a></td><td><a href="http://193.40.157.25:42988">http://193.40.157.25:42988</a></td></tr>
 
 </table>
 
@@ -44,17 +44,33 @@
     <h3>Something is still wrong with my machines...</h3>
     <p>Please <a href="https://github.com/romankuchin/ica0002-2026#teacher-contacts">contact us</a>.</p>
 </details>
+<h2>Backup server</h2>
+<table>
+    <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
+    <tr><td>ofstardustandthebeasts@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">2 full + 8 incremental</td></tr>
+</table>
+<br>
+<details>
+    <summary>Problems? <u>Click here</u> for common issues and solutions...</summary>
+
+    <h3>Backup server account is missing. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/09-backups">lab 9 tasks</a> first.</p>
+    <p>Backup server account will be added soon after your virtual machine is set up correctly.</p>
+
+    <h3>Backups are missing on the backup server. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/10-backups">lab 10 tasks</a> first.</p>
+    <p>Re-check your Cron job schedule, and ensure that they actually worked.</p>
+</details>
 <h2>Services</h2>
 <table>
 <table>
 <tr><th>Service</th><th>ofstardustandthebeasts-1</th><th>ofstardustandthebeasts-2</th><th>ofstardustandthebeasts-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.42.15:53</td><td>192.168.42.163:53</td><td>192.168.42.192:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>ofstardustandthebeasts-1.worksonmyvm.io.</td><td>ofstardustandthebeasts-2.worksonmyvm.io.</td><td>ofstardustandthebeasts-3.worksonmyvm.io.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:19280">http://193.40.157.25:19280</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:19280/prometheus">http://193.40.157.25:19280/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:19280/grafana">http://193.40.157.25:19280/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:1588">http://193.40.157.25:1588</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -88,5 +104,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 13 at 12:02 UTC.</p>
+<p>Last checked on Dec 14 at 09:04 UTC.</p>
 </body></html>

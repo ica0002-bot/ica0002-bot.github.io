@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "mihkep-1": {
-        "ansible_port": 3422
+        "ansible_port": 45022
       },
       "mihkep-2": {
-        "ansible_port": 17922
+        "ansible_port": 47022
       }
     }
   },

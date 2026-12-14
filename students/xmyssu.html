@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>xmyssu-1</td><td>192.168.43.79</td><td>ubuntu@193.40.157.25 port 33522</td><td><a href="http://193.40.157.25:33580">http://193.40.157.25:33580</a></td><td><a href="http://193.40.157.25:33588">http://193.40.157.25:33588</a></td></tr>
+<tr><td>xmyssu-1</td><td>192.168.42.120</td><td>ubuntu@193.40.157.25 port 12022</td><td><a href="http://193.40.157.25:12080">http://193.40.157.25:12080</a></td><td><a href="http://193.40.157.25:12088">http://193.40.157.25:12088</a></td></tr>
 
-<tr><td>xmyssu-2</td><td>192.168.43.244</td><td>ubuntu@193.40.157.25 port 50022</td><td><a href="http://193.40.157.25:50080">http://193.40.157.25:50080</a></td><td><a href="http://193.40.157.25:50088">http://193.40.157.25:50088</a></td></tr>
+<tr><td>xmyssu-2</td><td>192.168.42.23</td><td>ubuntu@193.40.157.25 port 2322</td><td><a href="http://193.40.157.25:2380">http://193.40.157.25:2380</a></td><td><a href="http://193.40.157.25:2388">http://193.40.157.25:2388</a></td></tr>
 
-<tr><td>xmyssu-3</td><td>192.168.43.147</td><td>ubuntu@193.40.157.25 port 40322</td><td><a href="http://193.40.157.25:40380">http://193.40.157.25:40380</a></td><td><a href="http://193.40.157.25:40388">http://193.40.157.25:40388</a></td></tr>
+<tr><td>xmyssu-3</td><td>192.168.42.125</td><td>ubuntu@193.40.157.25 port 12522</td><td><a href="http://193.40.157.25:12580">http://193.40.157.25:12580</a></td><td><a href="http://193.40.157.25:12588">http://193.40.157.25:12588</a></td></tr>
 
 </table>
 
@@ -44,6 +44,23 @@
     <h3>Something is still wrong with my machines...</h3>
     <p>Please <a href="https://github.com/romankuchin/ica0002-2026#teacher-contacts">contact us</a>.</p>
 </details>
+<h2>Backup server</h2>
+<table>
+    <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
+    <tr><td>xmyssu@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">4 full + 8 incremental</td></tr>
+</table>
+<br>
+<details>
+    <summary>Problems? <u>Click here</u> for common issues and solutions...</summary>
+
+    <h3>Backup server account is missing. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/09-backups">lab 9 tasks</a> first.</p>
+    <p>Backup server account will be added soon after your virtual machine is set up correctly.</p>
+
+    <h3>Backups are missing on the backup server. Why?</h3>
+    <p>Please complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/10-backups">lab 10 tasks</a> first.</p>
+    <p>Re-check your Cron job schedule, and ensure that they actually worked.</p>
+</details>
 <h2>Services</h2>
 <table>
 <table>
@@ -63,7 +80,7 @@
 <li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>group_vars/all.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>infra.yaml</code> found.</li>
-<li><span class="fail">Problem</span>: <code>pre_exam.txt</code> is missing; labs not completed: final-lab.</li>
+<li><span class="ok">Ok</span>: <code>pre_exam.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
@@ -86,7 +103,6 @@
 <li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
-<p>A few problems found.</p>
-<p>Labs not accepted: .</p>
-<p>Last checked on Dec 13 at 12:04 UTC.</p>
+<p>All good so far.</p>
+<p>Last checked on Dec 14 at 09:07 UTC.</p>
 </body></html>
