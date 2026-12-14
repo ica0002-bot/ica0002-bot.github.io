@@ -1,14 +1,14 @@
 {
   "_meta": {
     "hostvars": {
-      "0HaPa-3": {
-        "ansible_port": 23122
+      "0HaPa-1": {
+        "ansible_port": 3222
       }
     }
   },
   "all": {
     "hosts": [
-      "0HaPa-3"
+      "0HaPa-1"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -37,7 +37,7 @@
   },
   "web_servers": {
     "hosts": [
-      "0HaPa-3"
+      "0HaPa-1"
     ]
   }
 }
