@@ -47,7 +47,7 @@
 <h2>Backup server</h2>
 <table>
     <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
-    <tr><td>Aveira-jdk@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">3 full + 6 incremental</td></tr>
+    <tr><td>Aveira-jdk@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">4 full + 6 incremental</td></tr>
 </table>
 <br>
 <details>
@@ -66,11 +66,12 @@
 <table>
 <tr><th>Service</th><th>Aveira-jdk-1</th><th>Aveira-jdk-2</th><th>Aveira-jdk-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.200:53</td><td>192.168.43.72:53</td><td>192.168.43.228:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>Aveira-jdk-1.aveira.jdk.</td><td>Aveira-jdk-2.aveira.jdk.</td><td>Aveira-jdk-3.aveira.jdk.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:48480">http://193.40.157.25:48480</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:48480/prometheus">http://193.40.157.25:48480/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:48480/grafana">http://193.40.157.25:48480/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:45688">http://193.40.157.25:45688</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -105,5 +106,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 14 at 11:03 UTC.</p>
+<p>Last checked on Dec 14 at 11:31 UTC.</p>
 </body></html>
