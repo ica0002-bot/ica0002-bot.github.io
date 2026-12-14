@@ -66,11 +66,12 @@
 <table>
 <tr><th>Service</th><th>FLAK-ZOSO-1</th><th>FLAK-ZOSO-2</th><th>FLAK-ZOSO-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.228:53</td><td>192.168.42.135:53</td><td>192.168.42.33:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>FLAK-ZOSO-1.marche.se.</td><td>FLAK-ZOSO-2.marche.se.</td><td>FLAK-ZOSO-3.marche.se.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:3380">http://193.40.157.25:3380</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:3380/prometheus">http://193.40.157.25:3380/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:3380/grafana">http://193.40.157.25:3380/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:22888">http://193.40.157.25:22888</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -104,5 +105,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 14 at 09:00 UTC.</p>
+<p>Last checked on Dec 14 at 09:33 UTC.</p>
 </body></html>

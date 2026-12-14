@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "karkee03-1": {
-        "ansible_port": 39722
+        "ansible_port": 47522
       },
       "karkee03-2": {
-        "ansible_port": 40922
+        "ansible_port": 39322
       },
       "karkee03-3": {
-        "ansible_port": 29422
+        "ansible_port": 40722
       }
     }
   },
