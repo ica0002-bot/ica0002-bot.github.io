@@ -47,7 +47,7 @@
 <h2>Backup server</h2>
 <table>
     <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
-    <tr><td>kamil-jpg@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">3 full + 31 incremental</td></tr>
+    <tr><td>kamil-jpg@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">3 full + 32 incremental</td></tr>
 </table>
 <br>
 <details>
@@ -66,11 +66,12 @@
 <table>
 <tr><th>Service</th><th>kamil-jpg-1</th><th>kamil-jpg-2</th><th>kamil-jpg-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.120:53</td><td>192.168.43.190:53</td><td>192.168.43.249:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>kamil-jpg-1.kamil.kb.</td><td>kamil-jpg-2.kamil.kb.</td><td>kamil-jpg-3.kamil.kb.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:37680">http://193.40.157.25:37680</a></td><td><a href="http://193.40.157.25:44680">http://193.40.157.25:44680</a></td><td>---</td><td class="ok">2/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:50580/prometheus">http://193.40.157.25:50580/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:50580/grafana">http://193.40.157.25:50580/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:37688">http://193.40.157.25:37688</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -104,5 +105,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 14 at 11:34 UTC.</p>
+<p>Last checked on Dec 14 at 12:04 UTC.</p>
 </body></html>

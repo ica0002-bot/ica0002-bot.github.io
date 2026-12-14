@@ -14,11 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>Alirza1-1</td><td>192.168.43.184</td><td>ubuntu@193.40.157.25 port 44022</td><td><a href="http://193.40.157.25:44080">http://193.40.157.25:44080</a></td><td><a href="http://193.40.157.25:44088">http://193.40.157.25:44088</a></td></tr>
+<tr><td>Alirza1-1</td><td>192.168.43.142</td><td>ubuntu@193.40.157.25 port 39822</td><td><a href="http://193.40.157.25:39880">http://193.40.157.25:39880</a></td><td><a href="http://193.40.157.25:39888">http://193.40.157.25:39888</a></td></tr>
 
-<tr><td>Alirza1-2</td><td>192.168.43.9</td><td>ubuntu@193.40.157.25 port 26522</td><td><a href="http://193.40.157.25:26580">http://193.40.157.25:26580</a></td><td><a href="http://193.40.157.25:26588">http://193.40.157.25:26588</a></td></tr>
-
-<tr><td>Alirza1-3</td><td>192.168.43.142</td><td>ubuntu@193.40.157.25 port 39822</td><td><a href="http://193.40.157.25:39880">http://193.40.157.25:39880</a></td><td><a href="http://193.40.157.25:39888">http://193.40.157.25:39888</a></td></tr>
+<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/03-web-app">lab 3 tasks</a> to get your second machine.</td></tr>
 
 </table>
 
@@ -64,14 +62,13 @@
 <h2>Services</h2>
 <table>
 <table>
-<tr><th>Service</th><th>Alirza1-1</th><th>Alirza1-2</th><th>Alirza1-3</th><th>Status</th></tr>
+<tr><th>Service</th><th>Alirza1-1</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.184:53</td><td>192.168.43.9:53</td><td>192.168.43.142:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>Alirza1-1.nexora.io.</td><td>Alirza1-2.nexora.io.</td><td>Alirza1-3.nexora.io.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:44080">http://193.40.157.25:44080</a></td><td><a href="http://193.40.157.25:26580">http://193.40.157.25:26580</a></td><td><a href="http://193.40.157.25:39880">http://193.40.157.25:39880</a></td><td class="ok">3/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:39880/prometheus">http://193.40.157.25:39880/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:39880/grafana">http://193.40.157.25:39880/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:44088">http://193.40.157.25:44088</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -106,5 +103,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 14 at 11:31 UTC.</p>
+<p>Last checked on Dec 14 at 12:01 UTC.</p>
 </body></html>
