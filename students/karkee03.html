@@ -48,7 +48,7 @@
 <h2>Backup server</h2>
 <table>
     <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
-    <tr><td>karkee03@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">2 full + 73 incremental</td></tr>
+    <tr><td>karkee03@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">2 full + 74 incremental</td></tr>
 </table>
 <br>
 <details>
@@ -67,9 +67,9 @@
 <table>
 <tr><th>Service</th><th>karkee03-1</th><th>karkee03-2</th><th>karkee03-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.219:53</td><td>192.168.43.137:53</td><td>---</td><td class="fail">2/3 up</td></tr>
-<tr><td>PTR records</td><td>karkee03-1.karkeecloud.io.</td><td>karkee03-2.karkeecloud.io.</td><td>---</td><td class="fail">2/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td><a href="http://193.40.157.25:39380">http://193.40.157.25:39380</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.219:53</td><td>192.168.43.137:53</td><td>192.168.43.151:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>karkee03-1.karkeecloud.io.</td><td>karkee03-2.karkeecloud.io.</td><td>karkee03-3.karkeecloud.io.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:40780">http://193.40.157.25:40780</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
 <tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:40780/prometheus">http://193.40.157.25:40780/prometheus</a></td><td class="ok">1/1 up</td></tr>
 <tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:40780/grafana">http://193.40.157.25:40780/grafana</a></td><td class="ok">1/1 up</td></tr>
 <tr><td>Web app HA </td><td><a href="http://193.40.157.25:47588">http://193.40.157.25:47588</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
@@ -106,5 +106,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 14 at 15:39 UTC.</p>
+<p>Last checked on Dec 14 at 16:09 UTC.</p>
 </body></html>
