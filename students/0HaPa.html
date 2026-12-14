@@ -66,18 +66,45 @@
 <table>
 <tr><th>Service</th><th>0HaPa-1</th><th>0HaPa-2</th><th>0HaPa-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.32:53</td><td>192.168.42.136:53</td><td>192.168.42.230:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>0HaPa-1.flogger.hp.</td><td>0HaPa-2.flogger.hp.</td><td>0HaPa-3.flogger.hp.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:23080">http://193.40.157.25:23080</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:23080/prometheus">http://193.40.157.25:23080/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:23080/grafana">http://193.40.157.25:23080/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:3288">http://193.40.157.25:3288</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
 <li><span class="ok">Ok</span>: GitHub repository is set up correctly.</li>
-<li><span class="fail">Problem</span>: Could not check your repository at this time. Please re-check this page tomorrow. If there are still no results, please contact the teachers.</li>
+<li><span class="ok">Ok</span>: <code>ansible.cfg</code> found.</li>
+<li><span class="ok">Ok</span>: <code>docs/backup_restore.md</code> found.</li>
+<li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
+<li><span class="ok">Ok</span>: <code>group_vars/all.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>infra.yaml</code> found.</li>
+<li><span class="fail">Problem</span>: <code>pre_exam.txt</code> is missing; labs not completed: final-lab.</li>
+<li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/docker/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/grafana/files/backups.json</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/grafana/files/main.json</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/grafana/files/mysql.json</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/grafana/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/haproxy/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/init/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/keepalived/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/loki/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/loki/templates/backup-cron.j2</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/mysql/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/mysql/templates/backup-cron.j2</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/nginx/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/prometheus/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/prometheus/templates/backup-cron.j2</code> found.</li>
+<li><span class="ok">Ok</span>: <code>roles/uwsgi/tasks/main.yaml</code> found.</li>
+<li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
 <p>A few problems found.</p>
-<p>Last checked on Dec 14 at 14:45 UTC.</p>
+<p>Labs not accepted: .</p>
+<p>Last checked on Dec 14 at 15:01 UTC.</p>
 </body></html>
