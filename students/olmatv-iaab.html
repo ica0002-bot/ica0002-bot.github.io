@@ -66,11 +66,12 @@
 <table>
 <tr><th>Service</th><th>olmatv-iaab-1</th><th>olmatv-iaab-2</th><th>olmatv-iaab-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.87:53</td><td>192.168.43.76:53</td><td>---</td><td class="fail">2/3 up</td></tr>
+<tr><td>PTR records</td><td>olmatv-iaab-1.wondergen.mor.</td><td>olmatv-iaab-2.wondergen.mor.</td><td>---</td><td class="fail">2/3 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:34380">http://193.40.157.25:34380</a></td><td><a href="http://193.40.157.25:33280">http://193.40.157.25:33280</a></td><td>---</td><td class="ok">2/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:33280/prometheus">http://193.40.157.25:33280/prometheus</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td><a href="http://193.40.157.25:33280/grafana">http://193.40.157.25:33280/grafana</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:34388">http://193.40.157.25:34388</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -105,5 +106,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 14 at 12:38 UTC.</p>
+<p>Last checked on Dec 14 at 13:08 UTC.</p>
 </body></html>
