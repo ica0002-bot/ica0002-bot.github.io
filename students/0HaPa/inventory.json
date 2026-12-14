@@ -8,7 +8,7 @@
         "ansible_port": 13622
       },
       "0HaPa-3": {
-        "ansible_port": 15222
+        "ansible_port": 23022
       }
     }
   },
