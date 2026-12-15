@@ -1,9 +1,23 @@
 {
   "_meta": {
-    "hostvars": {}
+    "hostvars": {
+      "BruhWherIsMyCode-1": {
+        "ansible_port": 50522
+      },
+      "BruhWherIsMyCode-2": {
+        "ansible_port": 31322
+      },
+      "BruhWherIsMyCode-3": {
+        "ansible_port": 29922
+      }
+    }
   },
   "all": {
-    "hosts": [],
+    "hosts": [
+      "BruhWherIsMyCode-1",
+      "BruhWherIsMyCode-2",
+      "BruhWherIsMyCode-3"
+    ],
     "vars": {
       "ansible_host": "193.40.157.25",
       "ansible_host_key_checking": false,
@@ -12,24 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "BruhWherIsMyCode-1",
+      "BruhWherIsMyCode-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "BruhWherIsMyCode-1",
+      "BruhWherIsMyCode-2",
+      "BruhWherIsMyCode-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "BruhWherIsMyCode-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "BruhWherIsMyCode-1",
+      "BruhWherIsMyCode-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "BruhWherIsMyCode-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "BruhWherIsMyCode-3"
+    ]
   },
   "web_servers": {
-    "hosts": []
+    "hosts": [
+      "BruhWherIsMyCode-1",
+      "BruhWherIsMyCode-2"
+    ]
   }
 }

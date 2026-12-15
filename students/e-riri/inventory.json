@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "e-riri-1": {
-        "ansible_port": 37522
+        "ansible_port": 21322
       },
       "e-riri-2": {
-        "ansible_port": 43622
+        "ansible_port": 18522
       },
       "e-riri-3": {
-        "ansible_port": 30922
+        "ansible_port": 5022
       }
     }
   },

@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "wwqeew-1": {
-        "ansible_port": 48722
+        "ansible_port": 13322
       },
       "wwqeew-2": {
-        "ansible_port": 34822
+        "ansible_port": 14722
       },
       "wwqeew-3": {
-        "ansible_port": 37722
+        "ansible_port": 11822
       }
     }
   },

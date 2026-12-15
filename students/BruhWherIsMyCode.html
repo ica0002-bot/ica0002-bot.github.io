@@ -11,7 +11,16 @@
 <p>Public key: <a href="https://github.com/BruhWherIsMyCode.keys">https://github.com/BruhWherIsMyCode.keys</a></p>
 <h2>Virtual machines</h2>
 
-<p>Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/01-intro">GitHub repository setup</a> to get your first machine.</p>
+<table>
+<tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
+
+<tr><td>BruhWherIsMyCode-1</td><td>192.168.43.249</td><td>ubuntu@193.40.157.25 port 50522</td><td><a href="http://193.40.157.25:50580">http://193.40.157.25:50580</a></td><td><a href="http://193.40.157.25:50588">http://193.40.157.25:50588</a></td></tr>
+
+<tr><td>BruhWherIsMyCode-2</td><td>192.168.43.57</td><td>ubuntu@193.40.157.25 port 31322</td><td><a href="http://193.40.157.25:31380">http://193.40.157.25:31380</a></td><td><a href="http://193.40.157.25:31388">http://193.40.157.25:31388</a></td></tr>
+
+<tr><td>BruhWherIsMyCode-3</td><td>192.168.43.43</td><td>ubuntu@193.40.157.25 port 29922</td><td><a href="http://193.40.157.25:29980">http://193.40.157.25:29980</a></td><td><a href="http://193.40.157.25:29988">http://193.40.157.25:29988</a></td></tr>
+
+</table>
 
 
 <br>
@@ -54,8 +63,14 @@
 </details>
 <h2>Services</h2>
 <table>
-<p>Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/01-intro">GitHub repository setup</a> to get your first machine.</p>
+<table>
+<tr><th>Service</th><th>BruhWherIsMyCode-1</th><th>BruhWherIsMyCode-2</th><th>BruhWherIsMyCode-3</th><th>Status</th></tr>
 
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -90,5 +105,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 15 at 01:03 UTC.</p>
+<p>Last checked on Dec 15 at 03:41 UTC.</p>
 </body></html>

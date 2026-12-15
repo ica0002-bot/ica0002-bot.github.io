@@ -12,7 +12,16 @@
 <p>Tests: <span class="ok">passed</span> (<a href="Aveira-jdk/tests.html">details</a>).</p>
 <h2>Virtual machines</h2>
 
-<p>Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/01-intro">GitHub repository setup</a> to get your first machine.</p>
+<table>
+<tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
+
+<tr><td>Aveira-jdk-1</td><td>192.168.42.8</td><td>ubuntu@193.40.157.25 port 822</td><td><a href="http://193.40.157.25:880">http://193.40.157.25:880</a></td><td><a href="http://193.40.157.25:888">http://193.40.157.25:888</a></td></tr>
+
+<tr><td>Aveira-jdk-2</td><td>192.168.42.203</td><td>ubuntu@193.40.157.25 port 20322</td><td><a href="http://193.40.157.25:20380">http://193.40.157.25:20380</a></td><td><a href="http://193.40.157.25:20388">http://193.40.157.25:20388</a></td></tr>
+
+<tr><td>Aveira-jdk-3</td><td>192.168.42.44</td><td>ubuntu@193.40.157.25 port 4422</td><td><a href="http://193.40.157.25:4480">http://193.40.157.25:4480</a></td><td><a href="http://193.40.157.25:4488">http://193.40.157.25:4488</a></td></tr>
+
+</table>
 
 
 <br>
@@ -55,8 +64,14 @@
 </details>
 <h2>Services</h2>
 <table>
-<p>Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/01-intro">GitHub repository setup</a> to get your first machine.</p>
+<table>
+<tr><th>Service</th><th>Aveira-jdk-1</th><th>Aveira-jdk-2</th><th>Aveira-jdk-3</th><th>Status</th></tr>
 
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -90,5 +105,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 15 at 01:03 UTC.</p>
+<p>Last checked on Dec 15 at 03:41 UTC.</p>
 </body></html>

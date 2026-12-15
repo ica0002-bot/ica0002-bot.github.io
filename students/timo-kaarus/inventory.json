@@ -2,13 +2,17 @@
   "_meta": {
     "hostvars": {
       "timo-kaarus-1": {
-        "ansible_port": 16222
+        "ansible_port": 44322
+      },
+      "timo-kaarus-2": {
+        "ansible_port": 38722
       }
     }
   },
   "all": {
     "hosts": [
-      "timo-kaarus-1"
+      "timo-kaarus-1",
+      "timo-kaarus-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "timo-kaarus-1",
+      "timo-kaarus-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "timo-kaarus-1",
+      "timo-kaarus-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "timo-kaarus-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "timo-kaarus-1",
+      "timo-kaarus-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "timo-kaarus-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "timo-kaarus-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "timo-kaarus-1"
+      "timo-kaarus-1",
+      "timo-kaarus-2"
     ]
   }
 }

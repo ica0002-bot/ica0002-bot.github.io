@@ -15,11 +15,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>maxkorch-27-1</td><td>192.168.43.128</td><td>ubuntu@193.40.157.25 port 38422</td><td><a href="http://193.40.157.25:38480">http://193.40.157.25:38480</a></td><td><a href="http://193.40.157.25:38488">http://193.40.157.25:38488</a></td></tr>
+<tr><td>maxkorch-27-1</td><td>192.168.42.7</td><td>ubuntu@193.40.157.25 port 722</td><td><a href="http://193.40.157.25:780">http://193.40.157.25:780</a></td><td><a href="http://193.40.157.25:788">http://193.40.157.25:788</a></td></tr>
 
-<tr><td>maxkorch-27-2</td><td>192.168.43.7</td><td>ubuntu@193.40.157.25 port 26322</td><td><a href="http://193.40.157.25:26380">http://193.40.157.25:26380</a></td><td><a href="http://193.40.157.25:26388">http://193.40.157.25:26388</a></td></tr>
+<tr><td>maxkorch-27-2</td><td>192.168.42.35</td><td>ubuntu@193.40.157.25 port 3522</td><td><a href="http://193.40.157.25:3580">http://193.40.157.25:3580</a></td><td><a href="http://193.40.157.25:3588">http://193.40.157.25:3588</a></td></tr>
 
-<tr><td>maxkorch-27-3</td><td>192.168.43.124</td><td>ubuntu@193.40.157.25 port 38022</td><td><a href="http://193.40.157.25:38080">http://193.40.157.25:38080</a></td><td><a href="http://193.40.157.25:38088">http://193.40.157.25:38088</a></td></tr>
+<tr><td>maxkorch-27-3</td><td>192.168.42.45</td><td>ubuntu@193.40.157.25 port 4522</td><td><a href="http://193.40.157.25:4580">http://193.40.157.25:4580</a></td><td><a href="http://193.40.157.25:4588">http://193.40.157.25:4588</a></td></tr>
 
 </table>
 
@@ -67,12 +67,11 @@
 <table>
 <tr><th>Service</th><th>maxkorch-27-1</th><th>maxkorch-27-2</th><th>maxkorch-27-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.128:53</td><td>192.168.43.7:53</td><td>192.168.43.124:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>maxkorch-27-1.skywatch.mk.</td><td>maxkorch-27-2.skywatch.mk.</td><td>maxkorch-27-3.skywatch.mk.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:38080">http://193.40.157.25:38080</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:38080/prometheus">http://193.40.157.25:38080/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:38080/grafana">http://193.40.157.25:38080/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:38488">http://193.40.157.25:38488</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -106,5 +105,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 15 at 01:10 UTC.</p>
+<p>Last checked on Dec 15 at 03:45 UTC.</p>
 </body></html>

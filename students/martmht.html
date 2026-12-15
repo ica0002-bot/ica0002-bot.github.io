@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>martmht-1</td><td>192.168.43.43</td><td>ubuntu@193.40.157.25 port 29922</td><td><a href="http://193.40.157.25:29980">http://193.40.157.25:29980</a></td><td><a href="http://193.40.157.25:29988">http://193.40.157.25:29988</a></td></tr>
+<tr><td>martmht-1</td><td>192.168.42.87</td><td>ubuntu@193.40.157.25 port 8722</td><td><a href="http://193.40.157.25:8780">http://193.40.157.25:8780</a></td><td><a href="http://193.40.157.25:8788">http://193.40.157.25:8788</a></td></tr>
 
-<tr><td>martmht-2</td><td>192.168.43.100</td><td>ubuntu@193.40.157.25 port 35622</td><td><a href="http://193.40.157.25:35680">http://193.40.157.25:35680</a></td><td><a href="http://193.40.157.25:35688">http://193.40.157.25:35688</a></td></tr>
+<tr><td>martmht-2</td><td>192.168.42.144</td><td>ubuntu@193.40.157.25 port 14422</td><td><a href="http://193.40.157.25:14480">http://193.40.157.25:14480</a></td><td><a href="http://193.40.157.25:14488">http://193.40.157.25:14488</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
 
@@ -66,10 +66,10 @@
 <table>
 <tr><th>Service</th><th>martmht-1</th><th>martmht-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>192.168.43.100:53</td><td class="fail">1/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:29980">http://193.40.157.25:29980</a></td><td>---</td><td class="ok">1/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:35680/prometheus">http://193.40.157.25:35680/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td><a href="http://193.40.157.25:35680/grafana">http://193.40.157.25:35680/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 <tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
@@ -84,7 +84,7 @@
 <li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
-<li><span class="fail">Problem</span>: <code>roles/docker/tasks/main.yaml</code> is missing; labs not completed: 12.</li>
+<li><span class="ok">Ok</span>: <code>roles/docker/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/grafana/files/backups.json</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/grafana/files/main.json</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/grafana/files/mysql.json</code> found.</li>
@@ -104,6 +104,6 @@
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: 12, 13.</p>
-<p>Last checked on Dec 15 at 01:10 UTC.</p>
+<p>Labs not accepted: 13.</p>
+<p>Last checked on Dec 15 at 03:44 UTC.</p>
 </body></html>

@@ -1,14 +1,22 @@
 {
   "_meta": {
     "hostvars": {
+      "AljonaSavinova-1": {
+        "ansible_port": 20922
+      },
       "AljonaSavinova-2": {
         "ansible_port": 38322
+      },
+      "AljonaSavinova-3": {
+        "ansible_port": 11722
       }
     }
   },
   "all": {
     "hosts": [
-      "AljonaSavinova-2"
+      "AljonaSavinova-1",
+      "AljonaSavinova-2",
+      "AljonaSavinova-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,25 +26,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "AljonaSavinova-1",
+      "AljonaSavinova-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "AljonaSavinova-1",
+      "AljonaSavinova-2",
+      "AljonaSavinova-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "AljonaSavinova-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "AljonaSavinova-1",
+      "AljonaSavinova-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "AljonaSavinova-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "AljonaSavinova-3"
+    ]
   },
   "web_servers": {
     "hosts": [
+      "AljonaSavinova-1",
       "AljonaSavinova-2"
     ]
   }

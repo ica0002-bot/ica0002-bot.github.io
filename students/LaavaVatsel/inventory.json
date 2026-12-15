@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "LaavaVatsel-1": {
-        "ansible_port": 20822
+        "ansible_port": 31422
       },
       "LaavaVatsel-2": {
-        "ansible_port": 11322
+        "ansible_port": 27522
       },
       "LaavaVatsel-3": {
-        "ansible_port": 9722
+        "ansible_port": 46922
       }
     }
   },

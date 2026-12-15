@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "olmatv-iaab-1": {
-        "ansible_port": 34322
+        "ansible_port": 17022
       },
       "olmatv-iaab-2": {
-        "ansible_port": 33222
+        "ansible_port": 10322
       },
       "olmatv-iaab-3": {
-        "ansible_port": 44522
+        "ansible_port": 6922
       }
     }
   },
