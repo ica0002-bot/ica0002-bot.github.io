@@ -1,6 +1,9 @@
 {
   "_meta": {
     "hostvars": {
+      "eldensmoke-1": {
+        "ansible_port": 8622
+      },
       "eldensmoke-3": {
         "ansible_port": 20122
       }
@@ -8,6 +11,7 @@
   },
   "all": {
     "hosts": [
+      "eldensmoke-1",
       "eldensmoke-3"
     ],
     "vars": {
@@ -18,25 +22,41 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "eldensmoke-1",
+      "eldensmoke-3"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "eldensmoke-1",
+      "eldensmoke-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "eldensmoke-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "eldensmoke-1",
+      "eldensmoke-3"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "eldensmoke-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "eldensmoke-3"
+    ]
   },
   "web_servers": {
     "hosts": [
+      "eldensmoke-1",
       "eldensmoke-3"
     ]
   }
