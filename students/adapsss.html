@@ -66,11 +66,12 @@
 <table>
 <tr><th>Service</th><th>adapsss-1</th><th>adapsss-2</th><th>adapsss-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.207:53</td><td>192.168.42.191:53</td><td>---</td><td class="fail">2/3 up</td></tr>
+<tr><td>PTR records</td><td>server1.pied.piper.</td><td>server2.pied.piper.</td><td>---</td><td class="fail">2/3 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:20780">http://193.40.157.25:20780</a></td><td><a href="http://193.40.157.25:19180">http://193.40.157.25:19180</a></td><td>---</td><td class="ok">2/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:19180/prometheus">http://193.40.157.25:19180/prometheus</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td><a href="http://193.40.157.25:19180/grafana">http://193.40.157.25:19180/grafana</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:20788">http://193.40.157.25:20788</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -105,5 +106,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 15 at 11:30 UTC.</p>
+<p>Last checked on Dec 15 at 12:00 UTC.</p>
 </body></html>
