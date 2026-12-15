@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>pilleparits-1</td><td>192.168.43.169</td><td>ubuntu@193.40.157.25 port 42522</td><td><a href="http://193.40.157.25:42580">http://193.40.157.25:42580</a></td><td><a href="http://193.40.157.25:42588">http://193.40.157.25:42588</a></td></tr>
+<tr><td>pilleparits-1</td><td>192.168.43.173</td><td>ubuntu@193.40.157.25 port 42922</td><td><a href="http://193.40.157.25:42980">http://193.40.157.25:42980</a></td><td><a href="http://193.40.157.25:42988">http://193.40.157.25:42988</a></td></tr>
 
-<tr><td>pilleparits-2</td><td>192.168.43.225</td><td>ubuntu@193.40.157.25 port 48122</td><td><a href="http://193.40.157.25:48180">http://193.40.157.25:48180</a></td><td><a href="http://193.40.157.25:48188">http://193.40.157.25:48188</a></td></tr>
+<tr><td>pilleparits-2</td><td>192.168.43.223</td><td>ubuntu@193.40.157.25 port 47922</td><td><a href="http://193.40.157.25:47980">http://193.40.157.25:47980</a></td><td><a href="http://193.40.157.25:47988">http://193.40.157.25:47988</a></td></tr>
 
-<tr><td>pilleparits-3</td><td>192.168.43.100</td><td>ubuntu@193.40.157.25 port 35622</td><td><a href="http://193.40.157.25:35680">http://193.40.157.25:35680</a></td><td><a href="http://193.40.157.25:35688">http://193.40.157.25:35688</a></td></tr>
+<tr><td>pilleparits-3</td><td>192.168.43.75</td><td>ubuntu@193.40.157.25 port 33122</td><td><a href="http://193.40.157.25:33180">http://193.40.157.25:33180</a></td><td><a href="http://193.40.157.25:33188">http://193.40.157.25:33188</a></td></tr>
 
 </table>
 
@@ -66,12 +66,11 @@
 <table>
 <tr><th>Service</th><th>pilleparits-1</th><th>pilleparits-2</th><th>pilleparits-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.169:53</td><td>192.168.43.225:53</td><td>192.168.43.100:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>pilleparits-1.ecyro.io.</td><td>pilleparits-2.ecyro.io.</td><td>pilleparits-3.ecyro.io.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:42580">http://193.40.157.25:42580</a></td><td><a href="http://193.40.157.25:48180">http://193.40.157.25:48180</a></td><td><a href="http://193.40.157.25:35680">http://193.40.157.25:35680</a></td><td class="ok">3/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:35680/prometheus">http://193.40.157.25:35680/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:35680/grafana">http://193.40.157.25:35680/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:42588">http://193.40.157.25:42588</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -106,5 +105,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 15 at 13:07 UTC.</p>
+<p>Last checked on Dec 15 at 13:39 UTC.</p>
 </body></html>
