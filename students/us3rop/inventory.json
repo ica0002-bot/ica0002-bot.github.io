@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "us3rop-1": {
-        "ansible_port": 50222
+        "ansible_port": 42622
       },
       "us3rop-2": {
-        "ansible_port": 42322
+        "ansible_port": 40722
       },
       "us3rop-3": {
-        "ansible_port": 44422
+        "ansible_port": 50722
       }
     }
   },
