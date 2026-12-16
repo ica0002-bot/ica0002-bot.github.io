@@ -66,8 +66,8 @@
 <table>
 <tr><th>Service</th><th>nikobricko-1</th><th>nikobricko-2</th><th>nikobricko-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.42.30:53</td><td>192.168.42.29:53</td><td>192.168.42.141:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>nikobricko-1.brickly.io.</td><td>nikobricko-2.brickly.io.</td><td>nikobricko-3.brickly.io.</td><td class="ok">3/3 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.30:53</td><td>---</td><td>192.168.42.141:53</td><td class="fail">2/3 up</td></tr>
+<tr><td>PTR records</td><td>nikobricko-1.brickly.io.</td><td>---</td><td>nikobricko-3.brickly.io.</td><td class="fail">2/3 up</td></tr>
 <tr><td>Web server</td><td><a href="http://193.40.157.25:3080">http://193.40.157.25:3080</a></td><td><a href="http://193.40.157.25:2980">http://193.40.157.25:2980</a></td><td><a href="http://193.40.157.25:14180">http://193.40.157.25:14180</a></td><td class="ok">3/1 up</td></tr>
 <tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:14180/prometheus">http://193.40.157.25:14180/prometheus</a></td><td class="ok">1/1 up</td></tr>
 <tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:14180/grafana">http://193.40.157.25:14180/grafana</a></td><td class="ok">1/1 up</td></tr>
@@ -100,11 +100,11 @@
 <li><span class="ok">Ok</span>: <code>roles/nginx/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/prometheus/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/prometheus/templates/backup-cron.j2</code> found.</li>
-<li><span class="ok">Ok</span>: <code>roles/uwsgi/tasks/main.yaml</code> found.</li>
+<li><span class="fail">Problem</span>: <code>roles/uwsgi/tasks/main.yaml</code> is missing; labs not completed: 3, 4.</li>
 <li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: .</p>
-<p>Last checked on Dec 16 at 17:37 UTC.</p>
+<p>Labs not accepted: 3, 4.</p>
+<p>Last checked on Dec 16 at 18:06 UTC.</p>
 </body></html>
