@@ -3,12 +3,16 @@
     "hostvars": {
       "fjobx-1": {
         "ansible_port": 25122
+      },
+      "fjobx-2": {
+        "ansible_port": 10822
       }
     }
   },
   "all": {
     "hosts": [
-      "fjobx-1"
+      "fjobx-1",
+      "fjobx-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "fjobx-1",
+      "fjobx-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "fjobx-1",
+      "fjobx-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "fjobx-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "fjobx-1",
+      "fjobx-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "fjobx-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "fjobx-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "fjobx-1"
+      "fjobx-1",
+      "fjobx-2"
     ]
   }
 }
