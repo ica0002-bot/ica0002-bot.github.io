@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "p0ts-1": {
-        "ansible_port": 37922
+        "ansible_port": 8122
       },
       "p0ts-2": {
-        "ansible_port": 28422
+        "ansible_port": 11222
       },
       "p0ts-3": {
-        "ansible_port": 32722
+        "ansible_port": 8522
       }
     }
   },

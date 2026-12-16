@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "draft3333-1": {
-        "ansible_port": 36322
+        "ansible_port": 8722
       },
       "draft3333-2": {
-        "ansible_port": 45022
+        "ansible_port": 24522
       },
       "draft3333-3": {
-        "ansible_port": 43822
+        "ansible_port": 22322
       }
     }
   },

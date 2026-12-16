@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "mt26pr-1": {
-        "ansible_port": 14122
+        "ansible_port": 48522
       },
       "mt26pr-2": {
-        "ansible_port": 17722
+        "ansible_port": 33922
       },
       "mt26pr-3": {
-        "ansible_port": 22022
+        "ansible_port": 39322
       }
     }
   },

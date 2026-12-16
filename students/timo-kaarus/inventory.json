@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "timo-kaarus-1": {
-        "ansible_port": 44322
+        "ansible_port": 3922
       },
       "timo-kaarus-2": {
-        "ansible_port": 38722
+        "ansible_port": 7222
       }
     }
   },

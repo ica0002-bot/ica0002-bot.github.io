@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "xmyssu-1": {
-        "ansible_port": 43322
+        "ansible_port": 4122
       },
       "xmyssu-2": {
-        "ansible_port": 33322
+        "ansible_port": 22522
       },
       "xmyssu-3": {
-        "ansible_port": 50322
+        "ansible_port": 19422
       }
     }
   },

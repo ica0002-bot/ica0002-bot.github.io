@@ -2,13 +2,17 @@
   "_meta": {
     "hostvars": {
       "quikwert-1": {
-        "ansible_port": 22222
+        "ansible_port": 28622
+      },
+      "quikwert-2": {
+        "ansible_port": 41522
       }
     }
   },
   "all": {
     "hosts": [
-      "quikwert-1"
+      "quikwert-1",
+      "quikwert-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "quikwert-1",
+      "quikwert-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "quikwert-1",
+      "quikwert-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "quikwert-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "quikwert-1",
+      "quikwert-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "quikwert-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "quikwert-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "quikwert-1"
+      "quikwert-1",
+      "quikwert-2"
     ]
   }
 }

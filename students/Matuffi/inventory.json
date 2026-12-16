@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Matuffi-1": {
-        "ansible_port": 2822
+        "ansible_port": 38622
       },
       "Matuffi-2": {
-        "ansible_port": 21022
+        "ansible_port": 37622
       },
       "Matuffi-3": {
-        "ansible_port": 16922
+        "ansible_port": 39022
       }
     }
   },

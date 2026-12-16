@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "xAlexa777-1": {
-        "ansible_port": 35222
+        "ansible_port": 8222
       },
       "xAlexa777-2": {
-        "ansible_port": 46322
+        "ansible_port": 10522
       },
       "xAlexa777-3": {
-        "ansible_port": 31822
+        "ansible_port": 6322
       }
     }
   },
