@@ -1,9 +1,6 @@
 {
   "_meta": {
     "hostvars": {
-      "Aveira-jdk-1": {
-        "ansible_port": 822
-      },
       "Aveira-jdk-2": {
         "ansible_port": 20322
       },
@@ -14,7 +11,6 @@
   },
   "all": {
     "hosts": [
-      "Aveira-jdk-1",
       "Aveira-jdk-2",
       "Aveira-jdk-3"
     ],
@@ -27,31 +23,30 @@
   },
   "db_servers": {
     "hosts": [
-      "Aveira-jdk-1",
-      "Aveira-jdk-2"
+      "Aveira-jdk-2",
+      "Aveira-jdk-3"
     ]
   },
   "dns_servers": {
     "hosts": [
-      "Aveira-jdk-1",
       "Aveira-jdk-2",
       "Aveira-jdk-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "Aveira-jdk-3"
+      "Aveira-jdk-2"
     ]
   },
   "lb_servers": {
     "hosts": [
-      "Aveira-jdk-1",
-      "Aveira-jdk-2"
+      "Aveira-jdk-2",
+      "Aveira-jdk-3"
     ]
   },
   "loki_servers": {
     "hosts": [
-      "Aveira-jdk-3"
+      "Aveira-jdk-2"
     ]
   },
   "prometheus_servers": {
@@ -61,8 +56,8 @@
   },
   "web_servers": {
     "hosts": [
-      "Aveira-jdk-1",
-      "Aveira-jdk-2"
+      "Aveira-jdk-2",
+      "Aveira-jdk-3"
     ]
   }
 }
