@@ -11,7 +11,16 @@
 <p>Public key: <a href="https://github.com/Klauszal.keys">https://github.com/Klauszal.keys</a></p>
 <h2>Virtual machines</h2>
 
-<p>Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/01-intro">GitHub repository setup</a> to get your first machine.</p>
+<table>
+<tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
+
+<tr><td>Klauszal-1</td><td>192.168.43.169</td><td>ubuntu@193.40.157.25 port 42522</td><td><a href="http://193.40.157.25:42580">http://193.40.157.25:42580</a></td><td><a href="http://193.40.157.25:42588">http://193.40.157.25:42588</a></td></tr>
+
+<tr><td>Klauszal-2</td><td>192.168.43.210</td><td>ubuntu@193.40.157.25 port 46622</td><td><a href="http://193.40.157.25:46680">http://193.40.157.25:46680</a></td><td><a href="http://193.40.157.25:46688">http://193.40.157.25:46688</a></td></tr>
+
+<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
+
+</table>
 
 
 <br>
@@ -54,19 +63,25 @@
 </details>
 <h2>Services</h2>
 <table>
-<p>Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/01-intro">GitHub repository setup</a> to get your first machine.</p>
+<table>
+<tr><th>Service</th><th>Klauszal-1</th><th>Klauszal-2</th><th>Status</th></tr>
 
+<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
 <li><span class="ok">Ok</span>: GitHub repository is set up correctly.</li>
 <li><span class="ok">Ok</span>: <code>ansible.cfg</code> found.</li>
 <li><span class="fail">Problem</span>: <code>docs/backup_restore.md</code> is missing; labs not completed: 10.</li>
-<li><span class="fail">Problem</span>: <code>docs/backup_sla.md</code> is missing; labs not completed: 9, 10.</li>
+<li><span class="ok">Ok</span>: <code>docs/backup_sla.md</code> found.</li>
 <li><span class="ok">Ok</span>: <code>group_vars/all.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>infra.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>pre_exam.txt</code> is missing; labs not completed: final-lab.</li>
-<li><span class="fail">Problem</span>: <code>docs/prom_queries.txt</code> is missing; labs not completed: 6.</li>
+<li><span class="ok">Ok</span>: <code>docs/prom_queries.txt</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/agama/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/bind/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/docker/tasks/main.yaml</code> is missing; labs not completed: 12.</li>
@@ -89,6 +104,6 @@
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: 6, 9, 10, 11, 12, 13.</p>
-<p>Last checked on Dec 16 at 16:03 UTC.</p>
+<p>Labs not accepted: 10, 11, 12, 13.</p>
+<p>Last checked on Dec 16 at 16:35 UTC.</p>
 </body></html>
