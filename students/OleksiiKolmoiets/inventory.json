@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "OleksiiKolmoiets-1": {
-        "ansible_port": 36422
+        "ansible_port": 13922
       },
       "OleksiiKolmoiets-2": {
-        "ansible_port": 30422
+        "ansible_port": 13022
       },
       "OleksiiKolmoiets-3": {
-        "ansible_port": 40322
+        "ansible_port": 7322
       }
     }
   },

@@ -15,11 +15,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>bombastik01-1</td><td>192.168.42.128</td><td>ubuntu@193.40.157.25 port 12822</td><td><a href="http://193.40.157.25:12880">http://193.40.157.25:12880</a></td><td><a href="http://193.40.157.25:12888">http://193.40.157.25:12888</a></td></tr>
+<tr><td>bombastik01-1</td><td>192.168.43.97</td><td>ubuntu@193.40.157.25 port 35322</td><td><a href="http://193.40.157.25:35380">http://193.40.157.25:35380</a></td><td><a href="http://193.40.157.25:35388">http://193.40.157.25:35388</a></td></tr>
 
-<tr><td>bombastik01-2</td><td>192.168.42.64</td><td>ubuntu@193.40.157.25 port 6422</td><td><a href="http://193.40.157.25:6480">http://193.40.157.25:6480</a></td><td><a href="http://193.40.157.25:6488">http://193.40.157.25:6488</a></td></tr>
+<tr><td>bombastik01-2</td><td>192.168.43.119</td><td>ubuntu@193.40.157.25 port 37522</td><td><a href="http://193.40.157.25:37580">http://193.40.157.25:37580</a></td><td><a href="http://193.40.157.25:37588">http://193.40.157.25:37588</a></td></tr>
 
-<tr><td>bombastik01-3</td><td>192.168.42.33</td><td>ubuntu@193.40.157.25 port 3322</td><td><a href="http://193.40.157.25:3380">http://193.40.157.25:3380</a></td><td><a href="http://193.40.157.25:3388">http://193.40.157.25:3388</a></td></tr>
+<tr><td>bombastik01-3</td><td>192.168.43.170</td><td>ubuntu@193.40.157.25 port 42622</td><td><a href="http://193.40.157.25:42680">http://193.40.157.25:42680</a></td><td><a href="http://193.40.157.25:42688">http://193.40.157.25:42688</a></td></tr>
 
 </table>
 
@@ -67,12 +67,11 @@
 <table>
 <tr><th>Service</th><th>bombastik01-1</th><th>bombastik01-2</th><th>bombastik01-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.42.128:53</td><td>192.168.42.64:53</td><td>192.168.42.33:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>bombastik01-1.bombafy.io.</td><td>bombastik01-2.bombafy.io.</td><td>bombastik01-3.bombafy.io.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:3380">http://193.40.157.25:3380</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:3380/prometheus">http://193.40.157.25:3380/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:3380/grafana">http://193.40.157.25:3380/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:12888">http://193.40.157.25:12888</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -106,5 +105,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 17 at 01:02 UTC.</p>
+<p>Last checked on Dec 17 at 03:43 UTC.</p>
 </body></html>

@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>anulpl-1</td><td>192.168.43.206</td><td>ubuntu@193.40.157.25 port 46222</td><td><a href="http://193.40.157.25:46280">http://193.40.157.25:46280</a></td><td><a href="http://193.40.157.25:46288">http://193.40.157.25:46288</a></td></tr>
+<tr><td>anulpl-1</td><td>192.168.42.21</td><td>ubuntu@193.40.157.25 port 2122</td><td><a href="http://193.40.157.25:2180">http://193.40.157.25:2180</a></td><td><a href="http://193.40.157.25:2188">http://193.40.157.25:2188</a></td></tr>
 
-<tr><td>anulpl-2</td><td>192.168.43.76</td><td>ubuntu@193.40.157.25 port 33222</td><td><a href="http://193.40.157.25:33280">http://193.40.157.25:33280</a></td><td><a href="http://193.40.157.25:33288">http://193.40.157.25:33288</a></td></tr>
+<tr><td>anulpl-2</td><td>192.168.42.153</td><td>ubuntu@193.40.157.25 port 15322</td><td><a href="http://193.40.157.25:15380">http://193.40.157.25:15380</a></td><td><a href="http://193.40.157.25:15388">http://193.40.157.25:15388</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
 
@@ -66,11 +66,10 @@
 <table>
 <tr><th>Service</th><th>anulpl-1</th><th>anulpl-2</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.206:53</td><td>192.168.43.76:53</td><td class="fail">2/3 up</td></tr>
-<tr><td>PTR records</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:46280">http://193.40.157.25:46280</a></td><td><a href="http://193.40.157.25:33280">http://193.40.157.25:33280</a></td><td class="ok">2/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:33280/prometheus">http://193.40.157.25:33280/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:46280/grafana">http://193.40.157.25:46280/grafana</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 <tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
@@ -106,5 +105,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: 8, 9, 10, 11, 12, 13.</p>
-<p>Last checked on Dec 17 at 01:01 UTC.</p>
+<p>Last checked on Dec 17 at 03:43 UTC.</p>
 </body></html>

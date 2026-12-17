@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "ke-miil-1": {
-        "ansible_port": 49222
+        "ansible_port": 23122
       },
       "ke-miil-2": {
-        "ansible_port": 29622
+        "ansible_port": 3622
       }
     }
   },

@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "vash4aiii-1": {
-        "ansible_port": 19522
+        "ansible_port": 28622
       },
       "vash4aiii-2": {
-        "ansible_port": 422
+        "ansible_port": 44722
       },
       "vash4aiii-3": {
-        "ansible_port": 23522
+        "ansible_port": 43922
       }
     }
   },

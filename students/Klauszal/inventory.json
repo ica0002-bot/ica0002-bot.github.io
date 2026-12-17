@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Klauszal-1": {
-        "ansible_port": 42522
+        "ansible_port": 7122
       },
       "Klauszal-2": {
-        "ansible_port": 46622
+        "ansible_port": 20422
       }
     }
   },

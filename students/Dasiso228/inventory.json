@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Dasiso228-1": {
-        "ansible_port": 20722
+        "ansible_port": 49422
       },
       "Dasiso228-2": {
-        "ansible_port": 8322
+        "ansible_port": 39122
       },
       "Dasiso228-3": {
-        "ansible_port": 5022
+        "ansible_port": 30922
       }
     }
   },

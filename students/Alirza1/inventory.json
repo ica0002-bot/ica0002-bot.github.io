@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Alirza1-1": {
-        "ansible_port": 30022
+        "ansible_port": 20522
       },
       "Alirza1-2": {
-        "ansible_port": 40022
+        "ansible_port": 3422
       },
       "Alirza1-3": {
-        "ansible_port": 32822
+        "ansible_port": 20622
       }
     }
   },

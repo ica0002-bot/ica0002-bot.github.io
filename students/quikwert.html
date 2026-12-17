@@ -14,9 +14,9 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>quikwert-1</td><td>192.168.43.30</td><td>ubuntu@193.40.157.25 port 28622</td><td><a href="http://193.40.157.25:28680">http://193.40.157.25:28680</a></td><td><a href="http://193.40.157.25:28688">http://193.40.157.25:28688</a></td></tr>
+<tr><td>quikwert-1</td><td>192.168.42.22</td><td>ubuntu@193.40.157.25 port 2222</td><td><a href="http://193.40.157.25:2280">http://193.40.157.25:2280</a></td><td><a href="http://193.40.157.25:2288">http://193.40.157.25:2288</a></td></tr>
 
-<tr><td>quikwert-2</td><td>192.168.43.159</td><td>ubuntu@193.40.157.25 port 41522</td><td><a href="http://193.40.157.25:41580">http://193.40.157.25:41580</a></td><td><a href="http://193.40.157.25:41588">http://193.40.157.25:41588</a></td></tr>
+<tr><td>quikwert-2</td><td>192.168.42.66</td><td>ubuntu@193.40.157.25 port 6622</td><td><a href="http://193.40.157.25:6680">http://193.40.157.25:6680</a></td><td><a href="http://193.40.157.25:6688">http://193.40.157.25:6688</a></td></tr>
 
 <tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
 
@@ -67,9 +67,9 @@
 <tr><th>Service</th><th>quikwert-1</th><th>quikwert-2</th><th>Status</th></tr>
 
 <tr><td>DNS server</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:28680">http://193.40.157.25:28680</a></td><td><a href="http://193.40.157.25:41580">http://193.40.157.25:41580</a></td><td class="ok">2/1 up</td></tr>
-<tr><td>Prometheus</td><td><a href="http://193.40.157.25:28680/prometheus">http://193.40.157.25:28680/prometheus</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:41580/prometheus">http://193.40.157.25:41580/prometheus</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:28680/grafana">http://193.40.157.25:28680/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:41580/grafana">http://193.40.157.25:41580/grafana</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 <tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
@@ -78,7 +78,7 @@
 <li><span class="ok">Ok</span>: <code>ansible.cfg</code> found.</li>
 <li><span class="fail">Problem</span>: <code>docs/backup_restore.md</code> is missing; labs not completed: 10.</li>
 <li><span class="fail">Problem</span>: <code>docs/backup_sla.md</code> is missing; labs not completed: 9, 10.</li>
-<li><span class="fail">Problem</span>: <code>group_vars/all.yaml</code> is missing; labs not completed: 4, 5, 6, 7, 8, 10.</li>
+<li><span class="ok">Ok</span>: <code>group_vars/all.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>infra.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>pre_exam.txt</code> is missing; labs not completed: final-lab.</li>
 <li><span class="fail">Problem</span>: <code>docs/prom_queries.txt</code> is missing; labs not completed: 6.</li>
@@ -94,7 +94,7 @@
 <li><span class="fail">Problem</span>: <code>roles/keepalived/tasks/main.yaml</code> is missing; labs not completed: 13.</li>
 <li><span class="fail">Problem</span>: <code>roles/loki/tasks/main.yaml</code> is missing; labs not completed: 8, 10.</li>
 <li><span class="fail">Problem</span>: <code>roles/loki/templates/backup-cron.j2</code> is missing; labs not completed: 10.</li>
-<li><span class="fail">Problem</span>: <code>roles/mysql/tasks/main.yaml</code> is missing; labs not completed: 4, 10, 11.</li>
+<li><span class="ok">Ok</span>: <code>roles/mysql/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/mysql/templates/backup-cron.j2</code> is missing; labs not completed: 10.</li>
 <li><span class="ok">Ok</span>: <code>roles/nginx/tasks/main.yaml</code> found.</li>
 <li><span class="fail">Problem</span>: <code>roles/prometheus/tasks/main.yaml</code> is missing; labs not completed: 6, 10.</li>
@@ -104,6 +104,6 @@
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14.</p>
-<p>Last checked on Dec 17 at 01:12 UTC.</p>
+<p>Labs not accepted: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14.</p>
+<p>Last checked on Dec 17 at 03:48 UTC.</p>
 </body></html>

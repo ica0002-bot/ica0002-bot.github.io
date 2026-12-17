@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "jaleev1-1": {
-        "ansible_port": 22722
+        "ansible_port": 27822
       },
       "jaleev1-2": {
-        "ansible_port": 1322
+        "ansible_port": 37822
       },
       "jaleev1-3": {
-        "ansible_port": 4622
+        "ansible_port": 38922
       }
     }
   },

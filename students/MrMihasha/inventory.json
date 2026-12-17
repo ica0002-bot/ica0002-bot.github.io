@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "MrMihasha-1": {
-        "ansible_port": 27722
+        "ansible_port": 10322
       },
       "MrMihasha-2": {
-        "ansible_port": 45822
+        "ansible_port": 22922
       },
       "MrMihasha-3": {
-        "ansible_port": 50122
+        "ansible_port": 24022
       }
     }
   },
