@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "nikobricko-1": {
-        "ansible_port": 50622
+        "ansible_port": 6922
       },
       "nikobricko-2": {
-        "ansible_port": 27022
+        "ansible_port": 18022
       },
       "nikobricko-3": {
-        "ansible_port": 31022
+        "ansible_port": 20122
       }
     }
   },

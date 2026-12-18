@@ -2,7 +2,7 @@
   "_meta": {
     "hostvars": {
       "Nik0gda-1": {
-        "ansible_port": 45522
+        "ansible_port": 23622
       }
     }
   },

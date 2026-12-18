@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "whosandrey-1": {
-        "ansible_port": 12422
+        "ansible_port": 32322
       },
       "whosandrey-2": {
-        "ansible_port": 2522
+        "ansible_port": 32522
       },
       "whosandrey-3": {
-        "ansible_port": 22222
+        "ansible_port": 30522
       }
     }
   },

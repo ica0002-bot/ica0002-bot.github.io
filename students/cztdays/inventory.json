@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "cztdays-1": {
-        "ansible_port": 4822
+        "ansible_port": 35922
       },
       "cztdays-2": {
-        "ansible_port": 12522
+        "ansible_port": 39522
       }
     }
   },

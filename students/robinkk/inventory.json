@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "robinkk-1": {
-        "ansible_port": 32622
+        "ansible_port": 4722
       },
       "robinkk-2": {
-        "ansible_port": 26222
+        "ansible_port": 3022
       }
     }
   },
