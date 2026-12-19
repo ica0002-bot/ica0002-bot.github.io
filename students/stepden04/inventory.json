@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "stepden04-1": {
-        "ansible_port": 34522
+        "ansible_port": 24422
       },
       "stepden04-2": {
-        "ansible_port": 40822
+        "ansible_port": 2922
       }
     }
   },

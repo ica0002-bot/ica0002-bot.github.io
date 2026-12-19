@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "kurbar-1": {
-        "ansible_port": 48622
+        "ansible_port": 13022
       },
       "kurbar-2": {
-        "ansible_port": 43722
+        "ansible_port": 17522
       }
     }
   },

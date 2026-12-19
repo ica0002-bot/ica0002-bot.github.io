@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "MarttenT-1": {
-        "ansible_port": 31922
+        "ansible_port": 8022
       },
       "MarttenT-2": {
-        "ansible_port": 47722
+        "ansible_port": 23022
       }
     }
   },

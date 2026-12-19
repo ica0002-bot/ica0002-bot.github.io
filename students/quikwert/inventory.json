@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "quikwert-1": {
-        "ansible_port": 50022
+        "ansible_port": 9122
       },
       "quikwert-2": {
-        "ansible_port": 46722
+        "ansible_port": 9622
       }
     }
   },
