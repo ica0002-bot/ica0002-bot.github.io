@@ -47,7 +47,7 @@
 <h2>Backup server</h2>
 <table>
     <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
-    <tr><td>mavelling@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">6 full + 8 incremental</td></tr>
+    <tr><td>mavelling@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">6 full + 9 incremental</td></tr>
 </table>
 <br>
 <details>
@@ -66,11 +66,12 @@
 <table>
 <tr><th>Service</th><th>mavelling-1</th><th>mavelling-2</th><th>mavelling-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.134:53</td><td>192.168.42.189:53</td><td>192.168.42.119:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>mavelling-1.mavell.io.</td><td>mavelling-2.mavell.io.</td><td>mavelling-3.mavell.io.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:11980">http://193.40.157.25:11980</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:11980/prometheus">http://193.40.157.25:11980/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:11980/grafana">http://193.40.157.25:11980/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:13488">http://193.40.157.25:13488</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -104,5 +105,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 19 at 12:24 UTC.</p>
+<p>Last checked on Dec 19 at 12:54 UTC.</p>
 </body></html>
