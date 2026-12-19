@@ -18,7 +18,7 @@
 
 <tr><td>timmutaja-2</td><td>192.168.43.235</td><td>ubuntu@193.40.157.25 port 49122</td><td><a href="http://193.40.157.25:49180">http://193.40.157.25:49180</a></td><td><a href="http://193.40.157.25:49188">http://193.40.157.25:49188</a></td></tr>
 
-<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
+<tr><td>timmutaja-3</td><td>192.168.43.249</td><td>ubuntu@193.40.157.25 port 50522</td><td><a href="http://193.40.157.25:50580">http://193.40.157.25:50580</a></td><td><a href="http://193.40.157.25:50588">http://193.40.157.25:50588</a></td></tr>
 
 </table>
 
@@ -64,14 +64,14 @@
 <h2>Services</h2>
 <table>
 <table>
-<tr><th>Service</th><th>timmutaja-1</th><th>timmutaja-2</th><th>Status</th></tr>
+<tr><th>Service</th><th>timmutaja-1</th><th>timmutaja-2</th><th>timmutaja-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.37:53</td><td>192.168.43.235:53</td><td class="fail">2/3 up</td></tr>
-<tr><td>PTR records</td><td>timmutaja-1.tranx.frog.</td><td>timmutaja-2.tranx.frog.</td><td class="fail">2/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:29380">http://193.40.157.25:29380</a></td><td><a href="http://193.40.157.25:49180">http://193.40.157.25:49180</a></td><td class="ok">2/1 up</td></tr>
-<tr><td>Prometheus</td><td><a href="http://193.40.157.25:29380/prometheus">http://193.40.157.25:29380/prometheus</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:49180/prometheus">http://193.40.157.25:49180/prometheus</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:29380/grafana">http://193.40.157.25:29380/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:49180/grafana">http://193.40.157.25:49180/grafana</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.37:53</td><td>192.168.43.235:53</td><td>---</td><td class="fail">2/3 up</td></tr>
+<tr><td>PTR records</td><td>timmutaja-1.tranx.frog.</td><td>timmutaja-2.tranx.frog.</td><td>---</td><td class="fail">2/3 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:29380">http://193.40.157.25:29380</a></td><td><a href="http://193.40.157.25:49180">http://193.40.157.25:49180</a></td><td>---</td><td class="ok">2/1 up</td></tr>
+<tr><td>Prometheus</td><td><a href="http://193.40.157.25:29380/prometheus">http://193.40.157.25:29380/prometheus</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:49180/prometheus">http://193.40.157.25:49180/prometheus</a> -- <span class="fail">HTTP 404</span></td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td><a href="http://193.40.157.25:29380/grafana">http://193.40.157.25:29380/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:49180/grafana">http://193.40.157.25:49180/grafana</a> -- <span class="fail">HTTP 404</span></td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -105,5 +105,5 @@
 </ul>
 
 <p>A few problems found.</p>
-<p>Last checked on Dec 19 at 18:26 UTC.</p>
+<p>Last checked on Dec 19 at 18:57 UTC.</p>
 </body></html>
