@@ -47,7 +47,7 @@
 <h2>Backup server</h2>
 <table>
     <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
-    <tr><td>timmutaja@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="fail">Backups are missing</td></tr>
+    <tr><td>timmutaja@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">1 full + 0 incremental</td></tr>
 </table>
 <br>
 <details>
@@ -70,7 +70,7 @@
 <tr><td>PTR records</td><td>timmutaja-1.tranx.frog.</td><td>timmutaja-2.tranx.frog.</td><td>timmutaja-3.tranx.frog.</td><td class="ok">3/3 up</td></tr>
 <tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:18480">http://193.40.157.25:18480</a></td><td class="ok">1/1 up</td></tr>
 <tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:18480/prometheus">http://193.40.157.25:18480/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:18480/grafana">http://193.40.157.25:18480/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:18480/grafana">http://193.40.157.25:18480/grafana</a> -- <span class="fail">HTTP 502</span></td><td class="fail">0/1 up</td></tr>
 <tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
@@ -104,6 +104,6 @@
 <li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
-<p>A few problems found.</p>
-<p>Last checked on Dec 20 at 12:25 UTC.</p>
+<p>All good so far.</p>
+<p>Last checked on Dec 20 at 12:55 UTC.</p>
 </body></html>
