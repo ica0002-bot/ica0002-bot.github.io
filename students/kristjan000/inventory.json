@@ -6,13 +6,17 @@
       },
       "kristjan000-2": {
         "ansible_port": 32622
+      },
+      "kristjan000-3": {
+        "ansible_port": 34022
       }
     }
   },
   "all": {
     "hosts": [
       "kristjan000-1",
-      "kristjan000-2"
+      "kristjan000-2",
+      "kristjan000-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "kristjan000-1",
-      "kristjan000-2"
+      "kristjan000-2",
+      "kristjan000-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "kristjan000-1"
+      "kristjan000-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "kristjan000-1"
+      "kristjan000-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "kristjan000-2"
+      "kristjan000-3"
     ]
   },
   "web_servers": {
