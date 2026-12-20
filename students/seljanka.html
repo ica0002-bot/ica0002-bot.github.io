@@ -18,7 +18,7 @@
 
 <tr><td>seljanka-2</td><td>192.168.43.115</td><td>ubuntu@193.40.157.25 port 37122</td><td><a href="http://193.40.157.25:37180">http://193.40.157.25:37180</a></td><td><a href="http://193.40.157.25:37188">http://193.40.157.25:37188</a></td></tr>
 
-<tr><td colspan="5">Complete <a href="https://github.com/romankuchin/ica0002-2026/tree/main/14-dns-ha">lab 14 tasks</a> to get your third machine on week 15.</td></tr>
+<tr><td>seljanka-3</td><td>192.168.43.80</td><td>ubuntu@193.40.157.25 port 33622</td><td><a href="http://193.40.157.25:33680">http://193.40.157.25:33680</a></td><td><a href="http://193.40.157.25:33688">http://193.40.157.25:33688</a></td></tr>
 
 </table>
 
@@ -64,14 +64,14 @@
 <h2>Services</h2>
 <table>
 <table>
-<tr><th>Service</th><th>seljanka-1</th><th>seljanka-2</th><th>Status</th></tr>
+<tr><th>Service</th><th>seljanka-1</th><th>seljanka-2</th><th>seljanka-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.63:53</td><td>192.168.43.115:53</td><td class="fail">2/3 up</td></tr>
-<tr><td>PTR records</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:31980">http://193.40.157.25:31980</a></td><td><a href="http://193.40.157.25:37180">http://193.40.157.25:37180</a></td><td class="ok">2/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:37180/prometheus">http://193.40.157.25:37180/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:31980/grafana">http://193.40.157.25:31980/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:37180/grafana">http://193.40.157.25:37180/grafana</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:31988">http://193.40.157.25:31988</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.63:53</td><td>192.168.43.115:53</td><td>---</td><td class="fail">2/3 up</td></tr>
+<tr><td>PTR records</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td><a href="http://193.40.157.25:31980">http://193.40.157.25:31980</a></td><td><a href="http://193.40.157.25:37180">http://193.40.157.25:37180</a></td><td>---</td><td class="ok">2/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td><a href="http://193.40.157.25:37180/prometheus">http://193.40.157.25:37180/prometheus</a></td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td><a href="http://193.40.157.25:31980/grafana">http://193.40.157.25:31980/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:37180/grafana">http://193.40.157.25:37180/grafana</a> -- <span class="fail">HTTP 404</span></td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:31988">http://193.40.157.25:31988</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -106,5 +106,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 20 at 16:26 UTC.</p>
+<p>Last checked on Dec 20 at 16:56 UTC.</p>
 </body></html>
