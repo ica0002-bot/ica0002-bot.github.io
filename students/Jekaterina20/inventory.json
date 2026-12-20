@@ -3,12 +3,16 @@
     "hostvars": {
       "Jekaterina20-1": {
         "ansible_port": 1222
+      },
+      "Jekaterina20-2": {
+        "ansible_port": 2022
       }
     }
   },
   "all": {
     "hosts": [
-      "Jekaterina20-1"
+      "Jekaterina20-1",
+      "Jekaterina20-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Jekaterina20-1",
+      "Jekaterina20-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Jekaterina20-1",
+      "Jekaterina20-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Jekaterina20-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Jekaterina20-1",
+      "Jekaterina20-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Jekaterina20-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Jekaterina20-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "Jekaterina20-1"
+      "Jekaterina20-1",
+      "Jekaterina20-2"
     ]
   }
 }
