@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "SiimPass-1": {
-        "ansible_port": 4322
+        "ansible_port": 43822
       },
       "SiimPass-2": {
-        "ansible_port": 1422
+        "ansible_port": 49322
       },
       "SiimPass-3": {
-        "ansible_port": 19822
+        "ansible_port": 43322
       }
     }
   },

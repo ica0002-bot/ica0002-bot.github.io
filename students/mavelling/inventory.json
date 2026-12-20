@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "mavelling-1": {
-        "ansible_port": 13422
+        "ansible_port": 27822
       },
       "mavelling-2": {
-        "ansible_port": 18922
+        "ansible_port": 38022
       },
       "mavelling-3": {
-        "ansible_port": 11922
+        "ansible_port": 32422
       }
     }
   },

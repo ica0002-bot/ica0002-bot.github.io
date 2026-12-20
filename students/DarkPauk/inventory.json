@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "DarkPauk-1": {
-        "ansible_port": 48022
+        "ansible_port": 11322
       },
       "DarkPauk-2": {
-        "ansible_port": 33922
+        "ansible_port": 21222
       }
     }
   },

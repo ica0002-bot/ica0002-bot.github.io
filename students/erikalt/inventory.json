@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "erikalt-1": {
-        "ansible_port": 20722
+        "ansible_port": 35522
       },
       "erikalt-2": {
-        "ansible_port": 25422
+        "ansible_port": 38322
       }
     }
   },

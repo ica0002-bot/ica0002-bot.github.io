@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "eZlanek-1": {
-        "ansible_port": 18822
+        "ansible_port": 41122
       },
       "eZlanek-2": {
-        "ansible_port": 16922
+        "ansible_port": 39922
       },
       "eZlanek-3": {
-        "ansible_port": 12422
+        "ansible_port": 46022
       }
     }
   },

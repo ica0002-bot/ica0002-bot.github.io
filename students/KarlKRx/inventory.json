@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "KarlKRx-1": {
-        "ansible_port": 1322
+        "ansible_port": 30922
       },
       "KarlKRx-2": {
-        "ansible_port": 5422
+        "ansible_port": 39722
       }
     }
   },

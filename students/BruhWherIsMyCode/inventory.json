@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "BruhWherIsMyCode-1": {
-        "ansible_port": 27722
+        "ansible_port": 1522
       },
       "BruhWherIsMyCode-2": {
-        "ansible_port": 44322
+        "ansible_port": 9222
       },
       "BruhWherIsMyCode-3": {
-        "ansible_port": 32822
+        "ansible_port": 13822
       }
     }
   },
