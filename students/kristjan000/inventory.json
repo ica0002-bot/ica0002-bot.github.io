@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "kristjan000-1": {
-        "ansible_port": 47422
+        "ansible_port": 23422
       },
       "kristjan000-2": {
-        "ansible_port": 32622
+        "ansible_port": 16122
       },
       "kristjan000-3": {
-        "ansible_port": 34022
+        "ansible_port": 8522
       }
     }
   },

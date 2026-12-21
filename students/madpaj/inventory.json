@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "madpaj-1": {
-        "ansible_port": 50022
+        "ansible_port": 22322
       },
       "madpaj-2": {
-        "ansible_port": 38522
+        "ansible_port": 12622
       },
       "madpaj-3": {
-        "ansible_port": 47222
+        "ansible_port": 8422
       }
     }
   },

@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "anulpl-1": {
-        "ansible_port": 27722
+        "ansible_port": 4922
       },
       "anulpl-2": {
-        "ansible_port": 38222
+        "ansible_port": 6722
       }
     }
   },
