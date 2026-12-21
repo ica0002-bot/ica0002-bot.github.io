@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "RobinRohilaid-1": {
-        "ansible_port": 39222
+        "ansible_port": 44422
       },
       "RobinRohilaid-2": {
-        "ansible_port": 32222
+        "ansible_port": 30722
       },
       "RobinRohilaid-3": {
-        "ansible_port": 38822
+        "ansible_port": 37622
       }
     }
   },
