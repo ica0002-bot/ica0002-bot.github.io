@@ -1,17 +1,13 @@
 {
   "_meta": {
     "hostvars": {
-      "Ramlik-1": {
-        "ansible_port": 29322
-      },
       "Ramlik-2": {
-        "ansible_port": 41522
+        "ansible_port": 27022
       }
     }
   },
   "all": {
     "hosts": [
-      "Ramlik-1",
       "Ramlik-2"
     ],
     "vars": {
@@ -22,41 +18,25 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "Ramlik-1",
-      "Ramlik-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "Ramlik-1",
-      "Ramlik-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "Ramlik-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "Ramlik-1",
-      "Ramlik-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "Ramlik-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "Ramlik-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "Ramlik-1",
       "Ramlik-2"
     ]
   }
