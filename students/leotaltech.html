@@ -66,11 +66,12 @@
 <table>
 <tr><th>Service</th><th>leotaltech-1</th><th>leotaltech-2</th><th>leotaltech-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.42.209:53</td><td>192.168.42.254:53</td><td>192.168.42.16:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>leotaltech-1.leonix.io.</td><td>leotaltech-2.leonix.io.</td><td>leotaltech-3.leonix.io.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:1680">http://193.40.157.25:1680</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:1680/prometheus">http://193.40.157.25:1680/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:1680/grafana">http://193.40.157.25:1680/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:20988">http://193.40.157.25:20988</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -105,5 +106,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 22 at 18:53 UTC.</p>
+<p>Last checked on Dec 22 at 19:23 UTC.</p>
 </body></html>
