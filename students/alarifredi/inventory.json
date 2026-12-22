@@ -6,13 +6,17 @@
       },
       "alarifredi-2": {
         "ansible_port": 4222
+      },
+      "alarifredi-3": {
+        "ansible_port": 31222
       }
     }
   },
   "all": {
     "hosts": [
       "alarifredi-1",
-      "alarifredi-2"
+      "alarifredi-2",
+      "alarifredi-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "alarifredi-1",
-      "alarifredi-2"
+      "alarifredi-2",
+      "alarifredi-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "alarifredi-1"
+      "alarifredi-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "alarifredi-1"
+      "alarifredi-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "alarifredi-2"
+      "alarifredi-3"
     ]
   },
   "web_servers": {

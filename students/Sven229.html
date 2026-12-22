@@ -47,7 +47,7 @@
 <h2>Backup server</h2>
 <table>
     <tr><th>Internal SSH</th><th>Account</th><th>MySQL backups</th></tr>
-    <tr><td>Sven229@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">4 full + 5 incremental</td></tr>
+    <tr><td>Sven229@192.168.42.5 port 22</td><td class="ok">Account is set up</td><td class="ok">4 full + 6 incremental</td></tr>
 </table>
 <br>
 <details>
@@ -100,11 +100,11 @@
 <li><span class="ok">Ok</span>: <code>roles/nginx/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/prometheus/tasks/main.yaml</code> found.</li>
 <li><span class="ok">Ok</span>: <code>roles/prometheus/templates/backup-cron.j2</code> found.</li>
-<li><span class="ok">Ok</span>: <code>roles/uwsgi/tasks/main.yaml</code> found.</li>
+<li><span class="fail">Problem</span>: <code>roles/uwsgi/tasks/main.yaml</code> is missing; labs not completed: 3, 4.</li>
 <li><span class="ok">Ok</span>: <code>docs/slo.md</code> found.</li>
 </ul>
 
 <p>A few problems found.</p>
-<p>Labs not accepted: .</p>
-<p>Last checked on Dec 22 at 00:03 UTC.</p>
+<p>Labs not accepted: 3, 4.</p>
+<p>Last checked on Dec 22 at 00:34 UTC.</p>
 </body></html>
