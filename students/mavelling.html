@@ -66,11 +66,12 @@
 <table>
 <tr><th>Service</th><th>mavelling-1</th><th>mavelling-2</th><th>mavelling-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
-<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>192.168.43.236:53</td><td>192.168.43.3:53</td><td>192.168.43.154:53</td><td class="ok">3/3 up</td></tr>
+<tr><td>PTR records</td><td>mavelling-1.mavell.io.</td><td>mavelling-2.mavell.io.</td><td>mavelling-3.mavell.io.</td><td class="ok">3/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:41080">http://193.40.157.25:41080</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:41080/prometheus">http://193.40.157.25:41080/prometheus</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:41080/grafana">http://193.40.157.25:41080/grafana</a></td><td class="ok">1/1 up</td></tr>
+<tr><td>Web app HA </td><td><a href="http://193.40.157.25:49288">http://193.40.157.25:49288</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -104,5 +105,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 22 at 10:23 UTC.</p>
+<p>Last checked on Dec 22 at 10:53 UTC.</p>
 </body></html>
