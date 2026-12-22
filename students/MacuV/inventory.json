@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "MacuV-1": {
-        "ansible_port": 2722
+        "ansible_port": 27622
       },
       "MacuV-2": {
-        "ansible_port": 422
+        "ansible_port": 37122
       }
     }
   },

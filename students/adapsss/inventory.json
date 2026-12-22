@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "adapsss-1": {
-        "ansible_port": 13322
+        "ansible_port": 30322
       },
       "adapsss-2": {
-        "ansible_port": 12322
+        "ansible_port": 47222
       },
       "adapsss-3": {
-        "ansible_port": 23822
+        "ansible_port": 44622
       }
     }
   },

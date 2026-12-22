@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "ultimate-evamarie-1": {
-        "ansible_port": 13022
+        "ansible_port": 26122
       },
       "ultimate-evamarie-2": {
-        "ansible_port": 8022
+        "ansible_port": 32522
       },
       "ultimate-evamarie-3": {
-        "ansible_port": 34522
+        "ansible_port": 40122
       }
     }
   },

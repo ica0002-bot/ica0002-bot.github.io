@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "ReneArumetsa-1": {
-        "ansible_port": 27922
+        "ansible_port": 18922
       },
       "ReneArumetsa-2": {
-        "ansible_port": 33522
+        "ansible_port": 14322
       },
       "ReneArumetsa-3": {
-        "ansible_port": 46522
+        "ansible_port": 23922
       }
     }
   },
