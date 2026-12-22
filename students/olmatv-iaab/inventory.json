@@ -4,6 +4,9 @@
       "olmatv-iaab-1": {
         "ansible_port": 26722
       },
+      "olmatv-iaab-2": {
+        "ansible_port": 30622
+      },
       "olmatv-iaab-3": {
         "ansible_port": 30022
       }
@@ -12,6 +15,7 @@
   "all": {
     "hosts": [
       "olmatv-iaab-1",
+      "olmatv-iaab-2",
       "olmatv-iaab-3"
     ],
     "vars": {
@@ -24,29 +28,30 @@
   "db_servers": {
     "hosts": [
       "olmatv-iaab-1",
-      "olmatv-iaab-3"
+      "olmatv-iaab-2"
     ]
   },
   "dns_servers": {
     "hosts": [
       "olmatv-iaab-1",
+      "olmatv-iaab-2",
       "olmatv-iaab-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "olmatv-iaab-1"
+      "olmatv-iaab-3"
     ]
   },
   "lb_servers": {
     "hosts": [
       "olmatv-iaab-1",
-      "olmatv-iaab-3"
+      "olmatv-iaab-2"
     ]
   },
   "loki_servers": {
     "hosts": [
-      "olmatv-iaab-1"
+      "olmatv-iaab-3"
     ]
   },
   "prometheus_servers": {
@@ -57,7 +62,7 @@
   "web_servers": {
     "hosts": [
       "olmatv-iaab-1",
-      "olmatv-iaab-3"
+      "olmatv-iaab-2"
     ]
   }
 }
