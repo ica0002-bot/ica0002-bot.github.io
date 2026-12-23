@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>LauriLohmus-1</td><td>192.168.42.233</td><td>ubuntu@193.40.157.25 port 23322</td><td><a href="http://193.40.157.25:23380">http://193.40.157.25:23380</a></td><td><a href="http://193.40.157.25:23388">http://193.40.157.25:23388</a></td></tr>
+<tr><td>LauriLohmus-1</td><td>192.168.43.100</td><td>ubuntu@193.40.157.25 port 35622</td><td><a href="http://193.40.157.25:35680">http://193.40.157.25:35680</a></td><td><a href="http://193.40.157.25:35688">http://193.40.157.25:35688</a></td></tr>
 
-<tr><td>LauriLohmus-2</td><td>192.168.42.23</td><td>ubuntu@193.40.157.25 port 2322</td><td><a href="http://193.40.157.25:2380">http://193.40.157.25:2380</a></td><td><a href="http://193.40.157.25:2388">http://193.40.157.25:2388</a></td></tr>
+<tr><td>LauriLohmus-2</td><td>192.168.43.153</td><td>ubuntu@193.40.157.25 port 40922</td><td><a href="http://193.40.157.25:40980">http://193.40.157.25:40980</a></td><td><a href="http://193.40.157.25:40988">http://193.40.157.25:40988</a></td></tr>
 
-<tr><td>LauriLohmus-3</td><td>192.168.42.128</td><td>ubuntu@193.40.157.25 port 12822</td><td><a href="http://193.40.157.25:12880">http://193.40.157.25:12880</a></td><td><a href="http://193.40.157.25:12888">http://193.40.157.25:12888</a></td></tr>
+<tr><td>LauriLohmus-3</td><td>192.168.43.198</td><td>ubuntu@193.40.157.25 port 45422</td><td><a href="http://193.40.157.25:45480">http://193.40.157.25:45480</a></td><td><a href="http://193.40.157.25:45488">http://193.40.157.25:45488</a></td></tr>
 
 </table>
 
@@ -66,12 +66,11 @@
 <table>
 <tr><th>Service</th><th>LauriLohmus-1</th><th>LauriLohmus-2</th><th>LauriLohmus-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.42.233:53</td><td>192.168.42.23:53</td><td>192.168.42.128:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>LauriLohmus-1.lauri.lauri.</td><td>LauriLohmus-2.lauri.lauri.</td><td>LauriLohmus-3.lauri.lauri.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:12880">http://193.40.157.25:12880</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:12880/prometheus">http://193.40.157.25:12880/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:12880/grafana">http://193.40.157.25:12880/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:23388">http://193.40.157.25:23388</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -105,5 +104,5 @@
 </ul>
 
 <p>All good so far.</p>
-<p>Last checked on Dec 23 at 00:53 UTC.</p>
+<p>Last checked on Dec 23 at 03:29 UTC.</p>
 </body></html>
