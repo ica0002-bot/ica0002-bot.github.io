@@ -3,12 +3,16 @@
     "hostvars": {
       "Tsuki-9-1": {
         "ansible_port": 45322
+      },
+      "Tsuki-9-2": {
+        "ansible_port": 38022
       }
     }
   },
   "all": {
     "hosts": [
-      "Tsuki-9-1"
+      "Tsuki-9-1",
+      "Tsuki-9-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Tsuki-9-1",
+      "Tsuki-9-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Tsuki-9-1",
+      "Tsuki-9-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Tsuki-9-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Tsuki-9-1",
+      "Tsuki-9-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Tsuki-9-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Tsuki-9-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "Tsuki-9-1"
+      "Tsuki-9-1",
+      "Tsuki-9-2"
     ]
   }
 }
