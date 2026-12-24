@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "leotaltech-1": {
-        "ansible_port": 29122
+        "ansible_port": 3122
       },
       "leotaltech-2": {
-        "ansible_port": 31822
+        "ansible_port": 20722
       },
       "leotaltech-3": {
-        "ansible_port": 30222
+        "ansible_port": 3722
       }
     }
   },
