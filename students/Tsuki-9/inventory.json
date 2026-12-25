@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Tsuki-9-1": {
-        "ansible_port": 16122
+        "ansible_port": 36122
       },
       "Tsuki-9-2": {
-        "ansible_port": 5222
+        "ansible_port": 28722
       }
     }
   },

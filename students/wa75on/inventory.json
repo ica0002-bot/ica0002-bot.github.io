@@ -1,17 +1,13 @@
 {
   "_meta": {
     "hostvars": {
-      "wa75on-1": {
-        "ansible_port": 46422
-      },
       "wa75on-2": {
-        "ansible_port": 33022
+        "ansible_port": 23322
       }
     }
   },
   "all": {
     "hosts": [
-      "wa75on-1",
       "wa75on-2"
     ],
     "vars": {
@@ -22,41 +18,25 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "wa75on-1",
-      "wa75on-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "wa75on-1",
-      "wa75on-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "wa75on-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "wa75on-1",
-      "wa75on-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "wa75on-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "wa75on-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "wa75on-1",
       "wa75on-2"
     ]
   }
