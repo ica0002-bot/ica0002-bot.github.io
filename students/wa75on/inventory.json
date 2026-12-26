@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "wa75on-1": {
-        "ansible_port": 9722
+        "ansible_port": 44622
       },
       "wa75on-2": {
-        "ansible_port": 23322
+        "ansible_port": 36922
       }
     }
   },

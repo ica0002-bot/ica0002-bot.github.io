@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Ramlik-1": {
-        "ansible_port": 35422
+        "ansible_port": 24922
       },
       "Ramlik-2": {
-        "ansible_port": 39522
+        "ansible_port": 11022
       },
       "Ramlik-3": {
-        "ansible_port": 26522
+        "ansible_port": 24322
       }
     }
   },
