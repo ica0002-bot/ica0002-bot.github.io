@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>milena609-1</td><td>192.168.43.183</td><td>ubuntu@193.40.157.25 port 43922</td><td><a href="http://193.40.157.25:43980">http://193.40.157.25:43980</a></td><td><a href="http://193.40.157.25:43988">http://193.40.157.25:43988</a></td></tr>
+<tr><td>milena609-1</td><td>192.168.42.243</td><td>ubuntu@193.40.157.25 port 24322</td><td><a href="http://193.40.157.25:24380">http://193.40.157.25:24380</a></td><td><a href="http://193.40.157.25:24388">http://193.40.157.25:24388</a></td></tr>
 
-<tr><td>milena609-2</td><td>192.168.43.244</td><td>ubuntu@193.40.157.25 port 50022</td><td><a href="http://193.40.157.25:50080">http://193.40.157.25:50080</a></td><td><a href="http://193.40.157.25:50088">http://193.40.157.25:50088</a></td></tr>
+<tr><td>milena609-2</td><td>192.168.42.202</td><td>ubuntu@193.40.157.25 port 20222</td><td><a href="http://193.40.157.25:20280">http://193.40.157.25:20280</a></td><td><a href="http://193.40.157.25:20288">http://193.40.157.25:20288</a></td></tr>
 
-<tr><td>milena609-3</td><td>192.168.43.79</td><td>ubuntu@193.40.157.25 port 33522</td><td><a href="http://193.40.157.25:33580">http://193.40.157.25:33580</a></td><td><a href="http://193.40.157.25:33588">http://193.40.157.25:33588</a></td></tr>
+<tr><td>milena609-3</td><td>192.168.42.152</td><td>ubuntu@193.40.157.25 port 15222</td><td><a href="http://193.40.157.25:15280">http://193.40.157.25:15280</a></td><td><a href="http://193.40.157.25:15288">http://193.40.157.25:15288</a></td></tr>
 
 </table>
 
@@ -66,12 +66,11 @@
 <table>
 <tr><th>Service</th><th>milena609-1</th><th>milena609-2</th><th>milena609-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.43.183:53</td><td>192.168.43.244:53</td><td>192.168.43.79:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>milena609-1.bytefy.io.</td><td>milena609-2.bytefy.io.</td><td>milena609-3.bytefy.io.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:33580">http://193.40.157.25:33580</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Prometheus</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:33580/prometheus">http://193.40.157.25:33580/prometheus</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Grafana</td><td>---</td><td>---</td><td><a href="http://193.40.157.25:33580/grafana">http://193.40.157.25:33580/grafana</a></td><td class="ok">1/1 up</td></tr>
-<tr><td>Web app HA </td><td><a href="http://193.40.157.25:43988">http://193.40.157.25:43988</a></td><td>---</td><td>---</td><td class="ok">1/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
 <ul>
@@ -106,5 +105,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 27 at 00:48 UTC.</p>
+<p>Last checked on Dec 27 at 03:20 UTC.</p>
 </body></html>

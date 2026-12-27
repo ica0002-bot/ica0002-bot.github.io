@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "arlekin40000-1": {
-        "ansible_port": 49522
+        "ansible_port": 1422
       },
       "arlekin40000-2": {
-        "ansible_port": 38522
+        "ansible_port": 7922
       },
       "arlekin40000-3": {
-        "ansible_port": 40922
+        "ansible_port": 7522
       }
     }
   },
