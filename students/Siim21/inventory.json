@@ -6,13 +6,17 @@
       },
       "Siim21-2": {
         "ansible_port": 3622
+      },
+      "Siim21-3": {
+        "ansible_port": 12822
       }
     }
   },
   "all": {
     "hosts": [
       "Siim21-1",
-      "Siim21-2"
+      "Siim21-2",
+      "Siim21-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "Siim21-1",
-      "Siim21-2"
+      "Siim21-2",
+      "Siim21-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "Siim21-1"
+      "Siim21-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "Siim21-1"
+      "Siim21-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "Siim21-2"
+      "Siim21-3"
     ]
   },
   "web_servers": {
