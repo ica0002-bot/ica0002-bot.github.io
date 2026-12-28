@@ -3,12 +3,20 @@
     "hostvars": {
       "Sven229-1": {
         "ansible_port": 43122
+      },
+      "Sven229-2": {
+        "ansible_port": 39722
+      },
+      "Sven229-3": {
+        "ansible_port": 28722
       }
     }
   },
   "all": {
     "hosts": [
-      "Sven229-1"
+      "Sven229-1",
+      "Sven229-2",
+      "Sven229-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +26,43 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Sven229-1",
+      "Sven229-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Sven229-1",
+      "Sven229-2",
+      "Sven229-3"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Sven229-3"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Sven229-1",
+      "Sven229-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Sven229-3"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Sven229-3"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "Sven229-1"
+      "Sven229-1",
+      "Sven229-2"
     ]
   }
 }
