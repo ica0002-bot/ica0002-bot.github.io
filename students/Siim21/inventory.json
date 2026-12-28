@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "Siim21-1": {
-        "ansible_port": 22422
+        "ansible_port": 30922
       },
       "Siim21-2": {
-        "ansible_port": 3622
+        "ansible_port": 46022
       },
       "Siim21-3": {
-        "ansible_port": 12822
+        "ansible_port": 49522
       }
     }
   },

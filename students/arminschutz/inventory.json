@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "arminschutz-1": {
-        "ansible_port": 7422
+        "ansible_port": 28622
       },
       "arminschutz-2": {
-        "ansible_port": 6522
+        "ansible_port": 46822
       },
       "arminschutz-3": {
-        "ansible_port": 19222
+        "ansible_port": 29722
       }
     }
   },

@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "timokund-1": {
-        "ansible_port": 29722
+        "ansible_port": 20622
       },
       "timokund-2": {
-        "ansible_port": 30822
+        "ansible_port": 14322
       },
       "timokund-3": {
-        "ansible_port": 48022
+        "ansible_port": 23122
       }
     }
   },

@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Cantfindmysocks-1": {
-        "ansible_port": 13622
+        "ansible_port": 31522
       },
       "Cantfindmysocks-2": {
-        "ansible_port": 19422
+        "ansible_port": 35722
       }
     }
   },
