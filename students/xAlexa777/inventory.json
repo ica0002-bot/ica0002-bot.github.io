@@ -6,17 +6,13 @@
       },
       "xAlexa777-2": {
         "ansible_port": 32622
-      },
-      "xAlexa777-3": {
-        "ansible_port": 27622
       }
     }
   },
   "all": {
     "hosts": [
       "xAlexa777-1",
-      "xAlexa777-2",
-      "xAlexa777-3"
+      "xAlexa777-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -34,13 +30,12 @@
   "dns_servers": {
     "hosts": [
       "xAlexa777-1",
-      "xAlexa777-2",
-      "xAlexa777-3"
+      "xAlexa777-2"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "xAlexa777-3"
+      "xAlexa777-1"
     ]
   },
   "lb_servers": {
@@ -51,12 +46,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "xAlexa777-3"
+      "xAlexa777-1"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "xAlexa777-3"
+      "xAlexa777-2"
     ]
   },
   "web_servers": {
