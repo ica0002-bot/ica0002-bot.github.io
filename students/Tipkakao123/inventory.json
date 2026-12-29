@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Tipkakao123-1": {
-        "ansible_port": 23222
+        "ansible_port": 44122
       },
       "Tipkakao123-2": {
-        "ansible_port": 5022
+        "ansible_port": 28422
       }
     }
   },

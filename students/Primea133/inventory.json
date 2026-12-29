@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "Primea133-1": {
-        "ansible_port": 22022
+        "ansible_port": 34722
       },
       "Primea133-2": {
-        "ansible_port": 12122
+        "ansible_port": 27222
       }
     }
   },

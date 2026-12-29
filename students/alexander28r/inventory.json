@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "alexander28r-1": {
-        "ansible_port": 30722
+        "ansible_port": 7422
       },
       "alexander28r-2": {
-        "ansible_port": 48022
+        "ansible_port": 15122
       },
       "alexander28r-3": {
-        "ansible_port": 45222
+        "ansible_port": 9622
       }
     }
   },

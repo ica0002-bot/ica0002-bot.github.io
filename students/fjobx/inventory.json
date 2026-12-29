@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "fjobx-1": {
-        "ansible_port": 14822
+        "ansible_port": 47822
       },
       "fjobx-2": {
-        "ansible_port": 4122
+        "ansible_port": 45622
       },
       "fjobx-3": {
-        "ansible_port": 14922
+        "ansible_port": 29222
       }
     }
   },

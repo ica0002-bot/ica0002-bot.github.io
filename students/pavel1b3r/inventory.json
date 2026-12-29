@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "pavel1b3r-1": {
-        "ansible_port": 6722
+        "ansible_port": 31122
       },
       "pavel1b3r-2": {
-        "ansible_port": 24322
+        "ansible_port": 40922
       }
     }
   },
