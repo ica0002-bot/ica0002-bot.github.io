@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "ayazzeynalov-1": {
-        "ansible_port": 1522
+        "ansible_port": 39522
       },
       "ayazzeynalov-2": {
-        "ansible_port": 6622
+        "ansible_port": 49822
       },
       "ayazzeynalov-3": {
-        "ansible_port": 13022
+        "ansible_port": 43222
       }
     }
   },
