@@ -2,7 +2,7 @@
   "_meta": {
     "hostvars": {
       "jaanaee-1": {
-        "ansible_port": 44022
+        "ansible_port": 43922
       },
       "jaanaee-2": {
         "ansible_port": 36322
