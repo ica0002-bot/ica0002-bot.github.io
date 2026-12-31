@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "iszimm-1": {
-        "ansible_port": 35522
+        "ansible_port": 19122
       },
       "iszimm-2": {
-        "ansible_port": 26922
+        "ansible_port": 24122
       },
       "iszimm-3": {
-        "ansible_port": 38122
+        "ansible_port": 21622
       }
     }
   },

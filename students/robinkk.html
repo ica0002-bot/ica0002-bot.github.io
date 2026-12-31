@@ -14,11 +14,11 @@
 <table>
 <tr><th>Name</th><th>Internal IP</th><th>Public SSH</th><th>Public URL</th><th>Public HA URL</th></tr>
 
-<tr><td>robinkk-1</td><td>192.168.42.211</td><td>ubuntu@193.40.157.25 port 21122</td><td><a href="http://193.40.157.25:21180">http://193.40.157.25:21180</a></td><td><a href="http://193.40.157.25:21188">http://193.40.157.25:21188</a></td></tr>
+<tr><td>robinkk-1</td><td>192.168.43.118</td><td>ubuntu@193.40.157.25 port 37422</td><td><a href="http://193.40.157.25:37480">http://193.40.157.25:37480</a></td><td><a href="http://193.40.157.25:37488">http://193.40.157.25:37488</a></td></tr>
 
-<tr><td>robinkk-2</td><td>192.168.42.235</td><td>ubuntu@193.40.157.25 port 23522</td><td><a href="http://193.40.157.25:23580">http://193.40.157.25:23580</a></td><td><a href="http://193.40.157.25:23588">http://193.40.157.25:23588</a></td></tr>
+<tr><td>robinkk-2</td><td>192.168.43.232</td><td>ubuntu@193.40.157.25 port 48822</td><td><a href="http://193.40.157.25:48880">http://193.40.157.25:48880</a></td><td><a href="http://193.40.157.25:48888">http://193.40.157.25:48888</a></td></tr>
 
-<tr><td>robinkk-3</td><td>192.168.42.165</td><td>ubuntu@193.40.157.25 port 16522</td><td><a href="http://193.40.157.25:16580">http://193.40.157.25:16580</a></td><td><a href="http://193.40.157.25:16588">http://193.40.157.25:16588</a></td></tr>
+<tr><td>robinkk-3</td><td>192.168.43.11</td><td>ubuntu@193.40.157.25 port 26722</td><td><a href="http://193.40.157.25:26780">http://193.40.157.25:26780</a></td><td><a href="http://193.40.157.25:26788">http://193.40.157.25:26788</a></td></tr>
 
 </table>
 
@@ -66,11 +66,10 @@
 <table>
 <tr><th>Service</th><th>robinkk-1</th><th>robinkk-2</th><th>robinkk-3</th><th>Status</th></tr>
 
-<tr><td>DNS server</td><td>192.168.42.211:53</td><td>192.168.42.235:53</td><td>192.168.42.165:53</td><td class="ok">3/3 up</td></tr>
-<tr><td>PTR records</td><td>robinkk-1.robinfy.io.</td><td>robinkk-2.robinfy.io.</td><td>robinkk-3.robinfy.io.</td><td class="ok">3/3 up</td></tr>
-<tr><td>Web server</td><td><a href="http://193.40.157.25:21180">http://193.40.157.25:21180</a></td><td><a href="http://193.40.157.25:23580">http://193.40.157.25:23580</a></td><td>---</td><td class="ok">2/1 up</td></tr>
-<tr><td>Prometheus</td><td><a href="http://193.40.157.25:21180/prometheus">http://193.40.157.25:21180/prometheus</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:23580/prometheus">http://193.40.157.25:23580/prometheus</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:16580/prometheus">http://193.40.157.25:16580/prometheus</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
-<tr><td>Grafana</td><td><a href="http://193.40.157.25:21180/grafana">http://193.40.157.25:21180/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:23580/grafana">http://193.40.157.25:23580/grafana</a> -- <span class="fail">HTTP 404</span></td><td><a href="http://193.40.157.25:16580/grafana">http://193.40.157.25:16580/grafana</a> -- <span class="fail">HTTP 404</span></td><td class="fail">0/1 up</td></tr>
+<tr><td>DNS server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/3 up</td></tr>
+<tr><td>Web server</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Prometheus</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
+<tr><td>Grafana</td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 <tr><td>Web app HA </td><td>---</td><td>---</td><td>---</td><td class="fail">0/1 up</td></tr>
 </table>
 <h2>Git repository checks</h2>
@@ -106,5 +105,5 @@
 
 <p>A few problems found.</p>
 <p>Labs not accepted: .</p>
-<p>Last checked on Dec 31 at 00:48 UTC.</p>
+<p>Last checked on Dec 31 at 03:23 UTC.</p>
 </body></html>
