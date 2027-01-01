@@ -1,17 +1,13 @@
 {
   "_meta": {
     "hostvars": {
-      "Erks1-1": {
-        "ansible_port": 222
-      },
       "Erks1-2": {
-        "ansible_port": 6022
+        "ansible_port": 15822
       }
     }
   },
   "all": {
     "hosts": [
-      "Erks1-1",
       "Erks1-2"
     ],
     "vars": {
@@ -22,41 +18,25 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "Erks1-1",
-      "Erks1-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "Erks1-1",
-      "Erks1-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "Erks1-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "Erks1-1",
-      "Erks1-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "Erks1-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "Erks1-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "Erks1-1",
       "Erks1-2"
     ]
   }

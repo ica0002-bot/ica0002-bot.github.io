@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "ripurg-1": {
-        "ansible_port": 44522
+        "ansible_port": 41222
       },
       "ripurg-2": {
-        "ansible_port": 44722
+        "ansible_port": 33622
       }
     }
   },

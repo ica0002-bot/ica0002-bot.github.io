@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "L0psun-1": {
-        "ansible_port": 46622
+        "ansible_port": 43522
       },
       "L0psun-2": {
-        "ansible_port": 40322
+        "ansible_port": 50522
       }
     }
   },
