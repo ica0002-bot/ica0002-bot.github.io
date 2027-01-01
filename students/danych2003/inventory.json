@@ -2,10 +2,10 @@
   "_meta": {
     "hostvars": {
       "danych2003-1": {
-        "ansible_port": 26322
+        "ansible_port": 35822
       },
       "danych2003-2": {
-        "ansible_port": 47422
+        "ansible_port": 40122
       }
     }
   },
