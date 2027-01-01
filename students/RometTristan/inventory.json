@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "RometTristan-1": {
-        "ansible_port": 32022
+        "ansible_port": 27122
       },
       "RometTristan-2": {
-        "ansible_port": 40322
+        "ansible_port": 26622
       },
       "RometTristan-3": {
-        "ansible_port": 48622
+        "ansible_port": 44122
       }
     }
   },
