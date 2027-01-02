@@ -2,13 +2,13 @@
   "_meta": {
     "hostvars": {
       "alarifredi-1": {
-        "ansible_port": 22322
+        "ansible_port": 44322
       },
       "alarifredi-2": {
-        "ansible_port": 24422
+        "ansible_port": 41522
       },
       "alarifredi-3": {
-        "ansible_port": 3222
+        "ansible_port": 41422
       }
     }
   },
