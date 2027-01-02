@@ -1,17 +1,13 @@
 {
   "_meta": {
     "hostvars": {
-      "danych2003-1": {
-        "ansible_port": 6822
-      },
       "danych2003-2": {
-        "ansible_port": 24422
+        "ansible_port": 8822
       }
     }
   },
   "all": {
     "hosts": [
-      "danych2003-1",
       "danych2003-2"
     ],
     "vars": {
@@ -22,41 +18,25 @@
     }
   },
   "db_servers": {
-    "hosts": [
-      "danych2003-1",
-      "danych2003-2"
-    ]
+    "hosts": []
   },
   "dns_servers": {
-    "hosts": [
-      "danych2003-1",
-      "danych2003-2"
-    ]
+    "hosts": []
   },
   "grafana_servers": {
-    "hosts": [
-      "danych2003-1"
-    ]
+    "hosts": []
   },
   "lb_servers": {
-    "hosts": [
-      "danych2003-1",
-      "danych2003-2"
-    ]
+    "hosts": []
   },
   "loki_servers": {
-    "hosts": [
-      "danych2003-1"
-    ]
+    "hosts": []
   },
   "prometheus_servers": {
-    "hosts": [
-      "danych2003-2"
-    ]
+    "hosts": []
   },
   "web_servers": {
     "hosts": [
-      "danych2003-1",
       "danych2003-2"
     ]
   }

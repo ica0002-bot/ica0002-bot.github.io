@@ -6,13 +6,17 @@
       },
       "L0psun-2": {
         "ansible_port": 8022
+      },
+      "L0psun-3": {
+        "ansible_port": 9322
       }
     }
   },
   "all": {
     "hosts": [
       "L0psun-1",
-      "L0psun-2"
+      "L0psun-2",
+      "L0psun-3"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -30,12 +34,13 @@
   "dns_servers": {
     "hosts": [
       "L0psun-1",
-      "L0psun-2"
+      "L0psun-2",
+      "L0psun-3"
     ]
   },
   "grafana_servers": {
     "hosts": [
-      "L0psun-1"
+      "L0psun-3"
     ]
   },
   "lb_servers": {
@@ -46,12 +51,12 @@
   },
   "loki_servers": {
     "hosts": [
-      "L0psun-1"
+      "L0psun-3"
     ]
   },
   "prometheus_servers": {
     "hosts": [
-      "L0psun-2"
+      "L0psun-3"
     ]
   },
   "web_servers": {
