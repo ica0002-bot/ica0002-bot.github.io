@@ -3,12 +3,16 @@
     "hostvars": {
       "Nik0gda-1": {
         "ansible_port": 12622
+      },
+      "Nik0gda-2": {
+        "ansible_port": 19622
       }
     }
   },
   "all": {
     "hosts": [
-      "Nik0gda-1"
+      "Nik0gda-1",
+      "Nik0gda-2"
     ],
     "vars": {
       "ansible_host": "193.40.157.25",
@@ -18,26 +22,42 @@
     }
   },
   "db_servers": {
-    "hosts": []
+    "hosts": [
+      "Nik0gda-1",
+      "Nik0gda-2"
+    ]
   },
   "dns_servers": {
-    "hosts": []
+    "hosts": [
+      "Nik0gda-1",
+      "Nik0gda-2"
+    ]
   },
   "grafana_servers": {
-    "hosts": []
+    "hosts": [
+      "Nik0gda-1"
+    ]
   },
   "lb_servers": {
-    "hosts": []
+    "hosts": [
+      "Nik0gda-1",
+      "Nik0gda-2"
+    ]
   },
   "loki_servers": {
-    "hosts": []
+    "hosts": [
+      "Nik0gda-1"
+    ]
   },
   "prometheus_servers": {
-    "hosts": []
+    "hosts": [
+      "Nik0gda-2"
+    ]
   },
   "web_servers": {
     "hosts": [
-      "Nik0gda-1"
+      "Nik0gda-1",
+      "Nik0gda-2"
     ]
   }
 }
